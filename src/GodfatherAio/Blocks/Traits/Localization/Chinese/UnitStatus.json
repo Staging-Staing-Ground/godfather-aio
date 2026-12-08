@@ -1,0 +1,482 @@
+{
+  "STATUS_AIO_BARON_POWER": {
+    "DefaultDescription": "击败男爵后全队获得：+15攻击、+10护甲、+150生命上限、+3战斗速度，持续15个地图回合。",
+    "Name": "男爵之力",
+    "Remain": "",
+    "ShowName": "男爵之力"
+  },
+  "STATUS_AIO_DRAGON_SOUL_CHEMTECH": {
+    "DefaultDescription": "赢下2次龙团后解锁：+10护甲；生命低于40%时受到的治疗效果+25%。",
+    "Name": "炼金龙魂",
+    "Remain": "",
+    "ShowName": "炼金龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_EARTH": {
+    "DefaultDescription": "赢下2次龙团后解锁：每个阶段开始获得60点护盾。",
+    "Name": "土龙魂",
+    "Remain": "",
+    "ShowName": "土龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_FIRE": {
+    "DefaultDescription": "赢下2次龙团后解锁：每造成3次伤害，额外造成60点魔法伤害并溅射附近敌人30点。",
+    "Name": "火龙魂",
+    "Remain": "",
+    "ShowName": "火龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_ICE": {
+    "DefaultDescription": "赢下2次龙团后解锁：造成伤害时使目标迟缓，叠满后使其易伤。",
+    "Name": "冰龙魂",
+    "Remain": "",
+    "ShowName": "冰龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WATER": {
+    "DefaultDescription": "赢下2次龙团后解锁：每个阶段开始回复40点生命并获得法力充能。",
+    "Name": "水龙魂",
+    "Remain": "",
+    "ShowName": "水龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WIND": {
+    "DefaultDescription": "赢下2次龙团后解锁：+5战斗速度，每个阶段获得移动速度充能。",
+    "Name": "风龙魂",
+    "Remain": "",
+    "ShowName": "风龙魂"
+  },
+  "STATUS_AIO_OBJECTIVE_TRACKER": {
+    "DefaultDescription": "野区目标观察（隐藏）。",
+    "Name": "目标追踪",
+    "Remain": "",
+    "ShowName": "目标追踪"
+  },
+  "STATUS_AIO_PERSONALITY_CP01": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "锋芒毕露结算",
+    "Remain": "",
+    "ShowName": "锋芒毕露结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP02": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "冷酷无情结算",
+    "Remain": "",
+    "ShowName": "冷酷无情结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP03": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "稳如磐石结算",
+    "Remain": "",
+    "ShowName": "稳如磐石结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP04": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "好胜心切结算",
+    "Remain": "",
+    "ShowName": "好胜心切结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP05": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "百折不挠结算",
+    "Remain": "",
+    "ShowName": "百折不挠结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP06": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "不知疲倦结算",
+    "Remain": "",
+    "ShowName": "不知疲倦结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP07": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "洞若观火结算",
+    "Remain": "",
+    "ShowName": "洞若观火结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP08": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "嗜血好战结算",
+    "Remain": "",
+    "ShowName": "嗜血好战结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP09": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "成人之美结算",
+    "Remain": "",
+    "ShowName": "成人之美结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP10": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "万众瞩目结算",
+    "Remain": "",
+    "ShowName": "万众瞩目结算"
+  },
+  "STATUS_AIO_RECON_REVEALED": {
+    "DefaultDescription": "被破魅明灯照出：易伤10%，战斗速度-5。",
+    "Name": "显形",
+    "Remain": "",
+    "ShowName": "显形"
+  },
+  "STATUS_AIO_SOUL_FIRE_STACK": {
+    "DefaultDescription": "火龙魂触发计数（隐藏）。",
+    "Name": "火龙魂计数",
+    "Remain": "",
+    "ShowName": "火龙魂计数"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "走砍精通冷却",
+    "Remain": "",
+    "ShowName": "走砍精通冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "输出机器冷却",
+    "Remain": "",
+    "ShowName": "输出机器冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "残局收割冷却",
+    "Remain": "",
+    "ShowName": "残局收割冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "发育节奏冷却",
+    "Remain": "",
+    "ShowName": "发育节奏冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "保命走位冷却",
+    "Remain": "",
+    "ShowName": "保命走位冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "装备理解冷却",
+    "Remain": "",
+    "ShowName": "装备理解冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "野区猎手冷却",
+    "Remain": "",
+    "ShowName": "野区猎手冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "节奏引擎冷却",
+    "Remain": "",
+    "ShowName": "节奏引擎冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "资源掌控冷却",
+    "Remain": "",
+    "ShowName": "资源掌控冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "路线规划冷却",
+    "Remain": "",
+    "ShowName": "路线规划冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "反蹲意识冷却",
+    "Remain": "",
+    "ShowName": "反蹲意识冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "先锋指挥冷却",
+    "Remain": "",
+    "ShowName": "先锋指挥冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "线权压制冷却",
+    "Remain": "",
+    "ShowName": "线权压制冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "游走支援冷却",
+    "Remain": "",
+    "ShowName": "游走支援冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "爆发核心冷却",
+    "Remain": "",
+    "ShowName": "爆发核心冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "补刀功底冷却",
+    "Remain": "",
+    "ShowName": "补刀功底冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "视野布控冷却",
+    "Remain": "",
+    "ShowName": "视野布控冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "团战站位冷却",
+    "Remain": "",
+    "ShowName": "团战站位冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "开团先手冷却",
+    "Remain": "",
+    "ShowName": "开团先手冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "保护核心冷却",
+    "Remain": "",
+    "ShowName": "保护核心冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "视野大师冷却",
+    "Remain": "",
+    "ShowName": "视野大师冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "游走联动冷却",
+    "Remain": "",
+    "ShowName": "游走联动冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "消耗拉扯冷却",
+    "Remain": "",
+    "ShowName": "消耗拉扯冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "指挥调度冷却",
+    "Remain": "",
+    "ShowName": "指挥调度冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "压线先锋冷却",
+    "Remain": "",
+    "ShowName": "压线先锋冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "孤岛守望冷却",
+    "Remain": "",
+    "ShowName": "孤岛守望冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "侧翼切入冷却",
+    "Remain": "",
+    "ShowName": "侧翼切入冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "抗压发育冷却",
+    "Remain": "",
+    "ShowName": "抗压发育冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "单带牵制冷却",
+    "Remain": "",
+    "ShowName": "单带牵制冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "传送支援冷却",
+    "Remain": "",
+    "ShowName": "传送支援冷却"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "走砍精通计数",
+    "Remain": "",
+    "ShowName": "走砍精通计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "输出机器计数",
+    "Remain": "",
+    "ShowName": "输出机器计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "残局收割计数",
+    "Remain": "",
+    "ShowName": "残局收割计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "发育节奏计数",
+    "Remain": "",
+    "ShowName": "发育节奏计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "保命走位计数",
+    "Remain": "",
+    "ShowName": "保命走位计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "装备理解计数",
+    "Remain": "",
+    "ShowName": "装备理解计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "野区猎手计数",
+    "Remain": "",
+    "ShowName": "野区猎手计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "节奏引擎计数",
+    "Remain": "",
+    "ShowName": "节奏引擎计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "资源掌控计数",
+    "Remain": "",
+    "ShowName": "资源掌控计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "路线规划计数",
+    "Remain": "",
+    "ShowName": "路线规划计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "反蹲意识计数",
+    "Remain": "",
+    "ShowName": "反蹲意识计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "先锋指挥计数",
+    "Remain": "",
+    "ShowName": "先锋指挥计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "线权压制计数",
+    "Remain": "",
+    "ShowName": "线权压制计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "游走支援计数",
+    "Remain": "",
+    "ShowName": "游走支援计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "爆发核心计数",
+    "Remain": "",
+    "ShowName": "爆发核心计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "补刀功底计数",
+    "Remain": "",
+    "ShowName": "补刀功底计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "视野布控计数",
+    "Remain": "",
+    "ShowName": "视野布控计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "团战站位计数",
+    "Remain": "",
+    "ShowName": "团战站位计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "开团先手计数",
+    "Remain": "",
+    "ShowName": "开团先手计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "保护核心计数",
+    "Remain": "",
+    "ShowName": "保护核心计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "视野大师计数",
+    "Remain": "",
+    "ShowName": "视野大师计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "游走联动计数",
+    "Remain": "",
+    "ShowName": "游走联动计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "消耗拉扯计数",
+    "Remain": "",
+    "ShowName": "消耗拉扯计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "指挥调度计数",
+    "Remain": "",
+    "ShowName": "指挥调度计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "压线先锋计数",
+    "Remain": "",
+    "ShowName": "压线先锋计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "孤岛守望计数",
+    "Remain": "",
+    "ShowName": "孤岛守望计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "侧翼切入计数",
+    "Remain": "",
+    "ShowName": "侧翼切入计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "抗压发育计数",
+    "Remain": "",
+    "ShowName": "抗压发育计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "单带牵制计数",
+    "Remain": "",
+    "ShowName": "单带牵制计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "传送支援计数",
+    "Remain": "",
+    "ShowName": "传送支援计数"
+  }
+}

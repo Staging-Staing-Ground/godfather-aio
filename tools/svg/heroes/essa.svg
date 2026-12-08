@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: essa (hero). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#281018"/><stop offset="1" stop-color="#6e1e2c"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ffc4c4" stop-opacity="0.30"/><stop offset="1" stop-color="#ffc4c4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+<rect x="0" y="0" width="512" height="512" fill="url(#glow)"/>
+<line x1="398.42" y1="198.46" x2="483.86" y2="163.94" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="408.11" y1="277.38" x2="499.37" y2="290.2" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="377.04" y1="350.57" x2="449.66" y2="407.3" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="313.54" y1="398.42" x2="348.06" y2="483.86" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="234.62" y1="408.11" x2="221.8" y2="499.37" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="161.43" y1="377.04" x2="104.7" y2="449.66" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="113.58" y1="313.54" x2="28.14" y2="348.06" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="103.89" y1="234.62" x2="12.63" y2="221.8" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="134.96" y1="161.43" x2="62.34" y2="104.7" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="198.46" y1="113.58" x2="163.94" y2="28.14" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="277.38" y1="103.89" x2="290.2" y2="12.63" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<line x1="350.57" y1="134.96" x2="407.3" y2="62.34" stroke="#553838" stroke-width="4" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="174.08" fill="none" stroke="#553838" stroke-width="3"/>
+<circle cx="256" cy="256" r="215.04" fill="none" stroke="#553838" stroke-width="3"/>
+<polygon points="389.32,103.63 408.37,122.68 198.86,332.19 160.77,294.09" fill="#f5f5fa" stroke="#ffaaaa" stroke-width="9.52" stroke-linejoin="round"/>
+<line x1="135.37" y1="262.35" x2="249.65" y2="376.63" stroke="#ffaaaa" stroke-width="28.57" stroke-linecap="round"/>
+<line x1="186.16" y1="325.84" x2="122.68" y2="389.32" stroke="#ffaaaa" stroke-width="31.74" stroke-linecap="round"/>
+<circle cx="122.68" cy="389.32" r="25.4" fill="#ffaaaa"/>
+<rect x="2" y="2" width="508" height="508" fill="none" stroke="#ffaaaa" stroke-width="8"/>
+<rect x="7" y="7" width="498" height="498" fill="none" stroke="#7f5555" stroke-width="1"/>
+<circle cx="10" cy="10" r="16" fill="#ffaaaa"/>
+<circle cx="501" cy="10" r="16" fill="#ffaaaa"/>
+<circle cx="10" cy="501" r="16" fill="#ffaaaa"/>
+<circle cx="501" cy="501" r="16" fill="#ffaaaa"/>
+</svg>

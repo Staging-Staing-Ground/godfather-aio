@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: electroshock_vortex_blade (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1812"/><stop offset="1" stop-color="#924020"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ffd888" stop-opacity="0.30"/><stop offset="1" stop-color="#ffd888" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="57" cy="57" r="1" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="28" cy="7" r="2" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="14" cy="80" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="7" cy="74" r="2" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="67" cy="57" r="1" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="33" cy="119" r="2" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="80" cy="14" r="1" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="40" cy="33" r="1" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#ffbe6e" stroke-width="2" opacity="0.43"/>
+<polygon points="76.9,16.08 36.35,73.22 62.16,73.22 49.25,111.92 93.49,51.1 65.84,51.1" fill="#ffe15a" stroke="#ffbe6e" stroke-width="2.76" stroke-linejoin="round"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#ffbe6e" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#7f5f37" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#ffbe6e"/>
+<circle cx="117" cy="10" r="4" fill="#ffbe6e"/>
+<circle cx="10" cy="117" r="4" fill="#ffbe6e"/>
+<circle cx="117" cy="117" r="4" fill="#ffbe6e"/>
+</svg>

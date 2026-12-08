@@ -1,0 +1,34 @@
+{
+  "AIO_BARON_POWER": {
+    "Description": "After defeating Baron, the whole team gains +15 Attack, +10 Armor, +150 max HP and +3 Fight Speed for 15 map rounds.",
+    "Name": "Baron Power"
+  },
+  "AIO_CARD_RECON_LAMP": {
+    "Description": "Cost 1. Granted to the opposing team every 15 map rounds while Evelynn is in the match; reveals Evelynn for 8 rounds (10% Vulnerable, -5 Fight Speed) and slows her.",
+    "Name": "Recon Lamp"
+  },
+  "AIO_DRAGON_SOUL_CHEMTECH": {
+    "Description": "Unlocked after 2 dragon wins: +10 Armor; healing received +25% below 40% HP.",
+    "Name": "Chemtech Soul"
+  },
+  "AIO_DRAGON_SOUL_EARTH": {
+    "Description": "Unlocked after 2 dragon wins: gain 60 shield at each phase start.",
+    "Name": "Earth Soul"
+  },
+  "AIO_DRAGON_SOUL_FIRE": {
+    "Description": "Unlocked after 2 dragon wins: every 3rd damaging hit deals 60 bonus magic damage and splashes nearby enemies for 30.",
+    "Name": "Fire Soul"
+  },
+  "AIO_DRAGON_SOUL_ICE": {
+    "Description": "Unlocked after 2 dragon wins: damaging hits slow the target; full stacks make it Vulnerable.",
+    "Name": "Ice Soul"
+  },
+  "AIO_DRAGON_SOUL_WATER": {
+    "Description": "Unlocked after 2 dragon wins: heal 40 and gain mana charge at each phase start.",
+    "Name": "Water Soul"
+  },
+  "AIO_DRAGON_SOUL_WIND": {
+    "Description": "Unlocked after 2 dragon wins: +5 Fight Speed and move-speed charge each phase.",
+    "Name": "Wind Soul"
+  }
+}

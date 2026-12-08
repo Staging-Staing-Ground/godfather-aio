@@ -1,0 +1,1626 @@
+{
+ "generated_by": "tools/generate_svg_art.py",
+ "note": "SVG sources for Godfather AIO generated art. Rasterize with tools/rasterize_svg.py at build time; the game only loads PNGs. User-supplied art is not listed here and must never be overwritten.",
+ "entries": [
+  {
+   "slug": "Trait_AioVerifyCard",
+   "kind": "trait",
+   "glyph": "eye",
+   "svg": "tools/svg/Trait_AioVerifyCard.svg",
+   "png": "src/GodfatherAio/Texture/Trait_AioVerifyCard.png",
+   "width": 256,
+   "height": 256
+  },
+  {
+   "slug": "deathfire_grasp",
+   "kind": "card",
+   "glyph": "flame",
+   "svg": "tools/svg/cards/deathfire_grasp.svg",
+   "png": "src/GodfatherAio/Texture/cards/deathfire_grasp.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "everfrost",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/everfrost.svg",
+   "png": "src/GodfatherAio/Texture/cards/everfrost.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "galeforce",
+   "kind": "card",
+   "glyph": "wings",
+   "svg": "tools/svg/cards/galeforce.svg",
+   "png": "src/GodfatherAio/Texture/cards/galeforce.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "gargoyle_stoneplate",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/gargoyle_stoneplate.svg",
+   "png": "src/GodfatherAio/Texture/cards/gargoyle_stoneplate.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_ahri_e",
+   "kind": "card",
+   "glyph": "flame",
+   "svg": "tools/svg/cards/hero_ahri_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_ahri_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_ahri_q",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_ahri_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_ahri_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_ahri_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_ahri_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_ahri_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_ahri_w",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_ahri_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_ahri_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_anivia_e",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/hero_anivia_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_anivia_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_anivia_q",
+   "kind": "card",
+   "glyph": "wings",
+   "svg": "tools/svg/cards/hero_anivia_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_anivia_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_anivia_r",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_anivia_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_anivia_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_anivia_w",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_anivia_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_anivia_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_aphelios_e",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_aphelios_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_aphelios_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_aphelios_q",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_aphelios_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_aphelios_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_aphelios_r",
+   "kind": "card",
+   "glyph": "lightning",
+   "svg": "tools/svg/cards/hero_aphelios_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_aphelios_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_aphelios_w",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_aphelios_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_aphelios_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_camille_e",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/hero_camille_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_camille_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_camille_q",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_camille_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_camille_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_camille_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_camille_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_camille_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_camille_w",
+   "kind": "card",
+   "glyph": "chain",
+   "svg": "tools/svg/cards/hero_camille_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_camille_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_essa_e",
+   "kind": "card",
+   "glyph": "drop",
+   "svg": "tools/svg/cards/hero_essa_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_essa_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_essa_q",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_essa_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_essa_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_essa_r",
+   "kind": "card",
+   "glyph": "crown",
+   "svg": "tools/svg/cards/hero_essa_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_essa_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_essa_w",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/hero_essa_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_essa_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_evelynn_e",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_evelynn_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_evelynn_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_evelynn_q",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_evelynn_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_evelynn_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_evelynn_r",
+   "kind": "card",
+   "glyph": "drop",
+   "svg": "tools/svg/cards/hero_evelynn_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_evelynn_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_evelynn_w",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/hero_evelynn_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_evelynn_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_janna_e",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/hero_janna_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_janna_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_janna_q",
+   "kind": "card",
+   "glyph": "wings",
+   "svg": "tools/svg/cards/hero_janna_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_janna_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_janna_r",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_janna_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_janna_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_janna_w",
+   "kind": "card",
+   "glyph": "cloak",
+   "svg": "tools/svg/cards/hero_janna_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_janna_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_jhin_e",
+   "kind": "card",
+   "glyph": "flame",
+   "svg": "tools/svg/cards/hero_jhin_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_jhin_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_jhin_q",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_jhin_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_jhin_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_jhin_r",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_jhin_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_jhin_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_jhin_w",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_jhin_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_jhin_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kaisa_e",
+   "kind": "card",
+   "glyph": "wings",
+   "svg": "tools/svg/cards/hero_kaisa_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kaisa_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kaisa_q",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_kaisa_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kaisa_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kaisa_r",
+   "kind": "card",
+   "glyph": "lightning",
+   "svg": "tools/svg/cards/hero_kaisa_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kaisa_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kaisa_w",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_kaisa_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kaisa_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kayn_e",
+   "kind": "card",
+   "glyph": "axe",
+   "svg": "tools/svg/cards/hero_kayn_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kayn_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kayn_q",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/hero_kayn_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kayn_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kayn_r",
+   "kind": "card",
+   "glyph": "drop",
+   "svg": "tools/svg/cards/hero_kayn_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kayn_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kayn_w",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_kayn_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kayn_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kindred_e",
+   "kind": "card",
+   "glyph": "mask",
+   "svg": "tools/svg/cards/hero_kindred_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kindred_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kindred_q",
+   "kind": "card",
+   "glyph": "bow",
+   "svg": "tools/svg/cards/hero_kindred_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kindred_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kindred_r",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_kindred_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kindred_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_kindred_w",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/hero_kindred_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_kindred_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_pyke_e",
+   "kind": "card",
+   "glyph": "chain",
+   "svg": "tools/svg/cards/hero_pyke_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_pyke_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_pyke_q",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/hero_pyke_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_pyke_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_pyke_r",
+   "kind": "card",
+   "glyph": "drop",
+   "svg": "tools/svg/cards/hero_pyke_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_pyke_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_pyke_w",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_pyke_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_pyke_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_qiyana_e",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_qiyana_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_qiyana_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_qiyana_q",
+   "kind": "card",
+   "glyph": "leaf",
+   "svg": "tools/svg/cards/hero_qiyana_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_qiyana_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_qiyana_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_qiyana_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_qiyana_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_qiyana_w",
+   "kind": "card",
+   "glyph": "ring",
+   "svg": "tools/svg/cards/hero_qiyana_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_qiyana_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_shuangjin_e",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_shuangjin_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_shuangjin_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_shuangjin_q",
+   "kind": "card",
+   "glyph": "flame",
+   "svg": "tools/svg/cards/hero_shuangjin_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_shuangjin_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_shuangjin_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_shuangjin_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_shuangjin_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_shuangjin_w",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/hero_shuangjin_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_shuangjin_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_thresh_e",
+   "kind": "card",
+   "glyph": "shield",
+   "svg": "tools/svg/cards/hero_thresh_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_thresh_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_thresh_q",
+   "kind": "card",
+   "glyph": "chain",
+   "svg": "tools/svg/cards/hero_thresh_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_thresh_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_thresh_r",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_thresh_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_thresh_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_thresh_w",
+   "kind": "card",
+   "glyph": "orb",
+   "svg": "tools/svg/cards/hero_thresh_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_thresh_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_viego_e",
+   "kind": "card",
+   "glyph": "drop",
+   "svg": "tools/svg/cards/hero_viego_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_viego_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_viego_q",
+   "kind": "card",
+   "glyph": "crown",
+   "svg": "tools/svg/cards/hero_viego_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_viego_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_viego_r",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/hero_viego_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_viego_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_viego_w",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_viego_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_viego_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_yone_e",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_yone_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_yone_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_yone_q",
+   "kind": "card",
+   "glyph": "mask",
+   "svg": "tools/svg/cards/hero_yone_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_yone_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_yone_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_yone_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_yone_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_yone_w",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_yone_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_yone_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_zed_e",
+   "kind": "card",
+   "glyph": "sword",
+   "svg": "tools/svg/cards/hero_zed_e.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_zed_e.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_zed_q",
+   "kind": "card",
+   "glyph": "mask",
+   "svg": "tools/svg/cards/hero_zed_q.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_zed_q.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_zed_r",
+   "kind": "card",
+   "glyph": "star",
+   "svg": "tools/svg/cards/hero_zed_r.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_zed_r.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hero_zed_w",
+   "kind": "card",
+   "glyph": "moon",
+   "svg": "tools/svg/cards/hero_zed_w.svg",
+   "png": "src/GodfatherAio/Texture/cards/hero_zed_w.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "hextech_sweeper",
+   "kind": "card",
+   "glyph": "lightning",
+   "svg": "tools/svg/cards/hextech_sweeper.svg",
+   "png": "src/GodfatherAio/Texture/cards/hextech_sweeper.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "mikaels_crucible",
+   "kind": "card",
+   "glyph": "heart",
+   "svg": "tools/svg/cards/mikaels_crucible.svg",
+   "png": "src/GodfatherAio/Texture/cards/mikaels_crucible.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "prowlers_claw",
+   "kind": "card",
+   "glyph": "claw",
+   "svg": "tools/svg/cards/prowlers_claw.svg",
+   "png": "src/GodfatherAio/Texture/cards/prowlers_claw.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "stridebreaker",
+   "kind": "card",
+   "glyph": "axe",
+   "svg": "tools/svg/cards/stridebreaker.svg",
+   "png": "src/GodfatherAio/Texture/cards/stridebreaker.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "zhonyas_hourglass",
+   "kind": "card",
+   "glyph": "hourglass",
+   "svg": "tools/svg/cards/zhonyas_hourglass.svg",
+   "png": "src/GodfatherAio/Texture/cards/zhonyas_hourglass.png",
+   "width": 249,
+   "height": 384
+  },
+  {
+   "slug": "ahri",
+   "kind": "hero",
+   "glyph": "orb",
+   "svg": "tools/svg/heroes/ahri.svg",
+   "png": "src/GodfatherAio/Texture/heroes/ahri.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "anivia",
+   "kind": "hero",
+   "glyph": "wings",
+   "svg": "tools/svg/heroes/anivia.svg",
+   "png": "src/GodfatherAio/Texture/heroes/anivia.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "aphelios",
+   "kind": "hero",
+   "glyph": "moon",
+   "svg": "tools/svg/heroes/aphelios.svg",
+   "png": "src/GodfatherAio/Texture/heroes/aphelios.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "camille",
+   "kind": "hero",
+   "glyph": "sword",
+   "svg": "tools/svg/heroes/camille.svg",
+   "png": "src/GodfatherAio/Texture/heroes/camille.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "essa",
+   "kind": "hero",
+   "glyph": "sword",
+   "svg": "tools/svg/heroes/essa.svg",
+   "png": "src/GodfatherAio/Texture/heroes/essa.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "evelynn",
+   "kind": "hero",
+   "glyph": "heart",
+   "svg": "tools/svg/heroes/evelynn.svg",
+   "png": "src/GodfatherAio/Texture/heroes/evelynn.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "janna",
+   "kind": "hero",
+   "glyph": "wings",
+   "svg": "tools/svg/heroes/janna.svg",
+   "png": "src/GodfatherAio/Texture/heroes/janna.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "jhin",
+   "kind": "hero",
+   "glyph": "star",
+   "svg": "tools/svg/heroes/jhin.svg",
+   "png": "src/GodfatherAio/Texture/heroes/jhin.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "kaisa",
+   "kind": "hero",
+   "glyph": "orb",
+   "svg": "tools/svg/heroes/kaisa.svg",
+   "png": "src/GodfatherAio/Texture/heroes/kaisa.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "kayn",
+   "kind": "hero",
+   "glyph": "claw",
+   "svg": "tools/svg/heroes/kayn.svg",
+   "png": "src/GodfatherAio/Texture/heroes/kayn.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "kindred",
+   "kind": "hero",
+   "glyph": "bow",
+   "svg": "tools/svg/heroes/kindred.svg",
+   "png": "src/GodfatherAio/Texture/heroes/kindred.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "pyke",
+   "kind": "hero",
+   "glyph": "claw",
+   "svg": "tools/svg/heroes/pyke.svg",
+   "png": "src/GodfatherAio/Texture/heroes/pyke.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "qiyana",
+   "kind": "hero",
+   "glyph": "leaf",
+   "svg": "tools/svg/heroes/qiyana.svg",
+   "png": "src/GodfatherAio/Texture/heroes/qiyana.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "shuangjin",
+   "kind": "hero",
+   "glyph": "flame",
+   "svg": "tools/svg/heroes/shuangjin.svg",
+   "png": "src/GodfatherAio/Texture/heroes/shuangjin.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "thresh",
+   "kind": "hero",
+   "glyph": "chain",
+   "svg": "tools/svg/heroes/thresh.svg",
+   "png": "src/GodfatherAio/Texture/heroes/thresh.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "viego",
+   "kind": "hero",
+   "glyph": "crown",
+   "svg": "tools/svg/heroes/viego.svg",
+   "png": "src/GodfatherAio/Texture/heroes/viego.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "yone",
+   "kind": "hero",
+   "glyph": "mask",
+   "svg": "tools/svg/heroes/yone.svg",
+   "png": "src/GodfatherAio/Texture/heroes/yone.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "zed",
+   "kind": "hero",
+   "glyph": "mask",
+   "svg": "tools/svg/heroes/zed.svg",
+   "png": "src/GodfatherAio/Texture/heroes/zed.png",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "slug": "adaptive_helm",
+   "kind": "icon",
+   "glyph": "helm",
+   "svg": "tools/svg/items/adaptive_helm.svg",
+   "png": "src/GodfatherAio/Texture/items/adaptive_helm.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "aegis_of_the_legion",
+   "kind": "icon",
+   "glyph": "shield",
+   "svg": "tools/svg/items/aegis_of_the_legion.svg",
+   "png": "src/GodfatherAio/Texture/items/aegis_of_the_legion.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "anathemas_chains",
+   "kind": "icon",
+   "glyph": "chain",
+   "svg": "tools/svg/items/anathemas_chains.svg",
+   "png": "src/GodfatherAio/Texture/items/anathemas_chains.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "ardent_censer",
+   "kind": "icon",
+   "glyph": "flame",
+   "svg": "tools/svg/items/ardent_censer.svg",
+   "png": "src/GodfatherAio/Texture/items/ardent_censer.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "blackfire_torch",
+   "kind": "icon",
+   "glyph": "flame",
+   "svg": "tools/svg/items/blackfire_torch.svg",
+   "png": "src/GodfatherAio/Texture/items/blackfire_torch.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "blade_of_the_ruined_king",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/blade_of_the_ruined_king.svg",
+   "png": "src/GodfatherAio/Texture/items/blade_of_the_ruined_king.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "carnivorous_axe",
+   "kind": "icon",
+   "glyph": "axe",
+   "svg": "tools/svg/items/carnivorous_axe.svg",
+   "png": "src/GodfatherAio/Texture/items/carnivorous_axe.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "crown_of_the_shattered_queen",
+   "kind": "icon",
+   "glyph": "crown",
+   "svg": "tools/svg/items/crown_of_the_shattered_queen.svg",
+   "png": "src/GodfatherAio/Texture/items/crown_of_the_shattered_queen.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "cruelty",
+   "kind": "icon",
+   "glyph": "drop",
+   "svg": "tools/svg/items/cruelty.svg",
+   "png": "src/GodfatherAio/Texture/items/cruelty.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "cryptbloom",
+   "kind": "icon",
+   "glyph": "leaf",
+   "svg": "tools/svg/items/cryptbloom.svg",
+   "png": "src/GodfatherAio/Texture/items/cryptbloom.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "deathfire_grasp",
+   "kind": "icon",
+   "glyph": "flame",
+   "svg": "tools/svg/items/deathfire_grasp.svg",
+   "png": "src/GodfatherAio/Texture/items/deathfire_grasp.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "deaths_dance",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/deaths_dance.svg",
+   "png": "src/GodfatherAio/Texture/items/deaths_dance.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "demonic_embrace",
+   "kind": "icon",
+   "glyph": "mask",
+   "svg": "tools/svg/items/demonic_embrace.svg",
+   "png": "src/GodfatherAio/Texture/items/demonic_embrace.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "duskblade_of_draktharr",
+   "kind": "icon",
+   "glyph": "moon",
+   "svg": "tools/svg/items/duskblade_of_draktharr.svg",
+   "png": "src/GodfatherAio/Texture/items/duskblade_of_draktharr.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "echoes_of_helia",
+   "kind": "icon",
+   "glyph": "orb",
+   "svg": "tools/svg/items/echoes_of_helia.svg",
+   "png": "src/GodfatherAio/Texture/items/echoes_of_helia.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "eclipse",
+   "kind": "icon",
+   "glyph": "moon",
+   "svg": "tools/svg/items/eclipse.svg",
+   "png": "src/GodfatherAio/Texture/items/eclipse.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "electroshock_vortex_blade",
+   "kind": "icon",
+   "glyph": "lightning",
+   "svg": "tools/svg/items/electroshock_vortex_blade.svg",
+   "png": "src/GodfatherAio/Texture/items/electroshock_vortex_blade.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "empyrean_promise",
+   "kind": "icon",
+   "glyph": "heart",
+   "svg": "tools/svg/items/empyrean_promise.svg",
+   "png": "src/GodfatherAio/Texture/items/empyrean_promise.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "everfrost",
+   "kind": "icon",
+   "glyph": "star",
+   "svg": "tools/svg/items/everfrost.svg",
+   "png": "src/GodfatherAio/Texture/items/everfrost.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_ahri",
+   "kind": "exclusive",
+   "glyph": "orb",
+   "svg": "tools/svg/items/exclusive_ahri.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_ahri.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_anivia",
+   "kind": "exclusive",
+   "glyph": "heart",
+   "svg": "tools/svg/items/exclusive_anivia.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_anivia.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_aphelios",
+   "kind": "exclusive",
+   "glyph": "moon",
+   "svg": "tools/svg/items/exclusive_aphelios.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_aphelios.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_camille",
+   "kind": "exclusive",
+   "glyph": "sword",
+   "svg": "tools/svg/items/exclusive_camille.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_camille.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_essa",
+   "kind": "exclusive",
+   "glyph": "sword",
+   "svg": "tools/svg/items/exclusive_essa.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_essa.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_evelynn",
+   "kind": "exclusive",
+   "glyph": "claw",
+   "svg": "tools/svg/items/exclusive_evelynn.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_evelynn.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_janna",
+   "kind": "exclusive",
+   "glyph": "staff",
+   "svg": "tools/svg/items/exclusive_janna.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_janna.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_jhin",
+   "kind": "exclusive",
+   "glyph": "star",
+   "svg": "tools/svg/items/exclusive_jhin.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_jhin.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_kaisa",
+   "kind": "exclusive",
+   "glyph": "shield",
+   "svg": "tools/svg/items/exclusive_kaisa.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_kaisa.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_kayn",
+   "kind": "exclusive",
+   "glyph": "axe",
+   "svg": "tools/svg/items/exclusive_kayn.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_kayn.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_kindred",
+   "kind": "exclusive",
+   "glyph": "ring",
+   "svg": "tools/svg/items/exclusive_kindred.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_kindred.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_pyke",
+   "kind": "exclusive",
+   "glyph": "claw",
+   "svg": "tools/svg/items/exclusive_pyke.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_pyke.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_qiyana",
+   "kind": "exclusive",
+   "glyph": "ring",
+   "svg": "tools/svg/items/exclusive_qiyana.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_qiyana.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_shuangjin",
+   "kind": "exclusive",
+   "glyph": "heart",
+   "svg": "tools/svg/items/exclusive_shuangjin.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_shuangjin.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_thresh",
+   "kind": "exclusive",
+   "glyph": "orb",
+   "svg": "tools/svg/items/exclusive_thresh.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_thresh.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_viego",
+   "kind": "exclusive",
+   "glyph": "crown",
+   "svg": "tools/svg/items/exclusive_viego.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_viego.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_yone",
+   "kind": "exclusive",
+   "glyph": "sword",
+   "svg": "tools/svg/items/exclusive_yone.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_yone.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "exclusive_zed",
+   "kind": "exclusive",
+   "glyph": "sword",
+   "svg": "tools/svg/items/exclusive_zed.svg",
+   "png": "src/GodfatherAio/Texture/items/exclusive_zed.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "explosive_orb",
+   "kind": "icon",
+   "glyph": "orb",
+   "svg": "tools/svg/items/explosive_orb.svg",
+   "png": "src/GodfatherAio/Texture/items/explosive_orb.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "force_of_nature",
+   "kind": "icon",
+   "glyph": "leaf",
+   "svg": "tools/svg/items/force_of_nature.svg",
+   "png": "src/GodfatherAio/Texture/items/force_of_nature.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "galeforce",
+   "kind": "icon",
+   "glyph": "wings",
+   "svg": "tools/svg/items/galeforce.svg",
+   "png": "src/GodfatherAio/Texture/items/galeforce.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "gargoyle_stoneplate",
+   "kind": "icon",
+   "glyph": "shield",
+   "svg": "tools/svg/items/gargoyle_stoneplate.svg",
+   "png": "src/GodfatherAio/Texture/items/gargoyle_stoneplate.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "goredrinker",
+   "kind": "icon",
+   "glyph": "axe",
+   "svg": "tools/svg/items/goredrinker.svg",
+   "png": "src/GodfatherAio/Texture/items/goredrinker.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "guinsoos_rageblade",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/guinsoos_rageblade.svg",
+   "png": "src/GodfatherAio/Texture/items/guinsoos_rageblade.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "hemomancers_helm",
+   "kind": "icon",
+   "glyph": "helm",
+   "svg": "tools/svg/items/hemomancers_helm.svg",
+   "png": "src/GodfatherAio/Texture/items/hemomancers_helm.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "hextech_boltsling",
+   "kind": "icon",
+   "glyph": "bow",
+   "svg": "tools/svg/items/hextech_boltsling.svg",
+   "png": "src/GodfatherAio/Texture/items/hextech_boltsling.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "hextech_sweeper",
+   "kind": "icon",
+   "glyph": "lightning",
+   "svg": "tools/svg/items/hextech_sweeper.svg",
+   "png": "src/GodfatherAio/Texture/items/hextech_sweeper.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "hullbreaker",
+   "kind": "icon",
+   "glyph": "axe",
+   "svg": "tools/svg/items/hullbreaker.svg",
+   "png": "src/GodfatherAio/Texture/items/hullbreaker.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "immortal_shieldbow",
+   "kind": "icon",
+   "glyph": "bow",
+   "svg": "tools/svg/items/immortal_shieldbow.svg",
+   "png": "src/GodfatherAio/Texture/items/immortal_shieldbow.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "imperial_mandate",
+   "kind": "icon",
+   "glyph": "crown",
+   "svg": "tools/svg/items/imperial_mandate.svg",
+   "png": "src/GodfatherAio/Texture/items/imperial_mandate.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "innervating_locket",
+   "kind": "icon",
+   "glyph": "heart",
+   "svg": "tools/svg/items/innervating_locket.svg",
+   "png": "src/GodfatherAio/Texture/items/innervating_locket.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "kraken_slayer",
+   "kind": "icon",
+   "glyph": "claw",
+   "svg": "tools/svg/items/kraken_slayer.svg",
+   "png": "src/GodfatherAio/Texture/items/kraken_slayer.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "leviathan",
+   "kind": "icon",
+   "glyph": "claw",
+   "svg": "tools/svg/items/leviathan.svg",
+   "png": "src/GodfatherAio/Texture/items/leviathan.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "lord_van_damms_pillager",
+   "kind": "icon",
+   "glyph": "crown",
+   "svg": "tools/svg/items/lord_van_damms_pillager.svg",
+   "png": "src/GodfatherAio/Texture/items/lord_van_damms_pillager.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "ludens_tempest",
+   "kind": "icon",
+   "glyph": "lightning",
+   "svg": "tools/svg/items/ludens_tempest.svg",
+   "png": "src/GodfatherAio/Texture/items/ludens_tempest.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "madreds_bloodrazor",
+   "kind": "icon",
+   "glyph": "claw",
+   "svg": "tools/svg/items/madreds_bloodrazor.svg",
+   "png": "src/GodfatherAio/Texture/items/madreds_bloodrazor.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "malefic_ember_axe",
+   "kind": "icon",
+   "glyph": "axe",
+   "svg": "tools/svg/items/malefic_ember_axe.svg",
+   "png": "src/GodfatherAio/Texture/items/malefic_ember_axe.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "mikaels_crucible",
+   "kind": "icon",
+   "glyph": "heart",
+   "svg": "tools/svg/items/mikaels_crucible.svg",
+   "png": "src/GodfatherAio/Texture/items/mikaels_crucible.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "molten_shield",
+   "kind": "icon",
+   "glyph": "shield",
+   "svg": "tools/svg/items/molten_shield.svg",
+   "png": "src/GodfatherAio/Texture/items/molten_shield.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "moonstone_renewer",
+   "kind": "icon",
+   "glyph": "moon",
+   "svg": "tools/svg/items/moonstone_renewer.svg",
+   "png": "src/GodfatherAio/Texture/items/moonstone_renewer.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "night_harvester",
+   "kind": "icon",
+   "glyph": "moon",
+   "svg": "tools/svg/items/night_harvester.svg",
+   "png": "src/GodfatherAio/Texture/items/night_harvester.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "odyns_veil",
+   "kind": "icon",
+   "glyph": "cloak",
+   "svg": "tools/svg/items/odyns_veil.svg",
+   "png": "src/GodfatherAio/Texture/items/odyns_veil.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "profane_hydra",
+   "kind": "icon",
+   "glyph": "claw",
+   "svg": "tools/svg/items/profane_hydra.svg",
+   "png": "src/GodfatherAio/Texture/items/profane_hydra.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "prowlers_claw",
+   "kind": "icon",
+   "glyph": "claw",
+   "svg": "tools/svg/items/prowlers_claw.svg",
+   "png": "src/GodfatherAio/Texture/items/prowlers_claw.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "pyromancers_cloak",
+   "kind": "icon",
+   "glyph": "cloak",
+   "svg": "tools/svg/items/pyromancers_cloak.svg",
+   "png": "src/GodfatherAio/Texture/items/pyromancers_cloak.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "radiant_virtue",
+   "kind": "icon",
+   "glyph": "star",
+   "svg": "tools/svg/items/radiant_virtue.svg",
+   "png": "src/GodfatherAio/Texture/items/radiant_virtue.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "regicide",
+   "kind": "icon",
+   "glyph": "crown",
+   "svg": "tools/svg/items/regicide.svg",
+   "png": "src/GodfatherAio/Texture/items/regicide.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "reverberation",
+   "kind": "icon",
+   "glyph": "orb",
+   "svg": "tools/svg/items/reverberation.svg",
+   "png": "src/GodfatherAio/Texture/items/reverberation.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "riftmaker",
+   "kind": "icon",
+   "glyph": "orb",
+   "svg": "tools/svg/items/riftmaker.svg",
+   "png": "src/GodfatherAio/Texture/items/riftmaker.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "rite_of_ruin",
+   "kind": "icon",
+   "glyph": "book",
+   "svg": "tools/svg/items/rite_of_ruin.svg",
+   "png": "src/GodfatherAio/Texture/items/rite_of_ruin.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "sanguine_gift",
+   "kind": "icon",
+   "glyph": "drop",
+   "svg": "tools/svg/items/sanguine_gift.svg",
+   "png": "src/GodfatherAio/Texture/items/sanguine_gift.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "shadowflame",
+   "kind": "icon",
+   "glyph": "flame",
+   "svg": "tools/svg/items/shadowflame.svg",
+   "png": "src/GodfatherAio/Texture/items/shadowflame.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "spear_of_shojin",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/spear_of_shojin.svg",
+   "png": "src/GodfatherAio/Texture/items/spear_of_shojin.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "starry_night_cloak",
+   "kind": "icon",
+   "glyph": "star",
+   "svg": "tools/svg/items/starry_night_cloak.svg",
+   "png": "src/GodfatherAio/Texture/items/starry_night_cloak.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "steraks_gage",
+   "kind": "icon",
+   "glyph": "shield",
+   "svg": "tools/svg/items/steraks_gage.svg",
+   "png": "src/GodfatherAio/Texture/items/steraks_gage.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "stridebreaker",
+   "kind": "icon",
+   "glyph": "axe",
+   "svg": "tools/svg/items/stridebreaker.svg",
+   "png": "src/GodfatherAio/Texture/items/stridebreaker.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "sundered_sky",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/sundered_sky.svg",
+   "png": "src/GodfatherAio/Texture/items/sundered_sky.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "sword_of_the_divine",
+   "kind": "icon",
+   "glyph": "sword",
+   "svg": "tools/svg/items/sword_of_the_divine.svg",
+   "png": "src/GodfatherAio/Texture/items/sword_of_the_divine.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "trinity_force",
+   "kind": "icon",
+   "glyph": "star",
+   "svg": "tools/svg/items/trinity_force.svg",
+   "png": "src/GodfatherAio/Texture/items/trinity_force.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "unending_despair",
+   "kind": "icon",
+   "glyph": "mask",
+   "svg": "tools/svg/items/unending_despair.svg",
+   "png": "src/GodfatherAio/Texture/items/unending_despair.png",
+   "width": 128,
+   "height": 128
+  },
+  {
+   "slug": "zhonyas_hourglass",
+   "kind": "icon",
+   "glyph": "hourglass",
+   "svg": "tools/svg/items/zhonyas_hourglass.svg",
+   "png": "src/GodfatherAio/Texture/items/zhonyas_hourglass.png",
+   "width": 128,
+   "height": 128
+  }
+ ]
+}

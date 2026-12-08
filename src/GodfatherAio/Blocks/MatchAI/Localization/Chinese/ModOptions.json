@@ -1,0 +1,17 @@
+{
+  "Godfather AIO": {
+    "Content.Compat": "兼容修复",
+    "Content.Compat.CardCostPipeline": "卡牌费用管线",
+    "Content.Compat.DamageClassification": "伤害分类与暴击例外",
+    "Content.Compat.DraftPoolFilter": "禁用英雄池过滤",
+    "Content.Compat.Enabled": "启用兼容修复",
+    "Content.MatchAI": "比赛AI",
+    "Content.MatchAI.AgentSwapExperiment": "实验：AI代理替换（默认关，仅观察日志）",
+    "Content.MatchAI.Cards": "AI出牌",
+    "Content.MatchAI.Draft": "AI选人（BP）",
+    "Content.MatchAI.Enabled": "启用比赛AI",
+    "Content.MatchAI.Items": "AI配装",
+    "Content.MatchAI.Map": "AI地图决策",
+    "Content.MatchAI.Trace": "AI决策日志"
+  }
+}

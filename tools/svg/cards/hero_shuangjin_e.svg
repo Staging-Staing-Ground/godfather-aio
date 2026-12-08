@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: hero_shuangjin_e (card). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="249" height="384" viewBox="0 0 249 384">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#182640"/><stop offset="1" stop-color="#78341e"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#d8fbff" stop-opacity="0.30"/><stop offset="1" stop-color="#d8fbff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="249" height="384" fill="url(#bg)"/>
+<rect x="0" y="0" width="249" height="384" fill="url(#glow)"/>
+<circle cx="78" cy="339" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="163" cy="330" r="2" fill="#bee1ff" opacity="0.27"/>
+<circle cx="81" cy="137" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="165" cy="257" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="207" cy="224" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="103" cy="268" r="2" fill="#bee1ff" opacity="0.27"/>
+<circle cx="176" cy="276" r="3" fill="#bee1ff" opacity="0.27"/>
+<circle cx="212" cy="274" r="3" fill="#bee1ff" opacity="0.27"/>
+<circle cx="106" cy="130" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="53" cy="64" r="2" fill="#bee1ff" opacity="0.27"/>
+<circle cx="26" cy="152" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="13" cy="169" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="131" cy="165" r="1" fill="#bee1ff" opacity="0.27"/>
+<circle cx="190" cy="260" r="2" fill="#bee1ff" opacity="0.27"/>
+<circle cx="124.5" cy="161.28" r="112.65" fill="none" stroke="#bee1ff" stroke-width="3" opacity="0.43"/>
+<circle cx="124.5" cy="161.28" r="81.57" fill="#bee1ff" stroke="#f5f5fa" stroke-width="9.71"/>
+<ellipse cx="97.31" cy="118.55" rx="23.31" ry="23.31" fill="#f5f5fa"/>
+<path d="M222.05,181.11 A100.99,46.61 0 0 1 26.95,181.11" fill="none" stroke="#f5f5fa" stroke-width="11.65" stroke-linecap="round"/>
+<rect x="8" y="323" width="233" height="52" fill="#0a0c14" stroke="#bee1ff" stroke-width="2" opacity="0.92"/>
+<polygon points="84.66,345.01 93.38,353.72 84.66,362.44 75.94,353.72" fill="#bee1ff"/>
+<polygon points="124.5,345.01 133.22,353.72 124.5,362.44 115.78,353.72" fill="#bee1ff"/>
+<polygon points="164.34,345.01 173.06,353.72 164.34,362.44 155.62,353.72" fill="#bee1ff"/>
+<rect x="2" y="2" width="245" height="380" fill="none" stroke="#bee1ff" stroke-width="3"/>
+<rect x="7" y="7" width="235" height="370" fill="none" stroke="#5f707f" stroke-width="1"/>
+<circle cx="10" cy="10" r="7" fill="#bee1ff"/>
+<circle cx="238" cy="10" r="7" fill="#bee1ff"/>
+<circle cx="10" cy="373" r="7" fill="#bee1ff"/>
+<circle cx="238" cy="373" r="7" fill="#bee1ff"/>
+</svg>

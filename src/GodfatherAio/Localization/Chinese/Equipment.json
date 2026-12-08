@@ -1,0 +1,779 @@
+{
+  "EQUIP_AIO_INFINITY_EDGE": {
+    "Name": "无尽之刃",
+    "EffectUniversal": "暴击伤害与攻击力大幅提升。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_RANDUINS_OMEN": {
+    "Name": "兰顿之兆",
+    "EffectUniversal": "提供10点物理伤害抗性。受到伤害时，获得等同于伤害值30%的护盾。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_BLOODTHIRSTER": {
+    "Name": "饮血剑",
+    "EffectUniversal": "造成伤害时回复20%伤害值的生命，溢出部分转化为护盾（最多10点）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_RABADONS_DEATHCAP": {
+    "Name": "灭世者的死亡之帽",
+    "EffectUniversal": "装备提供的攻击力提升70%。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_THORNMAIL": {
+    "Name": "荆棘之甲",
+    "EffectUniversal": "提供10点物理伤害抗性。受到伤害时使攻击者重伤，并对其造成30点魔法伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LIANDRYS_TORMENT": {
+    "Name": "兰德里的折磨",
+    "EffectUniversal": "造成伤害时点燃目标：每回合受到4%最大生命值的魔法伤害，持续3回合（不会致死）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_VOID_STAFF": {
+    "Name": "虚空之杖",
+    "EffectUniversal": "攻击无视目标50%护甲。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LORD_DOMINIKS_REGARDS": {
+    "Name": "多米尼克领主的致意",
+    "EffectUniversal": "攻击无视目标40%护甲。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MORTAL_REMINDER": {
+    "Name": "凡性的提醒",
+    "EffectUniversal": "攻击无视目标40%护甲。造成伤害时使目标重伤（治疗效果降低50%）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_THE_COLLECTOR": {
+    "Name": "收集者",
+    "EffectUniversal": "你的伤害会处决生命值低于5%最大生命值的单位（装备特效伤害除外）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_GUARDIAN_ANGEL": {
+    "Name": "守护天使",
+    "EffectUniversal": "每回合获得1层复活充能，达到10层后可在致命伤害时复活。只能作为最后一件装备。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MEJAIS_SOULSTEALER": {
+    "Name": "梅贾的窃魂券",
+    "EffectUniversal": "击杀+4层、助攻+2层、死亡-10层（上限25层），每层+5攻击力。至少10层时每回合获得2层移速充能；移速充能集满20层时获得一张0费疾行牌。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_WARMOGS_ARMOR": {
+    "Name": "狂徒铠甲",
+    "EffectUniversal": "每回合回复40点生命并获得1层移速充能。脱离战斗时每回合额外回复5%最大生命值。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_HEARTSTEEL": {
+    "Name": "心之钢",
+    "EffectUniversal": "每回合回复60点生命。回合开始时，若2格内有敌方英雄，对其造成80+自身5%最大生命值的伤害，并永久获得20点最大生命值（本场内）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_JAKSHO_THE_PROTEAN": {
+    "Name": "千变者贾修",
+    "EffectUniversal": "对战中每回合获得1层充能，达到4层时获得25点额外护甲，至对战结束。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_OVERLORDS_BLOODMAIL": {
+    "Name": "霸王血铠",
+    "EffectUniversal": "获得相当于最大生命值1%与已损失生命值5%的额外攻击力。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ROD_OF_AGES": {
+    "Name": "时光之杖",
+    "EffectUniversal": "法力上限+40。每回合获得法力充能与1层时光成长（上限20层），每层提供1点攻击力与10点最大生命值。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MANAMUNE": {
+    "Name": "魔宗",
+    "EffectUniversal": "法力上限+40，获得相当于法力上限50%的额外攻击力。累计消耗120点法力后升级为魔切。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MURAMANA": {
+    "Name": "魔切",
+    "EffectUniversal": "法力上限+80，获得相当于法力上限50%的额外攻击力。造成伤害时额外造成物理伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ARCHANGELS_STAFF": {
+    "Name": "大天使之杖",
+    "EffectUniversal": "法力上限+40，获得相当于法力上限50%的额外攻击力。累计消耗120点法力后升级为炽天使之拥。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SERAPHS_EMBRACE": {
+    "Name": "炽天使之拥",
+    "EffectUniversal": "法力上限+80，获得相当于法力上限50%的额外攻击力。生命将降至30%以下时消耗45%当前法力，获得100+消耗法力×等级的护盾。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ESSENCE_REAVER": {
+    "Name": "夺萃之镰",
+    "EffectUniversal": "每回合获得3层技能急速。造成伤害时额外造成15%总攻击力的物理伤害，并回复2.5%法力上限的法力。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_KNIGHTS_VOW": {
+    "Name": "骑士之誓",
+    "EffectUniversal": "每回合回复40点生命并获得2层技能急速与1层骑士之誓充能；集满4层时获得一张骑士守护牌。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LOCKET_OF_THE_IRON_SOLARI": {
+    "Name": "钢铁烈阳之匣",
+    "EffectUniversal": "每回合获得2层技能急速与1层钢铁烈阳充能；集满4层时获得一张烈阳护盾牌。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_REDEMPTION": {
+    "Name": "救赎",
+    "EffectUniversal": "提供的治疗与护盾提升25%。每回合获得2点法力、2层技能急速与1层救赎充能；集满4层时获得一张救赎之光牌。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SHURELYAS_BATTLESONG": {
+    "Name": "舒瑞娅的战歌",
+    "EffectUniversal": "每回合获得2点法力、2层技能急速、1层移速充能与1层舒瑞娅充能；集满4层时获得一张战歌疾行牌。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_BLACK_CLEAVER": {
+    "Name": "黑色切割者",
+    "EffectUniversal": "每回合获得3层技能急速。造成伤害时降低目标10点护甲（最多叠加6次）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SERPENTS_FANG": {
+    "Name": "巨蛇之牙",
+    "EffectUniversal": "提供15点护甲穿透。造成伤害时使目标护盾降低50%。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ABYSSAL_MASK": {
+    "Name": "深渊面具",
+    "EffectUniversal": "每回合获得2层技能急速。回合开始时，2格内的敌方英雄魔法伤害抗性降低10点，持续2回合。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SPIRIT_VISAGE": {
+    "Name": "振奋铠甲",
+    "EffectUniversal": "受到的治疗与护盾效果提升25%。每回合回复40点生命并获得2层技能急速。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MORELLONOMICON": {
+    "Name": "莫雷洛秘典",
+    "EffectUniversal": "每回合获得2层技能急速。造成伤害时使目标重伤（治疗效果降低50%）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_DEATHS_DANCE": {
+    "Name": "死亡之舞",
+    "EffectUniversal": "受到非间接伤害时获得相当于伤害20%的护盾；击杀时回复15%最大生命值。",
+    "EffectBattle": "受到非间接伤害时获得相当于伤害20%的护盾；击杀时回复15%最大生命值。",
+    "EffectFight": "受到非间接伤害时获得相当于伤害20%的护盾；击杀时回复15%最大生命值。",
+    "Description": "受到非间接伤害时获得相当于伤害20%的护盾；击杀时回复15%最大生命值。"
+  },
+  "EQUIP_AIO_TRINITY_FORCE": {
+    "Name": "三相之力",
+    "EffectUniversal": "每阶段获得2层技能急速充能；每第3次攻击额外造成75%攻击力的物理伤害。",
+    "EffectBattle": "每阶段获得2层技能急速充能；每第3次攻击额外造成75%攻击力的物理伤害。",
+    "EffectFight": "每阶段获得2层技能急速充能；每第3次攻击额外造成75%攻击力的物理伤害。",
+    "Description": "每阶段获得2层技能急速充能；每第3次攻击额外造成75%攻击力的物理伤害。"
+  },
+  "EQUIP_AIO_ECLIPSE": {
+    "Name": "星蚀",
+    "EffectUniversal": "造成伤害时若冷却就绪，额外造成目标6%最大生命值的伤害并获得80+10%最大生命值的护盾（冷却3回合）。",
+    "EffectBattle": "造成伤害时若冷却就绪，额外造成目标6%最大生命值的伤害并获得80+10%最大生命值的护盾（冷却3回合）。",
+    "EffectFight": "造成伤害时若冷却就绪，额外造成目标6%最大生命值的伤害并获得80+10%最大生命值的护盾（冷却3回合）。",
+    "Description": "造成伤害时若冷却就绪，额外造成目标6%最大生命值的伤害并获得80+10%最大生命值的护盾（冷却3回合）。"
+  },
+  "EQUIP_AIO_GOREDRINKER": {
+    "Name": "渴血战斧",
+    "EffectUniversal": "每阶段若附近有敌方英雄，对2格内敌人造成60+30%攻击力伤害，并按命中数回复生命（最多3名，冷却3回合）。",
+    "EffectBattle": "每阶段若附近有敌方英雄，对2格内敌人造成60+30%攻击力伤害，并按命中数回复生命（最多3名，冷却3回合）。",
+    "EffectFight": "每阶段若附近有敌方英雄，对2格内敌人造成60+30%攻击力伤害，并按命中数回复生命（最多3名，冷却3回合）。",
+    "Description": "每阶段若附近有敌方英雄，对2格内敌人造成60+30%攻击力伤害，并按命中数回复生命（最多3名，冷却3回合）。"
+  },
+  "EQUIP_AIO_SPEAR_OF_SHOJIN": {
+    "Name": "朔极之矛",
+    "EffectUniversal": "每阶段获得3层技能急速充能；非攻击伤害回复8%伤害值的生命。",
+    "EffectBattle": "每阶段获得3层技能急速充能；非攻击伤害回复8%伤害值的生命。",
+    "EffectFight": "每阶段获得3层技能急速充能；非攻击伤害回复8%伤害值的生命。",
+    "Description": "每阶段获得3层技能急速充能；非攻击伤害回复8%伤害值的生命。"
+  },
+  "EQUIP_AIO_GALEFORCE": {
+    "Name": "狂风之力",
+    "EffectUniversal": "暴击时额外造成40点伤害；每4阶段获得一张狂风突进牌。",
+    "EffectBattle": "暴击时额外造成40点伤害；每4阶段获得一张狂风突进牌。",
+    "EffectFight": "暴击时额外造成40点伤害；每4阶段获得一张狂风突进牌。",
+    "Description": "暴击时额外造成40点伤害；每4阶段获得一张狂风突进牌。"
+  },
+  "EQUIP_AIO_KRAKEN_SLAYER": {
+    "Name": "海妖杀手",
+    "EffectUniversal": "每第3次攻击额外造成80+目标4%最大生命值的伤害。",
+    "EffectBattle": "每第3次攻击额外造成80+目标4%最大生命值的伤害。",
+    "EffectFight": "每第3次攻击额外造成80+目标4%最大生命值的伤害。",
+    "Description": "每第3次攻击额外造成80+目标4%最大生命值的伤害。"
+  },
+  "EQUIP_AIO_IMMORTAL_SHIELDBOW": {
+    "Name": "不朽盾弓",
+    "EffectUniversal": "攻击伤害回复10%生命；生命降至30%以下时获得25%最大生命值的护盾（冷却8回合）。",
+    "EffectBattle": "攻击伤害回复10%生命；生命降至30%以下时获得25%最大生命值的护盾（冷却8回合）。",
+    "EffectFight": "攻击伤害回复10%生命；生命降至30%以下时获得25%最大生命值的护盾（冷却8回合）。",
+    "Description": "攻击伤害回复10%生命；生命降至30%以下时获得25%最大生命值的护盾（冷却8回合）。"
+  },
+  "EQUIP_AIO_BLACKFIRE_TORCH": {
+    "Name": "黑火炬",
+    "EffectUniversal": "造成魔法伤害时点燃目标3回合，并使其易伤（每层+5%，最多5层）。",
+    "EffectBattle": "造成魔法伤害时点燃目标3回合，并使其易伤（每层+5%，最多5层）。",
+    "EffectFight": "造成魔法伤害时点燃目标3回合，并使其易伤（每层+5%，最多5层）。",
+    "Description": "造成魔法伤害时点燃目标3回合，并使其易伤（每层+5%，最多5层）。"
+  },
+  "EQUIP_AIO_SHADOWFLAME": {
+    "Name": "影焰",
+    "EffectUniversal": "对有护盾或生命低于40%的目标造成魔法伤害时，额外造成15%伤害值的魔法伤害。",
+    "EffectBattle": "对有护盾或生命低于40%的目标造成魔法伤害时，额外造成15%伤害值的魔法伤害。",
+    "EffectFight": "对有护盾或生命低于40%的目标造成魔法伤害时，额外造成15%伤害值的魔法伤害。",
+    "Description": "对有护盾或生命低于40%的目标造成魔法伤害时，额外造成15%伤害值的魔法伤害。"
+  },
+  "EQUIP_AIO_ZHONYAS_HOURGLASS": {
+    "Name": "中娅沙漏",
+    "EffectUniversal": "提供10点物理与魔法伤害抗性；每4阶段获得一张凝滞牌。",
+    "EffectBattle": "提供10点物理与魔法伤害抗性；每4阶段获得一张凝滞牌。",
+    "EffectFight": "提供10点物理与魔法伤害抗性；每4阶段获得一张凝滞牌。",
+    "Description": "提供10点物理与魔法伤害抗性；每4阶段获得一张凝滞牌。"
+  },
+  "EQUIP_AIO_EXPLOSIVE_ORB": {
+    "Name": "爆裂宝珠",
+    "EffectUniversal": "造成魔法伤害时爆炸，波及目标附近其他敌方英雄，造成50%伤害值的魔法伤害（冷却2回合）。",
+    "EffectBattle": "造成魔法伤害时爆炸，波及目标附近其他敌方英雄，造成50%伤害值的魔法伤害（冷却2回合）。",
+    "EffectFight": "造成魔法伤害时爆炸，波及目标附近其他敌方英雄，造成50%伤害值的魔法伤害（冷却2回合）。",
+    "Description": "造成魔法伤害时爆炸，波及目标附近其他敌方英雄，造成50%伤害值的魔法伤害（冷却2回合）。"
+  },
+  "EQUIP_AIO_EVERFROST": {
+    "Name": "永霜",
+    "EffectUniversal": "每阶段获得2层法力与2层技能急速充能；每4阶段获得一张永霜牌。",
+    "EffectBattle": "每阶段获得2层法力与2层技能急速充能；每4阶段获得一张永霜牌。",
+    "EffectFight": "每阶段获得2层法力与2层技能急速充能；每4阶段获得一张永霜牌。",
+    "Description": "每阶段获得2层法力与2层技能急速充能；每4阶段获得一张永霜牌。"
+  },
+  "EQUIP_AIO_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "德拉克萨的暮刃",
+    "EffectUniversal": "冷却就绪时，攻击额外造成100+50%攻击力伤害并减速目标；击杀重置冷却（冷却4回合）。",
+    "EffectBattle": "冷却就绪时，攻击额外造成100+50%攻击力伤害并减速目标；击杀重置冷却（冷却4回合）。",
+    "EffectFight": "冷却就绪时，攻击额外造成100+50%攻击力伤害并减速目标；击杀重置冷却（冷却4回合）。",
+    "Description": "冷却就绪时，攻击额外造成100+50%攻击力伤害并减速目标；击杀重置冷却（冷却4回合）。"
+  },
+  "EQUIP_AIO_PROWLERS_CLAW": {
+    "Name": "暗行者之爪",
+    "EffectUniversal": "每4阶段获得一张暗行突袭牌。",
+    "EffectBattle": "每4阶段获得一张暗行突袭牌。",
+    "EffectFight": "每4阶段获得一张暗行突袭牌。",
+    "Description": "每4阶段获得一张暗行突袭牌。"
+  },
+  "EQUIP_AIO_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "电震漩涡刃",
+    "EffectUniversal": "攻击时若冷却就绪，电弧跳向目标附近其他敌方英雄，造成40%伤害值的魔法伤害（冷却3回合）。",
+    "EffectBattle": "攻击时若冷却就绪，电弧跳向目标附近其他敌方英雄，造成40%伤害值的魔法伤害（冷却3回合）。",
+    "EffectFight": "攻击时若冷却就绪，电弧跳向目标附近其他敌方英雄，造成40%伤害值的魔法伤害（冷却3回合）。",
+    "Description": "攻击时若冷却就绪，电弧跳向目标附近其他敌方英雄，造成40%伤害值的魔法伤害（冷却3回合）。"
+  },
+  "EQUIP_AIO_MALEFIC_EMBER_AXE": {
+    "Name": "恶毒余烬斧",
+    "EffectUniversal": "造成伤害时点燃目标并破甲（每层-10护甲，最多6层）。",
+    "EffectBattle": "造成伤害时点燃目标并破甲（每层-10护甲，最多6层）。",
+    "EffectFight": "造成伤害时点燃目标并破甲（每层-10护甲，最多6层）。",
+    "Description": "造成伤害时点燃目标并破甲（每层-10护甲，最多6层）。"
+  },
+  "EQUIP_AIO_REGICIDE": {
+    "Name": "弑君",
+    "EffectUniversal": "对攻击力不低于你的目标造成12%额外伤害；击杀额外获得50金币。",
+    "EffectBattle": "对攻击力不低于你的目标造成12%额外伤害；击杀额外获得50金币。",
+    "EffectFight": "对攻击力不低于你的目标造成12%额外伤害；击杀额外获得50金币。",
+    "Description": "对攻击力不低于你的目标造成12%额外伤害；击杀额外获得50金币。"
+  },
+  "EQUIP_AIO_GARGOYLE_STONEPLATE": {
+    "Name": "石像鬼石板甲",
+    "EffectUniversal": "提供10点物理与魔法伤害抗性；每4阶段获得一张石像鬼壁垒牌。",
+    "EffectBattle": "提供10点物理与魔法伤害抗性；每4阶段获得一张石像鬼壁垒牌。",
+    "EffectFight": "提供10点物理与魔法伤害抗性；每4阶段获得一张石像鬼壁垒牌。",
+    "Description": "提供10点物理与魔法伤害抗性；每4阶段获得一张石像鬼壁垒牌。"
+  },
+  "EQUIP_AIO_MOLTEN_SHIELD": {
+    "Name": "熔火之盾",
+    "EffectUniversal": "每阶段获得60点护盾；受到伤害时对攻击者造成30+自身3%最大生命值的魔法伤害。",
+    "EffectBattle": "每阶段获得60点护盾；受到伤害时对攻击者造成30+自身3%最大生命值的魔法伤害。",
+    "EffectFight": "每阶段获得60点护盾；受到伤害时对攻击者造成30+自身3%最大生命值的魔法伤害。",
+    "Description": "每阶段获得60点护盾；受到伤害时对攻击者造成30+自身3%最大生命值的魔法伤害。"
+  },
+  "EQUIP_AIO_STARRY_NIGHT_CLOAK": {
+    "Name": "星夜斗篷",
+    "EffectUniversal": "治疗与护盾效果提升10%；每阶段为2格内友方英雄提供50点护盾并获得2层技能急速充能。",
+    "EffectBattle": "治疗与护盾效果提升10%；每阶段为2格内友方英雄提供50点护盾并获得2层技能急速充能。",
+    "EffectFight": "治疗与护盾效果提升10%；每阶段为2格内友方英雄提供50点护盾并获得2层技能急速充能。",
+    "Description": "治疗与护盾效果提升10%；每阶段为2格内友方英雄提供50点护盾并获得2层技能急速充能。"
+  },
+  "EQUIP_AIO_MOONSTONE_RENEWER": {
+    "Name": "月石再生器",
+    "EffectUniversal": "治疗或护盾友方英雄时，额外治疗生命比例最低的友方英雄60点（冷却2回合）。",
+    "EffectBattle": "治疗或护盾友方英雄时，额外治疗生命比例最低的友方英雄60点（冷却2回合）。",
+    "EffectFight": "治疗或护盾友方英雄时，额外治疗生命比例最低的友方英雄60点（冷却2回合）。",
+    "Description": "治疗或护盾友方英雄时，额外治疗生命比例最低的友方英雄60点（冷却2回合）。"
+  },
+  "EQUIP_AIO_ARDENT_CENSER": {
+    "Name": "炽热香炉",
+    "EffectUniversal": "每阶段获得2层技能急速充能；治疗或护盾友方英雄时使其攻击力提升（每层+5，最多5层，持续3回合）。",
+    "EffectBattle": "每阶段获得2层技能急速充能；治疗或护盾友方英雄时使其攻击力提升（每层+5，最多5层，持续3回合）。",
+    "EffectFight": "每阶段获得2层技能急速充能；治疗或护盾友方英雄时使其攻击力提升（每层+5，最多5层，持续3回合）。",
+    "Description": "每阶段获得2层技能急速充能；治疗或护盾友方英雄时使其攻击力提升（每层+5，最多5层，持续3回合）。"
+  },
+  "EQUIP_AIO_MIKAELS_CRUCIBLE": {
+    "Name": "米凯尔的祝福",
+    "EffectUniversal": "治疗与护盾效果提升15%；每阶段治疗生命比例最低的友方英雄40点；每4阶段获得一张米凯尔净化牌。",
+    "EffectBattle": "治疗与护盾效果提升15%；每阶段治疗生命比例最低的友方英雄40点；每4阶段获得一张米凯尔净化牌。",
+    "EffectFight": "治疗与护盾效果提升15%；每阶段治疗生命比例最低的友方英雄40点；每4阶段获得一张米凯尔净化牌。",
+    "Description": "治疗与护盾效果提升15%；每阶段治疗生命比例最低的友方英雄40点；每4阶段获得一张米凯尔净化牌。"
+  },
+  "EQUIP_AIO_ECHOES_OF_HELIA": {
+    "Name": "海力亚的回响",
+    "EffectUniversal": "造成伤害获得1层回响（最多5层）；治疗或护盾友方英雄时消耗层数，每层额外治疗20点并对最近敌方英雄造成20点魔法伤害。",
+    "EffectBattle": "造成伤害获得1层回响（最多5层）；治疗或护盾友方英雄时消耗层数，每层额外治疗20点并对最近敌方英雄造成20点魔法伤害。",
+    "EffectFight": "造成伤害获得1层回响（最多5层）；治疗或护盾友方英雄时消耗层数，每层额外治疗20点并对最近敌方英雄造成20点魔法伤害。",
+    "Description": "造成伤害获得1层回响（最多5层）；治疗或护盾友方英雄时消耗层数，每层额外治疗20点并对最近敌方英雄造成20点魔法伤害。"
+  },
+  "EQUIP_AIO_IMPERIAL_MANDATE": {
+    "Name": "帝国指令",
+    "EffectUniversal": "造成伤害时减速目标并使其易伤（每层+5%，最多5层）；对已易伤目标额外造成10%伤害。",
+    "EffectBattle": "造成伤害时减速目标并使其易伤（每层+5%，最多5层）；对已易伤目标额外造成10%伤害。",
+    "EffectFight": "造成伤害时减速目标并使其易伤（每层+5%，最多5层）；对已易伤目标额外造成10%伤害。",
+    "Description": "造成伤害时减速目标并使其易伤（每层+5%，最多5层）；对已易伤目标额外造成10%伤害。"
+  },
+  "EQUIP_AIO_GUINSOOS_RAGEBLADE": {
+    "Name": "鬼索的狂暴之刃",
+    "EffectUniversal": "攻击获得攻击力层数（每层+5，最多5层）；每第3次攻击额外造成60+30%攻击力的魔法伤害。",
+    "EffectBattle": "攻击获得攻击力层数（每层+5，最多5层）；每第3次攻击额外造成60+30%攻击力的魔法伤害。",
+    "EffectFight": "攻击获得攻击力层数（每层+5，最多5层）；每第3次攻击额外造成60+30%攻击力的魔法伤害。",
+    "Description": "攻击获得攻击力层数（每层+5，最多5层）；每第3次攻击额外造成60+30%攻击力的魔法伤害。"
+  },
+  "EQUIP_AIO_INNERVATING_LOCKET": {
+    "Name": "激励吊坠",
+    "EffectUniversal": "每阶段获得2层法力充能；治疗或护盾友方英雄时，你与目标各获得2层技能急速充能且你回复30点生命（冷却2回合）。",
+    "EffectBattle": "每阶段获得2层法力充能；治疗或护盾友方英雄时，你与目标各获得2层技能急速充能且你回复30点生命（冷却2回合）。",
+    "EffectFight": "每阶段获得2层法力充能；治疗或护盾友方英雄时，你与目标各获得2层技能急速充能且你回复30点生命（冷却2回合）。",
+    "Description": "每阶段获得2层法力充能；治疗或护盾友方英雄时，你与目标各获得2层技能急速充能且你回复30点生命（冷却2回合）。"
+  },
+  "EQUIP_AIO_SANGUINE_GIFT": {
+    "Name": "血红赠礼",
+    "EffectUniversal": "造成伤害回复15%生命；击杀获得攻击力层数（每层+5，最多10层）。",
+    "EffectBattle": "造成伤害回复15%生命；击杀获得攻击力层数（每层+5，最多10层）。",
+    "EffectFight": "造成伤害回复15%生命；击杀获得攻击力层数（每层+5，最多10层）。",
+    "Description": "造成伤害回复15%生命；击杀获得攻击力层数（每层+5，最多10层）。"
+  },
+  "EQUIP_AIO_CRUELTY": {
+    "Name": "残酷",
+    "EffectUniversal": "对生命低于40%的目标额外造成15%伤害；你的伤害处决生命低于8%的单位（装备特效伤害除外）。",
+    "EffectBattle": "对生命低于40%的目标额外造成15%伤害；你的伤害处决生命低于8%的单位（装备特效伤害除外）。",
+    "EffectFight": "对生命低于40%的目标额外造成15%伤害；你的伤害处决生命低于8%的单位（装备特效伤害除外）。",
+    "Description": "对生命低于40%的目标额外造成15%伤害；你的伤害处决生命低于8%的单位（装备特效伤害除外）。"
+  },
+  "EQUIP_AIO_CARNIVOROUS_AXE": {
+    "Name": "食肉之斧",
+    "EffectUniversal": "造成伤害回复8%生命；击杀或助攻获得成长层数，每层+3攻击力与+15最大生命值（最多10层）。",
+    "EffectBattle": "造成伤害回复8%生命；击杀或助攻获得成长层数，每层+3攻击力与+15最大生命值（最多10层）。",
+    "EffectFight": "造成伤害回复8%生命；击杀或助攻获得成长层数，每层+3攻击力与+15最大生命值（最多10层）。",
+    "Description": "造成伤害回复8%生命；击杀或助攻获得成长层数，每层+3攻击力与+15最大生命值（最多10层）。"
+  },
+  "EQUIP_AIO_HEXTECH_BOLTSLING": {
+    "Name": "海克斯弹弓",
+    "EffectUniversal": "每第4次攻击电弧跳向目标附近其他敌方英雄并减速主要目标，同时获得5层移速充能。",
+    "EffectBattle": "每第4次攻击电弧跳向目标附近其他敌方英雄并减速主要目标，同时获得5层移速充能。",
+    "EffectFight": "每第4次攻击电弧跳向目标附近其他敌方英雄并减速主要目标，同时获得5层移速充能。",
+    "Description": "每第4次攻击电弧跳向目标附近其他敌方英雄并减速主要目标，同时获得5层移速充能。"
+  },
+  "EQUIP_AIO_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "破碎王后之冕",
+    "EffectUniversal": "每阶段若没有护盾，获得150点护盾；拥有护盾时攻击力+30。",
+    "EffectBattle": "每阶段若没有护盾，获得150点护盾；拥有护盾时攻击力+30。",
+    "EffectFight": "每阶段若没有护盾，获得150点护盾；拥有护盾时攻击力+30。",
+    "Description": "每阶段若没有护盾，获得150点护盾；拥有护盾时攻击力+30。"
+  },
+  "EQUIP_AIO_NIGHT_HARVESTER": {
+    "Name": "暗夜收割者",
+    "EffectUniversal": "造成伤害时若冷却就绪，额外造成90+40%攻击力的魔法伤害，回复50点生命并获得5层移速充能（冷却4回合）。",
+    "EffectBattle": "造成伤害时若冷却就绪，额外造成90+40%攻击力的魔法伤害，回复50点生命并获得5层移速充能（冷却4回合）。",
+    "EffectFight": "造成伤害时若冷却就绪，额外造成90+40%攻击力的魔法伤害，回复50点生命并获得5层移速充能（冷却4回合）。",
+    "Description": "造成伤害时若冷却就绪，额外造成90+40%攻击力的魔法伤害，回复50点生命并获得5层移速充能（冷却4回合）。"
+  },
+  "EQUIP_AIO_RIFTMAKER": {
+    "Name": "峡谷制造者",
+    "EffectUniversal": "每阶段获得1层峡谷层数（最多5层），每层+4攻击力；造成伤害按层数回复生命（每层2%）。",
+    "EffectBattle": "每阶段获得1层峡谷层数（最多5层），每层+4攻击力；造成伤害按层数回复生命（每层2%）。",
+    "EffectFight": "每阶段获得1层峡谷层数（最多5层），每层+4攻击力；造成伤害按层数回复生命（每层2%）。",
+    "Description": "每阶段获得1层峡谷层数（最多5层），每层+4攻击力；造成伤害按层数回复生命（每层2%）。"
+  },
+  "EQUIP_AIO_STRIDEBREAKER": {
+    "Name": "挺进破坏者",
+    "EffectUniversal": "每阶段获得1层移速充能；每4阶段获得一张挺进横扫牌。",
+    "EffectBattle": "每阶段获得1层移速充能；每4阶段获得一张挺进横扫牌。",
+    "EffectFight": "每阶段获得1层移速充能；每4阶段获得一张挺进横扫牌。",
+    "Description": "每阶段获得1层移速充能；每4阶段获得一张挺进横扫牌。"
+  },
+  "EQUIP_AIO_SUNDERED_SKY": {
+    "Name": "破舰者",
+    "EffectUniversal": "冷却就绪时攻击额外造成80%攻击力伤害，并回复已损失生命的10%（冷却4回合）。",
+    "EffectBattle": "冷却就绪时攻击额外造成80%攻击力伤害，并回复已损失生命的10%（冷却4回合）。",
+    "EffectFight": "冷却就绪时攻击额外造成80%攻击力伤害，并回复已损失生命的10%（冷却4回合）。",
+    "Description": "冷却就绪时攻击额外造成80%攻击力伤害，并回复已损失生命的10%（冷却4回合）。"
+  },
+  "EQUIP_AIO_UNENDING_DESPAIR": {
+    "Name": "无终恨意",
+    "EffectUniversal": "每阶段汲取2格内敌方英雄3%最大生命值的魔法伤害，并回复总汲取量的50%。",
+    "EffectBattle": "每阶段汲取2格内敌方英雄3%最大生命值的魔法伤害，并回复总汲取量的50%。",
+    "EffectFight": "每阶段汲取2格内敌方英雄3%最大生命值的魔法伤害，并回复总汲取量的50%。",
+    "Description": "每阶段汲取2格内敌方英雄3%最大生命值的魔法伤害，并回复总汲取量的50%。"
+  },
+  "EQUIP_AIO_STERAKS_GAGE": {
+    "Name": "斯特拉克的挑战护手",
+    "EffectUniversal": "生命降至35%以下时获得25%最大生命值的护盾、净化负面状态并获得攻击力层数（冷却8回合）。",
+    "EffectBattle": "生命降至35%以下时获得25%最大生命值的护盾、净化负面状态并获得攻击力层数（冷却8回合）。",
+    "EffectFight": "生命降至35%以下时获得25%最大生命值的护盾、净化负面状态并获得攻击力层数（冷却8回合）。",
+    "Description": "生命降至35%以下时获得25%最大生命值的护盾、净化负面状态并获得攻击力层数（冷却8回合）。"
+  },
+  "EQUIP_AIO_CRYPTBLOOM": {
+    "Name": "深红绽放",
+    "EffectUniversal": "每阶段获得2层技能急速充能；击杀时治疗所有友方英雄100点。",
+    "EffectBattle": "每阶段获得2层技能急速充能；击杀时治疗所有友方英雄100点。",
+    "EffectFight": "每阶段获得2层技能急速充能；击杀时治疗所有友方英雄100点。",
+    "Description": "每阶段获得2层技能急速充能；击杀时治疗所有友方英雄100点。"
+  },
+  "EQUIP_AIO_PROFANE_HYDRA": {
+    "Name": "亵渎九头蛇",
+    "EffectUniversal": "攻击溅射目标附近其他敌方英雄，造成40%伤害值的物理伤害；你的伤害处决生命低于5%的单位。",
+    "EffectBattle": "攻击溅射目标附近其他敌方英雄，造成40%伤害值的物理伤害；你的伤害处决生命低于5%的单位。",
+    "EffectFight": "攻击溅射目标附近其他敌方英雄，造成40%伤害值的物理伤害；你的伤害处决生命低于5%的单位。",
+    "Description": "攻击溅射目标附近其他敌方英雄，造成40%伤害值的物理伤害；你的伤害处决生命低于5%的单位。"
+  },
+  "EQUIP_AIO_ANATHEMAS_CHAINS": {
+    "Name": "厌恨锁链",
+    "EffectUniversal": "每阶段标记攻击力最高的敌方英雄，使其减速并易伤10%，持续2回合；提供10点物理与魔法伤害抗性。",
+    "EffectBattle": "每阶段标记攻击力最高的敌方英雄，使其减速并易伤10%，持续2回合；提供10点物理与魔法伤害抗性。",
+    "EffectFight": "每阶段标记攻击力最高的敌方英雄，使其减速并易伤10%，持续2回合；提供10点物理与魔法伤害抗性。",
+    "Description": "每阶段标记攻击力最高的敌方英雄，使其减速并易伤10%，持续2回合；提供10点物理与魔法伤害抗性。"
+  },
+  "EQUIP_AIO_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "范达姆的掠夺者",
+    "EffectUniversal": "攻击无视25%护甲；暴击时额外获得10金币。",
+    "EffectBattle": "攻击无视25%护甲；暴击时额外获得10金币。",
+    "EffectFight": "攻击无视25%护甲；暴击时额外获得10金币。",
+    "Description": "攻击无视25%护甲；暴击时额外获得10金币。"
+  },
+  "EQUIP_AIO_ODYNS_VEIL": {
+    "Name": "奥丁面纱",
+    "EffectUniversal": "提供20点魔法伤害抗性；受到魔法伤害时获得相当于伤害25%的护盾；每阶段获得50点护盾。",
+    "EffectBattle": "提供20点魔法伤害抗性；受到魔法伤害时获得相当于伤害25%的护盾；每阶段获得50点护盾。",
+    "EffectFight": "提供20点魔法伤害抗性；受到魔法伤害时获得相当于伤害25%的护盾；每阶段获得50点护盾。",
+    "Description": "提供20点魔法伤害抗性；受到魔法伤害时获得相当于伤害25%的护盾；每阶段获得50点护盾。"
+  },
+  "EQUIP_AIO_HEXTECH_SWEEPER": {
+    "Name": "海克斯清扫者",
+    "EffectUniversal": "每阶段获得2层技能急速充能，并减速2格内敌方英雄；每4阶段获得一张海克斯清扫牌。",
+    "EffectBattle": "每阶段获得2层技能急速充能，并减速2格内敌方英雄；每4阶段获得一张海克斯清扫牌。",
+    "EffectFight": "每阶段获得2层技能急速充能，并减速2格内敌方英雄；每4阶段获得一张海克斯清扫牌。",
+    "Description": "每阶段获得2层技能急速充能，并减速2格内敌方英雄；每4阶段获得一张海克斯清扫牌。"
+  },
+  "EQUIP_AIO_RITE_OF_RUIN": {
+    "Name": "毁灭仪式",
+    "EffectUniversal": "造成伤害获得1层仪式层数；达到5层时消耗全部层数，对目标及其附近敌方英雄造成120+50%攻击力的魔法伤害并使其易伤。",
+    "EffectBattle": "造成伤害获得1层仪式层数；达到5层时消耗全部层数，对目标及其附近敌方英雄造成120+50%攻击力的魔法伤害并使其易伤。",
+    "EffectFight": "造成伤害获得1层仪式层数；达到5层时消耗全部层数，对目标及其附近敌方英雄造成120+50%攻击力的魔法伤害并使其易伤。",
+    "Description": "造成伤害获得1层仪式层数；达到5层时消耗全部层数，对目标及其附近敌方英雄造成120+50%攻击力的魔法伤害并使其易伤。"
+  },
+  "EQUIP_AIO_DEMONIC_EMBRACE": {
+    "Name": "恶魔之拥",
+    "EffectUniversal": "最大生命值的2%转化为攻击力；造成伤害时点燃目标3回合。",
+    "EffectBattle": "最大生命值的2%转化为攻击力；造成伤害时点燃目标3回合。",
+    "EffectFight": "最大生命值的2%转化为攻击力；造成伤害时点燃目标3回合。",
+    "Description": "最大生命值的2%转化为攻击力；造成伤害时点燃目标3回合。"
+  },
+  "EQUIP_AIO_HEMOMANCERS_HELM": {
+    "Name": "血法师头盔",
+    "EffectUniversal": "治疗效果提升15%；造成伤害回复12%生命。",
+    "EffectBattle": "治疗效果提升15%；造成伤害回复12%生命。",
+    "EffectFight": "治疗效果提升15%；造成伤害回复12%生命。",
+    "Description": "治疗效果提升15%；造成伤害回复12%生命。"
+  },
+  "EQUIP_AIO_EMPYREAN_PROMISE": {
+    "Name": "天界承诺",
+    "EffectUniversal": "每阶段为生命比例最低的友方英雄提供80点护盾；若其生命低于40%，再治疗其120点。",
+    "EffectBattle": "每阶段为生命比例最低的友方英雄提供80点护盾；若其生命低于40%，再治疗其120点。",
+    "EffectFight": "每阶段为生命比例最低的友方英雄提供80点护盾；若其生命低于40%，再治疗其120点。",
+    "Description": "每阶段为生命比例最低的友方英雄提供80点护盾；若其生命低于40%，再治疗其120点。"
+  },
+  "EQUIP_AIO_REVERBERATION": {
+    "Name": "回响",
+    "EffectUniversal": "每第3次非攻击伤害回响一次，额外造成25%伤害值的魔法伤害。",
+    "EffectBattle": "每第3次非攻击伤害回响一次，额外造成25%伤害值的魔法伤害。",
+    "EffectFight": "每第3次非攻击伤害回响一次，额外造成25%伤害值的魔法伤害。",
+    "Description": "每第3次非攻击伤害回响一次，额外造成25%伤害值的魔法伤害。"
+  },
+  "EQUIP_AIO_PYROMANCERS_CLOAK": {
+    "Name": "火焰法师斗篷",
+    "EffectUniversal": "提供15点魔法伤害抗性；每阶段点燃2格内敌方英雄3回合。",
+    "EffectBattle": "提供15点魔法伤害抗性；每阶段点燃2格内敌方英雄3回合。",
+    "EffectFight": "提供15点魔法伤害抗性；每阶段点燃2格内敌方英雄3回合。",
+    "Description": "提供15点魔法伤害抗性；每阶段点燃2格内敌方英雄3回合。"
+  },
+  "EQUIP_AIO_DEATHFIRE_GRASP": {
+    "Name": "冥火之拥",
+    "EffectUniversal": "每阶段获得2层技能急速充能；每4阶段获得一张冥火爆发牌。",
+    "EffectBattle": "每阶段获得2层技能急速充能；每4阶段获得一张冥火爆发牌。",
+    "EffectFight": "每阶段获得2层技能急速充能；每4阶段获得一张冥火爆发牌。",
+    "Description": "每阶段获得2层技能急速充能；每4阶段获得一张冥火爆发牌。"
+  },
+  "EQUIP_AIO_SWORD_OF_THE_DIVINE": {
+    "Name": "神圣之剑",
+    "EffectUniversal": "每阶段获得2层技能急速充能；每第3次攻击额外造成100%攻击力伤害。",
+    "EffectBattle": "每阶段获得2层技能急速充能；每第3次攻击额外造成100%攻击力伤害。",
+    "EffectFight": "每阶段获得2层技能急速充能；每第3次攻击额外造成100%攻击力伤害。",
+    "Description": "每阶段获得2层技能急速充能；每第3次攻击额外造成100%攻击力伤害。"
+  },
+  "EQUIP_AIO_MADREDS_BLOODRAZOR": {
+    "Name": "麦瑞德血爪",
+    "EffectUniversal": "每阶段获得2层技能急速充能；攻击额外造成目标当前生命3%的魔法伤害。",
+    "EffectBattle": "每阶段获得2层技能急速充能；攻击额外造成目标当前生命3%的魔法伤害。",
+    "EffectFight": "每阶段获得2层技能急速充能；攻击额外造成目标当前生命3%的魔法伤害。",
+    "Description": "每阶段获得2层技能急速充能；攻击额外造成目标当前生命3%的魔法伤害。"
+  },
+  "EQUIP_AIO_LEVIATHAN": {
+    "Name": "利维坦",
+    "EffectUniversal": "击杀或助攻获得1层利维坦层数（最多10层），每层+3攻击力、+15最大生命值与+2护甲；死亡时失去一半层数。",
+    "EffectBattle": "击杀或助攻获得1层利维坦层数（最多10层），每层+3攻击力、+15最大生命值与+2护甲；死亡时失去一半层数。",
+    "EffectFight": "击杀或助攻获得1层利维坦层数（最多10层），每层+3攻击力、+15最大生命值与+2护甲；死亡时失去一半层数。",
+    "Description": "击杀或助攻获得1层利维坦层数（最多10层），每层+3攻击力、+15最大生命值与+2护甲；死亡时失去一半层数。"
+  },
+  "EQUIP_AIO_ADAPTIVE_HELM": {
+    "Name": "适应性头盔",
+    "EffectUniversal": "受到物理或魔法伤害时获得对应抗性层数（每层+5，最多6层）。",
+    "EffectBattle": "受到物理或魔法伤害时获得对应抗性层数（每层+5，最多6层）。",
+    "EffectFight": "受到物理或魔法伤害时获得对应抗性层数（每层+5，最多6层）。",
+    "Description": "受到物理或魔法伤害时获得对应抗性层数（每层+5，最多6层）。"
+  },
+  "EQUIP_AIO_AEGIS_OF_THE_LEGION": {
+    "Name": "军团圣盾",
+    "EffectUniversal": "提供10点物理与魔法伤害抗性；每阶段使2格内友方英雄获得护甲与抗性层数（持续2回合）。",
+    "EffectBattle": "提供10点物理与魔法伤害抗性；每阶段使2格内友方英雄获得护甲与抗性层数（持续2回合）。",
+    "EffectFight": "提供10点物理与魔法伤害抗性；每阶段使2格内友方英雄获得护甲与抗性层数（持续2回合）。",
+    "Description": "提供10点物理与魔法伤害抗性；每阶段使2格内友方英雄获得护甲与抗性层数（持续2回合）。"
+  },
+  "EQUIP_AIO_LUDENS_TEMPEST": {
+    "Name": "卢登的风暴",
+    "EffectUniversal": "每阶段获得2层法力与2层技能急速充能；非攻击伤害若冷却就绪，额外造成70+30%攻击力的魔法伤害并波及目标附近敌人（冷却3回合）。",
+    "EffectBattle": "每阶段获得2层法力与2层技能急速充能；非攻击伤害若冷却就绪，额外造成70+30%攻击力的魔法伤害并波及目标附近敌人（冷却3回合）。",
+    "EffectFight": "每阶段获得2层法力与2层技能急速充能；非攻击伤害若冷却就绪，额外造成70+30%攻击力的魔法伤害并波及目标附近敌人（冷却3回合）。",
+    "Description": "每阶段获得2层法力与2层技能急速充能；非攻击伤害若冷却就绪，额外造成70+30%攻击力的魔法伤害并波及目标附近敌人（冷却3回合）。"
+  },
+  "EQUIP_AIO_RADIANT_VIRTUE": {
+    "Name": "美德光辉",
+    "EffectUniversal": "每阶段治疗2格内友方英雄60点，并为自己提供60点护盾。",
+    "EffectBattle": "每阶段治疗2格内友方英雄60点，并为自己提供60点护盾。",
+    "EffectFight": "每阶段治疗2格内友方英雄60点，并为自己提供60点护盾。",
+    "Description": "每阶段治疗2格内友方英雄60点，并为自己提供60点护盾。"
+  },
+  "EQUIP_AIO_HULLBREAKER": {
+    "Name": "破舰者之心",
+    "EffectUniversal": "每阶段若2格内没有友方英雄，获得攻击力与护甲层数（最多5层）；对非英雄单位额外造成20%伤害。",
+    "EffectBattle": "每阶段若2格内没有友方英雄，获得攻击力与护甲层数（最多5层）；对非英雄单位额外造成20%伤害。",
+    "EffectFight": "每阶段若2格内没有友方英雄，获得攻击力与护甲层数（最多5层）；对非英雄单位额外造成20%伤害。",
+    "Description": "每阶段若2格内没有友方英雄，获得攻击力与护甲层数（最多5层）；对非英雄单位额外造成20%伤害。"
+  },
+  "EQUIP_AIO_BLADE_OF_THE_RUINED_KING": {
+    "Name": "破败王者之刃",
+    "EffectUniversal": "攻击额外造成目标当前生命4%的物理伤害；造成伤害回复12%生命；攻击减速目标（冷却3回合）。",
+    "EffectBattle": "攻击额外造成目标当前生命4%的物理伤害；造成伤害回复12%生命；攻击减速目标（冷却3回合）。",
+    "EffectFight": "攻击额外造成目标当前生命4%的物理伤害；造成伤害回复12%生命；攻击减速目标（冷却3回合）。",
+    "Description": "攻击额外造成目标当前生命4%的物理伤害；造成伤害回复12%生命；攻击减速目标（冷却3回合）。"
+  },
+  "EQUIP_AIO_FORCE_OF_NATURE": {
+    "Name": "自然之力",
+    "EffectUniversal": "提供15点魔法伤害抗性；受到魔法伤害获得自然层数（最多5层），每层+3魔法抗性；每阶段获得2层移速充能并回复30点生命。",
+    "EffectBattle": "提供15点魔法伤害抗性；受到魔法伤害获得自然层数（最多5层），每层+3魔法抗性；每阶段获得2层移速充能并回复30点生命。",
+    "EffectFight": "提供15点魔法伤害抗性；受到魔法伤害获得自然层数（最多5层），每层+3魔法抗性；每阶段获得2层移速充能并回复30点生命。",
+    "Description": "提供15点魔法伤害抗性；受到魔法伤害获得自然层数（最多5层），每层+3魔法抗性；每阶段获得2层移速充能并回复30点生命。"
+  },
+  "EQUIP_AIO_EXCLUSIVE_SHUANGJIN": {
+    "Name": "霜烬之心",
+    "EffectUniversal": "霜烬专属。攻击+20、生命+400、护甲+15。每阶段获得60护盾；受到伤害时获得坚甲；击杀回复10%最大生命。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ESSA": {
+    "Name": "罪业之刃",
+    "EffectUniversal": "厄萨专属。攻击+55、生命+150、暴击率+10%。每第4次造成伤害时额外造成60+40%攻击力的物理伤害；击杀回复8%最大生命。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_APHELIOS": {
+    "Name": "月华武器匣",
+    "EffectUniversal": "厄斐琉斯专属。攻击+45、生命+100、暴击率+15%。每阶段获得2技能急速充能；每第3次攻击额外造成50+30%攻击力的魔法伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_YONE": {
+    "Name": "双生之刃",
+    "EffectUniversal": "永恩专属。攻击+50、生命+150、护甲+5、暴击率+10%。造成伤害回复6%伤害值的生命；每第3次使目标易伤。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_AHRI": {
+    "Name": "灵魄宝珠",
+    "EffectUniversal": "阿狸专属。攻击+55、生命+150。每阶段获得2法力与2技能急速充能；非攻击伤害回复12%伤害值的生命并减速目标（3回合冷却）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_PYKE": {
+    "Name": "溺亡者之钩",
+    "EffectUniversal": "派克专属。攻击+55、生命+100、暴击率+10%。攻击无视25%护甲；你的伤害处决生命低于12%的单位。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KINDRED": {
+    "Name": "双生印记",
+    "EffectUniversal": "千珏专属。攻击+45、生命+150、护甲+5、暴击率+10%。每阶段标记攻击最高的敌方英雄并使其易伤；击杀或助攻获得战意。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_JHIN": {
+    "Name": "第四幕",
+    "EffectUniversal": "烬专属。攻击+50、生命+100、暴击率+20%。每第4次攻击额外造成100%攻击力的物理伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_CAMILLE": {
+    "Name": "精密腿刃",
+    "EffectUniversal": "卡蜜尔专属。攻击+50、生命+200、护甲+5。每第2次攻击额外造成50+30%攻击力的物理伤害并减速目标。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KAYN": {
+    "Name": "暗裔魔镰",
+    "EffectUniversal": "凯隐专属。攻击+50、生命+250、护甲+5。造成伤害回复10%伤害值的生命；每阶段若生命低于50%，获得120护盾（6回合冷却）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_THRESH": {
+    "Name": "引魂灯",
+    "EffectUniversal": "锤石专属。攻击+15、生命+350、护甲+10。每阶段为生命最低的友军提供70护盾；治疗或护盾友军时使其获得坚甲。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ZED": {
+    "Name": "影之匕",
+    "EffectUniversal": "劫专属。攻击+60、生命+80、暴击率+10%。造成伤害使目标易伤并额外造成40魔法伤害（2回合冷却）。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_EVELYNN": {
+    "Name": "魅影之爪",
+    "EffectUniversal": "伊芙琳专属。攻击+55、生命+120。每阶段获得2移动速度充能；对生命低于40%的目标额外造成12%伤害值的魔法伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ANIVIA": {
+    "Name": "极地之心",
+    "EffectUniversal": "艾尼维亚专属。攻击+45、生命+300、护甲+10。每阶段获得80护盾；受到伤害时减速攻击者。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_QIYANA": {
+    "Name": "元素之环",
+    "EffectUniversal": "奇亚娜专属。攻击+55、生命+120。每第3次造成伤害时减速并易伤目标，额外造成60+30%攻击力的魔法伤害。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_VIEGO": {
+    "Name": "破败王冠",
+    "EffectUniversal": "佛耶戈专属。攻击+50、生命+200、护甲+5。造成伤害回复8%伤害值的生命；击杀回复15%最大生命并获得2层战意。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KAISA": {
+    "Name": "虚空甲壳",
+    "EffectUniversal": "卡莎专属。攻击+45、生命+150、护甲+5、暴击率+10%。每第3次攻击额外造成70+30%攻击力的魔法伤害并获得50护盾。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_JANNA": {
+    "Name": "风暴之杖",
+    "EffectUniversal": "迦娜专属。攻击+20、生命+300、护甲+5。每阶段为生命最低的友军提供60护盾并获得2技能急速充能；治疗或护盾友军时使其获得疾风。",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  }
+}

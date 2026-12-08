@@ -1,0 +1,182 @@
+{
+  "TRAIT_AIO_ADC_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "每级+1%暴击率。攻击造成伤害时获得疾风层数。",
+    "Name": "走砍精通",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "协同：每3次攻击造成30/级额外伤害；若附近有友方英雄，同时回复20/级生命。",
+    "Name": "输出机器",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：击杀时回复8%生命上限并获得战意层数。代价：每级-40生命上限。",
+    "Name": "残局收割",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "阶段开始时获得6/级金币。",
+    "Name": "发育节奏",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "协同：阶段开始时若生命低于40%，获得50/级护盾；附近有友方英雄时额外+25/级。",
+    "Name": "保命走位",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：获得装备时获得50/级金币；阶段开始时获得3/级经验。代价：每级-2攻击。",
+    "Name": "装备理解",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "每级+3攻击。进入野区时获得战意层数。",
+    "Name": "野区猎手",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "协同：击杀或助攻时获得疾风层数；助攻时队伍额外回复1点战术点（每阶段至多一次）。",
+    "Name": "节奏引擎",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：击杀时获得15/级金币。代价：每级-2攻击。",
+    "Name": "资源掌控",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "阶段开始时获得5/级经验。",
+    "Name": "路线规划",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "协同：阶段开始时若附近有敌方英雄，为生命比例最低的友方英雄提供30/级护盾。",
+    "Name": "反蹲意识",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：每4个阶段队伍额外抽1张牌。代价：每级-30生命上限。",
+    "Name": "先锋指挥",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "每级+5攻击。每造成3次伤害，使目标易伤。",
+    "Name": "线权压制",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "协同：移动时获得疾风层数，并为生命比例最低的友方英雄提供20/级护盾。",
+    "Name": "游走支援",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：造成伤害时额外造成该伤害8%的魔法伤害。代价：每级-4护甲。",
+    "Name": "爆发核心",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "阶段开始时获得6/级金币。",
+    "Name": "补刀功底",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "协同：每4个阶段若附近有友方英雄，队伍额外抽1张牌。",
+    "Name": "视野布控",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：每级+5战斗速度。受到伤害时获得25/级护盾。代价：每级-3攻击。",
+    "Name": "团战站位",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "每级+4护甲。阶段开始时使附近敌方英雄迟缓。",
+    "Name": "开团先手",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "协同：每级+5%治疗效果。治疗或护盾友方英雄时，额外为其提供30/级护盾（每阶段至多一次）。",
+    "Name": "保护核心",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：每3个阶段队伍额外抽1张牌，并使附近敌方英雄易伤。代价：每级-3攻击。",
+    "Name": "视野大师",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "协同：移动时为生命比例最低的友方英雄提供25/级护盾。",
+    "Name": "游走联动",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "造成伤害时使目标迟缓，并为生命比例最低的友方英雄回复20/级生命。",
+    "Name": "消耗拉扯",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：每4个阶段队伍回复1点战术点。代价：每级-20生命上限。",
+    "Name": "指挥调度",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "每级+4攻击。阶段开始时若附近有敌方英雄，获得30/级护盾。",
+    "Name": "压线先锋",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "每级+6护甲、+40生命上限。受到伤害时获得相当于该伤害15%的护盾（每级上限20）。",
+    "Name": "孤岛守望",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：造成伤害时使目标迟缓并额外造成10/级伤害。代价：每级-3护甲。",
+    "Name": "侧翼切入",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "每级+2%经验获取。阶段开始时获得5/级金币。",
+    "Name": "抗压发育",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "阶段开始时获得4/级金币；若附近没有友方英雄，获得战意层数。",
+    "Name": "单带牵制",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "收藏：每3个阶段为生命比例最低的友方英雄提供40/级护盾。代价：每级-20生命上限。",
+    "Name": "传送支援",
+    "Status": ""
+  }
+}

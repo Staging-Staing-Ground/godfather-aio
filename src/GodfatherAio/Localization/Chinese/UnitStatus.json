@@ -1,0 +1,1588 @@
+{
+  "STATUS_AIO_GRIEVOUS_WOUNDS": {
+    "ShowName": "重伤",
+    "Name": "重伤",
+    "DefaultDescription": "受到的治疗效果降低50%。",
+    "Remain": ""
+  },
+  "STATUS_AIO_BURN": {
+    "ShowName": "折磨灼烧",
+    "Name": "折磨灼烧",
+    "DefaultDescription": "每回合受到4%最大生命值的魔法伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_ARMOR_SHRED": {
+    "ShowName": "破甲",
+    "Name": "破甲",
+    "DefaultDescription": "每层降低10点护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_MANA": {
+    "ShowName": "法力值",
+    "Name": "法力值",
+    "DefaultDescription": "每消耗20层可降低英雄技能卡费用（开发中）。",
+    "Remain": ""
+  },
+  "STATUS_AIO_ABILITY_HASTE": {
+    "ShowName": "技能急速",
+    "Name": "技能急速",
+    "DefaultDescription": "每消耗20层额外抽取1张牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_MOVE_SPEED": {
+    "ShowName": "移动速度充能",
+    "Name": "移动速度充能",
+    "DefaultDescription": "每消耗20层衍生1张游走卡（开发中）。",
+    "Remain": ""
+  },
+  "STATUS_AIO_REVIVE_STACK": {
+    "ShowName": "复活充能",
+    "Name": "复活充能",
+    "DefaultDescription": "达到10层时可复活一次。",
+    "Remain": ""
+  },
+  "STATUS_AIO_MEJAI_STACK": {
+    "ShowName": "荣耀层数",
+    "Name": "荣耀层数",
+    "DefaultDescription": "每层+5攻击力。",
+    "Remain": ""
+  },
+  "STATUS_AIO_JAKSHO_CHARGE": {
+    "ShowName": "千变者充能",
+    "Name": "千变者充能",
+    "DefaultDescription": "达到4层时获得额外护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_JAKSHO_ARMOR": {
+    "ShowName": "千变者护甲",
+    "Name": "千变者护甲",
+    "DefaultDescription": "+25护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_ROD_OF_AGES_GROWTH": {
+    "ShowName": "时光成长",
+    "Name": "时光成长",
+    "DefaultDescription": "每层提供1点攻击力与10点最大生命值（上限20层）。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HEARTSTEEL_GROWTH": {
+    "ShowName": "心之钢成长",
+    "Name": "心之钢成长",
+    "DefaultDescription": "最大生命值提升，数值等于层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_ABYSSAL_AURA": {
+    "ShowName": "深渊侵蚀",
+    "Name": "深渊侵蚀",
+    "DefaultDescription": "魔法伤害抗性降低10点。",
+    "Remain": ""
+  },
+  "STATUS_AIO_KNIGHTS_VOW_CHARGE": {
+    "ShowName": "骑士之誓充能",
+    "Name": "骑士之誓充能",
+    "DefaultDescription": "集满4层时获得一张骑士守护牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_LOCKET_CHARGE": {
+    "ShowName": "钢铁烈阳充能",
+    "Name": "钢铁烈阳充能",
+    "DefaultDescription": "集满4层时获得一张烈阳护盾牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_REDEMPTION_CHARGE": {
+    "ShowName": "救赎充能",
+    "Name": "救赎充能",
+    "DefaultDescription": "集满4层时获得一张救赎之光牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_SHURELYAS_CHARGE": {
+    "ShowName": "舒瑞娅充能",
+    "Name": "舒瑞娅充能",
+    "DefaultDescription": "集满4层时获得一张战歌疾行牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_SLOW": {
+    "Name": "迟缓",
+    "Description": "战斗速度降低（每层-5，最多3层）。"
+  },
+  "STATUS_AIO_SPEED_BUFF": {
+    "Name": "疾风",
+    "Description": "战斗速度提升（每层+5，最多3层）。"
+  },
+  "STATUS_AIO_ATTACK_BUFF": {
+    "Name": "战意",
+    "Description": "每层+5攻击力（最多10层）。"
+  },
+  "STATUS_AIO_ARMOR_BUFF": {
+    "Name": "坚甲",
+    "Description": "每层+5护甲（最多10层）。"
+  },
+  "STATUS_AIO_RESISTANCE_BUFF": {
+    "Name": "抗性强化",
+    "Description": "每层+5物理与魔法伤害抗性（最多10层）。"
+  },
+  "STATUS_AIO_VULNERABILITY": {
+    "Name": "易伤",
+    "Description": "受到的伤害提升（每层+5%，最多5层）。"
+  },
+  "STATUS_AIO_REGEN": {
+    "Name": "再生",
+    "Description": "每阶段回复生命（每层15点）。"
+  },
+  "STATUS_AIO_ADAPTIVE_PHYSICAL": {
+    "Name": "物理适应",
+    "Description": "每层+5物理伤害抗性（最多6层）。"
+  },
+  "STATUS_AIO_ADAPTIVE_MAGICAL": {
+    "Name": "魔法适应",
+    "Description": "每层+5魔法伤害抗性（最多6层）。"
+  },
+  "STATUS_AIO_MARK": {
+    "Name": "标记",
+    "Description": "减速且受到的伤害提升10%。"
+  },
+  "STATUS_AIO_STACK_DEATHS_DANCE": {
+    "Name": "死亡之舞层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_DEATHS_DANCE": {
+    "Name": "死亡之舞冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_TRINITY_FORCE": {
+    "Name": "三相之力层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_TRINITY_FORCE": {
+    "Name": "三相之力冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ECLIPSE": {
+    "Name": "星蚀层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ECLIPSE": {
+    "Name": "星蚀冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_GOREDRINKER": {
+    "Name": "渴血战斧层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_GOREDRINKER": {
+    "Name": "渴血战斧冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_SPEAR_OF_SHOJIN": {
+    "Name": "朔极之矛层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_SPEAR_OF_SHOJIN": {
+    "Name": "朔极之矛冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_GALEFORCE": {
+    "Name": "狂风之力层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_GALEFORCE": {
+    "Name": "狂风之力冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_KRAKEN_SLAYER": {
+    "Name": "海妖杀手层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_KRAKEN_SLAYER": {
+    "Name": "海妖杀手冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_IMMORTAL_SHIELDBOW": {
+    "Name": "不朽盾弓层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_IMMORTAL_SHIELDBOW": {
+    "Name": "不朽盾弓冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_BLACKFIRE_TORCH": {
+    "Name": "黑火炬层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_BLACKFIRE_TORCH": {
+    "Name": "黑火炬冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_SHADOWFLAME": {
+    "Name": "影焰层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_SHADOWFLAME": {
+    "Name": "影焰冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ZHONYAS_HOURGLASS": {
+    "Name": "中娅沙漏层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ZHONYAS_HOURGLASS": {
+    "Name": "中娅沙漏冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_EXPLOSIVE_ORB": {
+    "Name": "爆裂宝珠层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_EXPLOSIVE_ORB": {
+    "Name": "爆裂宝珠冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_EVERFROST": {
+    "Name": "永霜层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_EVERFROST": {
+    "Name": "永霜冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "德拉克萨的暮刃层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "德拉克萨的暮刃冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_PROWLERS_CLAW": {
+    "Name": "暗行者之爪层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_PROWLERS_CLAW": {
+    "Name": "暗行者之爪冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "电震漩涡刃层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "电震漩涡刃冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_MALEFIC_EMBER_AXE": {
+    "Name": "恶毒余烬斧层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_MALEFIC_EMBER_AXE": {
+    "Name": "恶毒余烬斧冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_REGICIDE": {
+    "Name": "弑君层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_REGICIDE": {
+    "Name": "弑君冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_GARGOYLE_STONEPLATE": {
+    "Name": "石像鬼石板甲层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_GARGOYLE_STONEPLATE": {
+    "Name": "石像鬼石板甲冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_MOLTEN_SHIELD": {
+    "Name": "熔火之盾层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_MOLTEN_SHIELD": {
+    "Name": "熔火之盾冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_STARRY_NIGHT_CLOAK": {
+    "Name": "星夜斗篷层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_STARRY_NIGHT_CLOAK": {
+    "Name": "星夜斗篷冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_MOONSTONE_RENEWER": {
+    "Name": "月石再生器层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_MOONSTONE_RENEWER": {
+    "Name": "月石再生器冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ARDENT_CENSER": {
+    "Name": "炽热香炉层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ARDENT_CENSER": {
+    "Name": "炽热香炉冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_MIKAELS_CRUCIBLE": {
+    "Name": "米凯尔的祝福层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_MIKAELS_CRUCIBLE": {
+    "Name": "米凯尔的祝福冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ECHOES_OF_HELIA": {
+    "Name": "海力亚的回响层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ECHOES_OF_HELIA": {
+    "Name": "海力亚的回响冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_IMPERIAL_MANDATE": {
+    "Name": "帝国指令层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_IMPERIAL_MANDATE": {
+    "Name": "帝国指令冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_GUINSOOS_RAGEBLADE": {
+    "Name": "鬼索的狂暴之刃层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_GUINSOOS_RAGEBLADE": {
+    "Name": "鬼索的狂暴之刃冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_INNERVATING_LOCKET": {
+    "Name": "激励吊坠层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_INNERVATING_LOCKET": {
+    "Name": "激励吊坠冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_SANGUINE_GIFT": {
+    "Name": "血红赠礼层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_SANGUINE_GIFT": {
+    "Name": "血红赠礼冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_CRUELTY": {
+    "Name": "残酷层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_CRUELTY": {
+    "Name": "残酷冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_CARNIVOROUS_AXE": {
+    "Name": "食肉之斧层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_CARNIVOROUS_AXE": {
+    "Name": "食肉之斧冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_HEXTECH_BOLTSLING": {
+    "Name": "海克斯弹弓层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_HEXTECH_BOLTSLING": {
+    "Name": "海克斯弹弓冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "破碎王后之冕层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "破碎王后之冕冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_NIGHT_HARVESTER": {
+    "Name": "暗夜收割者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_NIGHT_HARVESTER": {
+    "Name": "暗夜收割者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_RIFTMAKER": {
+    "Name": "峡谷制造者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_RIFTMAKER": {
+    "Name": "峡谷制造者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_STRIDEBREAKER": {
+    "Name": "挺进破坏者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_STRIDEBREAKER": {
+    "Name": "挺进破坏者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_SUNDERED_SKY": {
+    "Name": "破舰者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_SUNDERED_SKY": {
+    "Name": "破舰者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_UNENDING_DESPAIR": {
+    "Name": "无终恨意层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_UNENDING_DESPAIR": {
+    "Name": "无终恨意冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_STERAKS_GAGE": {
+    "Name": "斯特拉克的挑战护手层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_STERAKS_GAGE": {
+    "Name": "斯特拉克的挑战护手冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_CRYPTBLOOM": {
+    "Name": "深红绽放层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_CRYPTBLOOM": {
+    "Name": "深红绽放冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_PROFANE_HYDRA": {
+    "Name": "亵渎九头蛇层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_PROFANE_HYDRA": {
+    "Name": "亵渎九头蛇冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ANATHEMAS_CHAINS": {
+    "Name": "厌恨锁链层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ANATHEMAS_CHAINS": {
+    "Name": "厌恨锁链冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "范达姆的掠夺者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "范达姆的掠夺者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ODYNS_VEIL": {
+    "Name": "奥丁面纱层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ODYNS_VEIL": {
+    "Name": "奥丁面纱冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_HEXTECH_SWEEPER": {
+    "Name": "海克斯清扫者层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_HEXTECH_SWEEPER": {
+    "Name": "海克斯清扫者冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_RITE_OF_RUIN": {
+    "Name": "毁灭仪式层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_RITE_OF_RUIN": {
+    "Name": "毁灭仪式冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_DEMONIC_EMBRACE": {
+    "Name": "恶魔之拥层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_DEMONIC_EMBRACE": {
+    "Name": "恶魔之拥冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_HEMOMANCERS_HELM": {
+    "Name": "血法师头盔层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_HEMOMANCERS_HELM": {
+    "Name": "血法师头盔冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_EMPYREAN_PROMISE": {
+    "Name": "天界承诺层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_EMPYREAN_PROMISE": {
+    "Name": "天界承诺冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_REVERBERATION": {
+    "Name": "回响层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_REVERBERATION": {
+    "Name": "回响冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_PYROMANCERS_CLOAK": {
+    "Name": "火焰法师斗篷层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_PYROMANCERS_CLOAK": {
+    "Name": "火焰法师斗篷冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_DEATHFIRE_GRASP": {
+    "Name": "冥火之拥层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_DEATHFIRE_GRASP": {
+    "Name": "冥火之拥冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_SWORD_OF_THE_DIVINE": {
+    "Name": "神圣之剑层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_SWORD_OF_THE_DIVINE": {
+    "Name": "神圣之剑冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_MADREDS_BLOODRAZOR": {
+    "Name": "麦瑞德血爪层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_MADREDS_BLOODRAZOR": {
+    "Name": "麦瑞德血爪冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_LEVIATHAN": {
+    "Name": "利维坦层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_LEVIATHAN": {
+    "Name": "利维坦冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_ADAPTIVE_HELM": {
+    "Name": "适应性头盔层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_ADAPTIVE_HELM": {
+    "Name": "适应性头盔冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_AEGIS_OF_THE_LEGION": {
+    "Name": "军团圣盾层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_AEGIS_OF_THE_LEGION": {
+    "Name": "军团圣盾冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_LUDENS_TEMPEST": {
+    "Name": "卢登的风暴层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_LUDENS_TEMPEST": {
+    "Name": "卢登的风暴冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_RADIANT_VIRTUE": {
+    "Name": "美德光辉层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_RADIANT_VIRTUE": {
+    "Name": "美德光辉冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_HULLBREAKER": {
+    "Name": "破舰者之心层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_HULLBREAKER": {
+    "Name": "破舰者之心冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_BLADE_OF_THE_RUINED_KING": {
+    "Name": "破败王者之刃层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_BLADE_OF_THE_RUINED_KING": {
+    "Name": "破败王者之刃冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_STACK_FORCE_OF_NATURE": {
+    "Name": "自然之力层数",
+    "Description": "该装备的层数计数。"
+  },
+  "STATUS_AIO_COOLDOWN_FORCE_OF_NATURE": {
+    "Name": "自然之力冷却",
+    "Description": "该装备特效冷却中。"
+  },
+  "STATUS_AIO_BARON_POWER": {
+    "DefaultDescription": "击败男爵后全队获得：+15攻击、+10护甲、+150生命上限、+3战斗速度，持续15个地图回合。",
+    "Name": "男爵之力",
+    "Remain": "",
+    "ShowName": "男爵之力"
+  },
+  "STATUS_AIO_DRAGON_SOUL_CHEMTECH": {
+    "DefaultDescription": "赢下2次龙团后解锁：+10护甲；生命低于40%时受到的治疗效果+25%。",
+    "Name": "炼金龙魂",
+    "Remain": "",
+    "ShowName": "炼金龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_EARTH": {
+    "DefaultDescription": "赢下2次龙团后解锁：每个阶段开始获得60点护盾。",
+    "Name": "土龙魂",
+    "Remain": "",
+    "ShowName": "土龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_FIRE": {
+    "DefaultDescription": "赢下2次龙团后解锁：每造成3次伤害，额外造成60点魔法伤害并溅射附近敌人30点。",
+    "Name": "火龙魂",
+    "Remain": "",
+    "ShowName": "火龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_ICE": {
+    "DefaultDescription": "赢下2次龙团后解锁：造成伤害时使目标迟缓，叠满后使其易伤。",
+    "Name": "冰龙魂",
+    "Remain": "",
+    "ShowName": "冰龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WATER": {
+    "DefaultDescription": "赢下2次龙团后解锁：每个阶段开始回复40点生命并获得法力充能。",
+    "Name": "水龙魂",
+    "Remain": "",
+    "ShowName": "水龙魂"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WIND": {
+    "DefaultDescription": "赢下2次龙团后解锁：+5战斗速度，每个阶段获得移动速度充能。",
+    "Name": "风龙魂",
+    "Remain": "",
+    "ShowName": "风龙魂"
+  },
+  "STATUS_AIO_OBJECTIVE_TRACKER": {
+    "DefaultDescription": "野区目标观察（隐藏）。",
+    "Name": "目标追踪",
+    "Remain": "",
+    "ShowName": "目标追踪"
+  },
+  "STATUS_AIO_PERSONALITY_CP01": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "锋芒毕露结算",
+    "Remain": "",
+    "ShowName": "锋芒毕露结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP02": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "冷酷无情结算",
+    "Remain": "",
+    "ShowName": "冷酷无情结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP03": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "稳如磐石结算",
+    "Remain": "",
+    "ShowName": "稳如磐石结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP04": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "好胜心切结算",
+    "Remain": "",
+    "ShowName": "好胜心切结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP05": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "百折不挠结算",
+    "Remain": "",
+    "ShowName": "百折不挠结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP06": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "不知疲倦结算",
+    "Remain": "",
+    "ShowName": "不知疲倦结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP07": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "洞若观火结算",
+    "Remain": "",
+    "ShowName": "洞若观火结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP08": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "嗜血好战结算",
+    "Remain": "",
+    "ShowName": "嗜血好战结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP09": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "成人之美结算",
+    "Remain": "",
+    "ShowName": "成人之美结算"
+  },
+  "STATUS_AIO_PERSONALITY_CP10": {
+    "DefaultDescription": "层数等于本场生涯性格结算加成。",
+    "Name": "万众瞩目结算",
+    "Remain": "",
+    "ShowName": "万众瞩目结算"
+  },
+  "STATUS_AIO_RECON_REVEALED": {
+    "DefaultDescription": "被破魅明灯照出：易伤10%，战斗速度-5。",
+    "Name": "显形",
+    "Remain": "",
+    "ShowName": "显形"
+  },
+  "STATUS_AIO_SOUL_FIRE_STACK": {
+    "DefaultDescription": "火龙魂触发计数（隐藏）。",
+    "Name": "火龙魂计数",
+    "Remain": "",
+    "ShowName": "火龙魂计数"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "走砍精通冷却",
+    "Remain": "",
+    "ShowName": "走砍精通冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "输出机器冷却",
+    "Remain": "",
+    "ShowName": "输出机器冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "残局收割冷却",
+    "Remain": "",
+    "ShowName": "残局收割冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "发育节奏冷却",
+    "Remain": "",
+    "ShowName": "发育节奏冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "保命走位冷却",
+    "Remain": "",
+    "ShowName": "保命走位冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "装备理解冷却",
+    "Remain": "",
+    "ShowName": "装备理解冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "野区猎手冷却",
+    "Remain": "",
+    "ShowName": "野区猎手冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "节奏引擎冷却",
+    "Remain": "",
+    "ShowName": "节奏引擎冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "资源掌控冷却",
+    "Remain": "",
+    "ShowName": "资源掌控冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "路线规划冷却",
+    "Remain": "",
+    "ShowName": "路线规划冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "反蹲意识冷却",
+    "Remain": "",
+    "ShowName": "反蹲意识冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "先锋指挥冷却",
+    "Remain": "",
+    "ShowName": "先锋指挥冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "线权压制冷却",
+    "Remain": "",
+    "ShowName": "线权压制冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "游走支援冷却",
+    "Remain": "",
+    "ShowName": "游走支援冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "爆发核心冷却",
+    "Remain": "",
+    "ShowName": "爆发核心冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "补刀功底冷却",
+    "Remain": "",
+    "ShowName": "补刀功底冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "视野布控冷却",
+    "Remain": "",
+    "ShowName": "视野布控冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "团战站位冷却",
+    "Remain": "",
+    "ShowName": "团战站位冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "开团先手冷却",
+    "Remain": "",
+    "ShowName": "开团先手冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "保护核心冷却",
+    "Remain": "",
+    "ShowName": "保护核心冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "视野大师冷却",
+    "Remain": "",
+    "ShowName": "视野大师冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "游走联动冷却",
+    "Remain": "",
+    "ShowName": "游走联动冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "消耗拉扯冷却",
+    "Remain": "",
+    "ShowName": "消耗拉扯冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "指挥调度冷却",
+    "Remain": "",
+    "ShowName": "指挥调度冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "压线先锋冷却",
+    "Remain": "",
+    "ShowName": "压线先锋冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "孤岛守望冷却",
+    "Remain": "",
+    "ShowName": "孤岛守望冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "侧翼切入冷却",
+    "Remain": "",
+    "ShowName": "侧翼切入冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "抗压发育冷却",
+    "Remain": "",
+    "ShowName": "抗压发育冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "单带牵制冷却",
+    "Remain": "",
+    "ShowName": "单带牵制冷却"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发冷却（隐藏）。",
+    "Name": "传送支援冷却",
+    "Remain": "",
+    "ShowName": "传送支援冷却"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "走砍精通计数",
+    "Remain": "",
+    "ShowName": "走砍精通计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "输出机器计数",
+    "Remain": "",
+    "ShowName": "输出机器计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "残局收割计数",
+    "Remain": "",
+    "ShowName": "残局收割计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "发育节奏计数",
+    "Remain": "",
+    "ShowName": "发育节奏计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "保命走位计数",
+    "Remain": "",
+    "ShowName": "保命走位计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "装备理解计数",
+    "Remain": "",
+    "ShowName": "装备理解计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "野区猎手计数",
+    "Remain": "",
+    "ShowName": "野区猎手计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "节奏引擎计数",
+    "Remain": "",
+    "ShowName": "节奏引擎计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "资源掌控计数",
+    "Remain": "",
+    "ShowName": "资源掌控计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "路线规划计数",
+    "Remain": "",
+    "ShowName": "路线规划计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "反蹲意识计数",
+    "Remain": "",
+    "ShowName": "反蹲意识计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "先锋指挥计数",
+    "Remain": "",
+    "ShowName": "先锋指挥计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "线权压制计数",
+    "Remain": "",
+    "ShowName": "线权压制计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "游走支援计数",
+    "Remain": "",
+    "ShowName": "游走支援计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "爆发核心计数",
+    "Remain": "",
+    "ShowName": "爆发核心计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "补刀功底计数",
+    "Remain": "",
+    "ShowName": "补刀功底计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "视野布控计数",
+    "Remain": "",
+    "ShowName": "视野布控计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "团战站位计数",
+    "Remain": "",
+    "ShowName": "团战站位计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "开团先手计数",
+    "Remain": "",
+    "ShowName": "开团先手计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "保护核心计数",
+    "Remain": "",
+    "ShowName": "保护核心计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "视野大师计数",
+    "Remain": "",
+    "ShowName": "视野大师计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "游走联动计数",
+    "Remain": "",
+    "ShowName": "游走联动计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "消耗拉扯计数",
+    "Remain": "",
+    "ShowName": "消耗拉扯计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "指挥调度计数",
+    "Remain": "",
+    "ShowName": "指挥调度计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "压线先锋计数",
+    "Remain": "",
+    "ShowName": "压线先锋计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "孤岛守望计数",
+    "Remain": "",
+    "ShowName": "孤岛守望计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "侧翼切入计数",
+    "Remain": "",
+    "ShowName": "侧翼切入计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "抗压发育计数",
+    "Remain": "",
+    "ShowName": "抗压发育计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "单带牵制计数",
+    "Remain": "",
+    "ShowName": "单带牵制计数"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "特性触发计数（隐藏）。",
+    "Name": "传送支援计数",
+    "Remain": "",
+    "ShowName": "传送支援计数"
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_SHUANGJIN": {
+    "ShowName": "霜烬之心层数",
+    "Name": "霜烬之心层数",
+    "DefaultDescription": "霜烬之心的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_SHUANGJIN": {
+    "ShowName": "霜烬之心冷却",
+    "Name": "霜烬之心冷却",
+    "DefaultDescription": "霜烬之心冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ESSA": {
+    "ShowName": "罪业之刃层数",
+    "Name": "罪业之刃层数",
+    "DefaultDescription": "罪业之刃的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ESSA": {
+    "ShowName": "罪业之刃冷却",
+    "Name": "罪业之刃冷却",
+    "DefaultDescription": "罪业之刃冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_APHELIOS": {
+    "ShowName": "月华武器匣层数",
+    "Name": "月华武器匣层数",
+    "DefaultDescription": "月华武器匣的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_APHELIOS": {
+    "ShowName": "月华武器匣冷却",
+    "Name": "月华武器匣冷却",
+    "DefaultDescription": "月华武器匣冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_YONE": {
+    "ShowName": "双生之刃层数",
+    "Name": "双生之刃层数",
+    "DefaultDescription": "双生之刃的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_YONE": {
+    "ShowName": "双生之刃冷却",
+    "Name": "双生之刃冷却",
+    "DefaultDescription": "双生之刃冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_AHRI": {
+    "ShowName": "灵魄宝珠层数",
+    "Name": "灵魄宝珠层数",
+    "DefaultDescription": "灵魄宝珠的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_AHRI": {
+    "ShowName": "灵魄宝珠冷却",
+    "Name": "灵魄宝珠冷却",
+    "DefaultDescription": "灵魄宝珠冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_PYKE": {
+    "ShowName": "溺亡者之钩层数",
+    "Name": "溺亡者之钩层数",
+    "DefaultDescription": "溺亡者之钩的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_PYKE": {
+    "ShowName": "溺亡者之钩冷却",
+    "Name": "溺亡者之钩冷却",
+    "DefaultDescription": "溺亡者之钩冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KINDRED": {
+    "ShowName": "双生印记层数",
+    "Name": "双生印记层数",
+    "DefaultDescription": "双生印记的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KINDRED": {
+    "ShowName": "双生印记冷却",
+    "Name": "双生印记冷却",
+    "DefaultDescription": "双生印记冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_JHIN": {
+    "ShowName": "第四幕层数",
+    "Name": "第四幕层数",
+    "DefaultDescription": "第四幕的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_JHIN": {
+    "ShowName": "第四幕冷却",
+    "Name": "第四幕冷却",
+    "DefaultDescription": "第四幕冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_CAMILLE": {
+    "ShowName": "精密腿刃层数",
+    "Name": "精密腿刃层数",
+    "DefaultDescription": "精密腿刃的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_CAMILLE": {
+    "ShowName": "精密腿刃冷却",
+    "Name": "精密腿刃冷却",
+    "DefaultDescription": "精密腿刃冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KAYN": {
+    "ShowName": "暗裔魔镰层数",
+    "Name": "暗裔魔镰层数",
+    "DefaultDescription": "暗裔魔镰的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KAYN": {
+    "ShowName": "暗裔魔镰冷却",
+    "Name": "暗裔魔镰冷却",
+    "DefaultDescription": "暗裔魔镰冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_THRESH": {
+    "ShowName": "引魂灯层数",
+    "Name": "引魂灯层数",
+    "DefaultDescription": "引魂灯的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_THRESH": {
+    "ShowName": "引魂灯冷却",
+    "Name": "引魂灯冷却",
+    "DefaultDescription": "引魂灯冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ZED": {
+    "ShowName": "影之匕层数",
+    "Name": "影之匕层数",
+    "DefaultDescription": "影之匕的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ZED": {
+    "ShowName": "影之匕冷却",
+    "Name": "影之匕冷却",
+    "DefaultDescription": "影之匕冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_EVELYNN": {
+    "ShowName": "魅影之爪层数",
+    "Name": "魅影之爪层数",
+    "DefaultDescription": "魅影之爪的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_EVELYNN": {
+    "ShowName": "魅影之爪冷却",
+    "Name": "魅影之爪冷却",
+    "DefaultDescription": "魅影之爪冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ANIVIA": {
+    "ShowName": "极地之心层数",
+    "Name": "极地之心层数",
+    "DefaultDescription": "极地之心的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ANIVIA": {
+    "ShowName": "极地之心冷却",
+    "Name": "极地之心冷却",
+    "DefaultDescription": "极地之心冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_QIYANA": {
+    "ShowName": "元素之环层数",
+    "Name": "元素之环层数",
+    "DefaultDescription": "元素之环的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_QIYANA": {
+    "ShowName": "元素之环冷却",
+    "Name": "元素之环冷却",
+    "DefaultDescription": "元素之环冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_VIEGO": {
+    "ShowName": "破败王冠层数",
+    "Name": "破败王冠层数",
+    "DefaultDescription": "破败王冠的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_VIEGO": {
+    "ShowName": "破败王冠冷却",
+    "Name": "破败王冠冷却",
+    "DefaultDescription": "破败王冠冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KAISA": {
+    "ShowName": "虚空甲壳层数",
+    "Name": "虚空甲壳层数",
+    "DefaultDescription": "虚空甲壳的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KAISA": {
+    "ShowName": "虚空甲壳冷却",
+    "Name": "虚空甲壳冷却",
+    "DefaultDescription": "虚空甲壳冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_JANNA": {
+    "ShowName": "风暴之杖层数",
+    "Name": "风暴之杖层数",
+    "DefaultDescription": "风暴之杖的计数层数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_JANNA": {
+    "ShowName": "风暴之杖冷却",
+    "Name": "风暴之杖冷却",
+    "DefaultDescription": "风暴之杖冷却中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JANNA_TAILWIND": {
+    "ShowName": "顺风",
+    "Name": "顺风",
+    "DefaultDescription": "迦娜的顺风庇护：获得护盾与速度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARGES": {
+    "ShowName": "灵魄充能",
+    "Name": "灵魄充能",
+    "DefaultDescription": "每层+5攻击，追击时消耗。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARMED": {
+    "ShowName": "魅惑",
+    "Name": "魅惑",
+    "DefaultDescription": "被阿狸魅惑：更易受到伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_EGG_CD": {
+    "ShowName": "涅槃冷却",
+    "Name": "涅槃冷却",
+    "DefaultDescription": "冰蛋涅槃正在冷却。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_CHILLED": {
+    "ShowName": "冰冻",
+    "Name": "冰冻",
+    "DefaultDescription": "被艾尼维亚冰冻，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_WEAPON": {
+    "ShowName": "武器轮转",
+    "Name": "武器轮转",
+    "DefaultDescription": "厄斐琉斯当前武器序号。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_CHAKRAMS": {
+    "ShowName": "飞轮",
+    "Name": "飞轮",
+    "DefaultDescription": "每层+4攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_Q_WINDOW": {
+    "ShowName": "第二踢窗口",
+    "Name": "第二踢窗口",
+    "DefaultDescription": "卡蜜尔第二踢窗口已打开。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_LOCKED": {
+    "ShowName": "海克斯最后通牒",
+    "Name": "海克斯最后通牒",
+    "DefaultDescription": "被卡蜜尔锁定，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_SIN": {
+    "ShowName": "罪业",
+    "Name": "罪业",
+    "DefaultDescription": "每层+2攻击，叠满释放大赦。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_ABSOLUTION": {
+    "ShowName": "大赦",
+    "Name": "大赦",
+    "DefaultDescription": "大赦期间攻击与续航提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_STEALTH": {
+    "ShowName": "恶魔魅影",
+    "Name": "恶魔魅影",
+    "DefaultDescription": "伊芙琳潜行中，速度提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_ALLURE": {
+    "ShowName": "引诱",
+    "Name": "引诱",
+    "DefaultDescription": "被伊芙琳引诱，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JHIN_SHOTS": {
+    "ShowName": "子弹计数",
+    "Name": "子弹计数",
+    "DefaultDescription": "烬当前弹仓计数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAISA_PLASMA": {
+    "ShowName": "电浆",
+    "Name": "电浆",
+    "DefaultDescription": "电浆叠层，叠满引爆。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_MELEE_PROGRESS": {
+    "ShowName": "暗裔进度",
+    "Name": "暗裔进度",
+    "DefaultDescription": "与近战交手积累的暗裔进度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RANGED_PROGRESS": {
+    "ShowName": "影流进度",
+    "Name": "影流进度",
+    "DefaultDescription": "与远程交手积累的影流进度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RHAAST": {
+    "ShowName": "暗裔形态",
+    "Name": "暗裔形态",
+    "DefaultDescription": "暗裔形态：造成伤害回复生命。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_SHADOW": {
+    "ShowName": "影流形态",
+    "Name": "影流形态",
+    "DefaultDescription": "影流形态：现身首击爆发。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_MARKS": {
+    "ShowName": "千珏印记",
+    "Name": "千珏印记",
+    "DefaultDescription": "每层+2攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_RESPITE": {
+    "ShowName": "羊灵生息",
+    "Name": "羊灵生息",
+    "DefaultDescription": "羊灵生息庇护中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_PYKE_CHAIN": {
+    "ShowName": "涌泉之恨连锁",
+    "Name": "涌泉之恨连锁",
+    "DefaultDescription": "处决连锁中，速度提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_RIVER": {
+    "ShowName": "河流附魔",
+    "Name": "河流附魔",
+    "DefaultDescription": "河流附魔：命中禁锢。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_BRUSH": {
+    "ShowName": "草丛附魔",
+    "Name": "草丛附魔",
+    "DefaultDescription": "草丛附魔：命中隐身加速。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_ROCK": {
+    "ShowName": "岩石附魔",
+    "Name": "岩石附魔",
+    "DefaultDescription": "岩石附魔：对残血增伤。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ELEMENT_CYCLE": {
+    "ShowName": "元素轮转",
+    "Name": "元素轮转",
+    "DefaultDescription": "奇亚娜元素轮转计数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_GROWTH": {
+    "ShowName": "霜甲成长",
+    "Name": "霜甲成长",
+    "DefaultDescription": "每层+1护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_EMBER_FORM": {
+    "ShowName": "烬形态",
+    "Name": "烬形态",
+    "DefaultDescription": "烬形态：爆发提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_THRESH_SOULS": {
+    "ShowName": "灵魂",
+    "Name": "灵魂",
+    "DefaultDescription": "每层+1护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SOULS": {
+    "ShowName": "君王之剑",
+    "Name": "君王之剑",
+    "DefaultDescription": "每层+2攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SWORD": {
+    "ShowName": "七剑轮转",
+    "Name": "七剑轮转",
+    "DefaultDescription": "佛耶戈当前剑序号。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_STEEL": {
+    "ShowName": "剑势",
+    "Name": "剑势",
+    "DefaultDescription": "剑势叠层，叠满释放旋风。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT": {
+    "ShowName": "灵体出窍",
+    "Name": "灵体出窍",
+    "DefaultDescription": "灵体出窍中，记录造成的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT_RECORD": {
+    "ShowName": "灵体记录",
+    "Name": "灵体记录",
+    "DefaultDescription": "灵体期间记录的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_SHADOWS": {
+    "ShowName": "影分身",
+    "Name": "影分身",
+    "DefaultDescription": "每层+5攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_DEATH_MARK": {
+    "ShowName": "死亡印记",
+    "Name": "死亡印记",
+    "DefaultDescription": "死亡印记记录受到的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_MARK_RECORD": {
+    "ShowName": "印记记录",
+    "Name": "印记记录",
+    "DefaultDescription": "印记窗口内记录的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED": {
+    "ShowName": "优势形态",
+    "Name": "优势形态",
+    "DefaultDescription": "总进度达100时锁定的优势形态。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_BASELINE": {
+    "ShowName": "劣势进度基线",
+    "Name": "劣势进度基线",
+    "DefaultDescription": "优势形态解锁时劣势侧的进度，劣势侧需在此基础上再积累50点。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_WAIT_ROUNDS": {
+    "ShowName": "形态等待",
+    "Name": "形态等待",
+    "DefaultDescription": "优势形态解锁后等待的阶段数，满10阶段解锁劣势形态。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED_CARD": {
+    "ShowName": "优势形态卡已发放",
+    "Name": "优势形态卡已发放",
+    "DefaultDescription": "优势形态变身卡已加入手牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_CARD": {
+    "ShowName": "劣势形态卡已发放",
+    "Name": "劣势形态卡已发放",
+    "DefaultDescription": "劣势形态变身卡已加入手牌。",
+    "Remain": ""
+  }
+}

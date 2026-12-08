@@ -1,0 +1,282 @@
+{
+ "AIO_ABILITY_AHRI_CHARM": {
+  "Description": "Charms an enemy, opening a brief engage window, and banks a spirit charge on hit.",
+  "Name": "Charm"
+ },
+ "AIO_ABILITY_AHRI_SPIRIT_CHARGES": {
+  "Description": "Orb and Charm hits bank spirit charges (max 3); spend a charge to dash in pursuit.",
+  "Name": "Spirit Charges"
+ },
+ "AIO_ABILITY_AHRI_SPIRIT_RUSH": {
+  "Description": "Spends spirit charges on repeated dashes to run down wounded targets; more charges, more pursuit damage.",
+  "Name": "Spirit Rush"
+ },
+ "AIO_ABILITY_ANIVIA_GLACIAL_STORM": {
+  "Description": "Summons a glacial storm that drains and chills enemies; chilled targets take bonus Frostbite damage.",
+  "Name": "Glacial Storm"
+ },
+ "AIO_ABILITY_ANIVIA_ICE_WALL": {
+  "Description": "Raises an ice wall that splits the field and cuts off enemy movement and reinforcement routes.",
+  "Name": "Ice Wall"
+ },
+ "AIO_ABILITY_ANIVIA_REBIRTH": {
+  "Description": "Lethal damage turns her into an egg; if it survives two rounds she revives at half HP. A destroyed egg starts a long cooldown.",
+  "Name": "Rebirth"
+ },
+ "AIO_ABILITY_APHELIOS_CHAKRAMS": {
+  "Description": "The white blade stacks chakrams as it attacks; more chakrams mean more bonus damage.",
+  "Name": "Chakrams"
+ },
+ "AIO_ABILITY_APHELIOS_MOONFALL": {
+  "Description": "Fires moonlight forward and detonates it on every enemy hit with the current main weapon.",
+  "Name": "Moonfall"
+ },
+ "AIO_ABILITY_APHELIOS_WEAPON_ROTATION": {
+  "Description": "Five weapons rotate in a fixed queue; the main/offhand pair shares ammo and rotates when it runs dry.",
+  "Name": "Weapon Rotation"
+ },
+ "AIO_ABILITY_CAMILLE_HOOKSHOT_PURSUIT": {
+  "Description": "Hookshots in close and keeps pursuing the locked-down core.",
+  "Name": "Hookshot Pursuit"
+ },
+ "AIO_ABILITY_CAMILLE_TWO_KICKS": {
+  "Description": "The first kick deals physical damage and opens a brief window; the second kick inside it converts part of its damage to true damage.",
+  "Name": "Precision Two Kicks"
+ },
+ "AIO_ABILITY_CAMILLE_ULTIMATUM": {
+  "Description": "Marks a duelling zone that locks one enemy in; she deals bonus damage to that target, more if it is isolated.",
+  "Name": "Duel Ultimatum"
+ },
+ "AIO_ABILITY_ESSA_ABSOLUTION": {
+  "Description": "At twelve Sin, unleash Absolution: spend all Sin, extend the fight, and gain damage and sustain; takedowns during Absolution extend it further (capped).",
+  "Name": "Absolution"
+ },
+ "AIO_ABILITY_ESSA_BLADE_OF_SIN": {
+  "Description": "Blade strikes build Sin, critical strikes build one extra; Sin caps at twelve stacks.",
+  "Name": "Blade of Sin"
+ },
+ "AIO_ABILITY_ESSA_CALAMITY_FLURRY": {
+  "Description": "A flurry of calamity strikes builds Sin quickly, on a cooldown.",
+  "Name": "Calamity Flurry"
+ },
+ "AIO_ABILITY_EVELYNN_ALLURE": {
+  "Description": "Curses a target with Allure; after a charge-up it charms them, and they may retreat while it charges.",
+  "Name": "Allure"
+ },
+ "AIO_ABILITY_EVELYNN_FINISHER": {
+  "Description": "Appears to finish low-HP targets, dealing more the lower they are, then slips back into stealth.",
+  "Name": "Finishing Appearance"
+ },
+ "AIO_ABILITY_EVELYNN_STEALTH": {
+  "Description": "Jungle only: stealthed on the map to bait opponents; the recon lamp reveals her for several rounds.",
+  "Name": "Shadow Stealth"
+ },
+ "AIO_ABILITY_JANNA_TAILWIND": {
+  "Description": "Tailwind binds an ally and discounts their skill cards; wind abilities protect allies.",
+  "Name": "Tailwind"
+ },
+ "AIO_ABILITY_JHIN_CURTAIN_CALL": {
+  "Description": "Sets up and fires four shots; the final shot can crit and finishes the target.",
+  "Name": "Curtain Call"
+ },
+ "AIO_ABILITY_JHIN_FOUR_SHOTS": {
+  "Description": "Four shots per cycle; the fourth always crits with missing-HP bonus, then he reloads. Critical stats convert to attack.",
+  "Name": "Four Shots"
+ },
+ "AIO_ABILITY_JHIN_GRENADE": {
+  "Description": "Throws a grenade that bounces between enemies, growing stronger with each bounce.",
+  "Name": "Bouncing Grenade"
+ },
+ "AIO_ABILITY_KAISA_KILLER_INSTINCT": {
+  "Description": "Dashes to a plasma-marked enemy with a shield to finish them up close.",
+  "Name": "Killer Instinct"
+ },
+ "AIO_ABILITY_KAISA_PLASMA": {
+  "Description": "Attacks stack plasma on a target (max 5); a full stack ruptures with missing-HP bonus damage.",
+  "Name": "Plasma"
+ },
+ "AIO_ABILITY_KAISA_VOID_SEEKER": {
+  "Description": "Fires Void Seeker at range, applying two plasma stacks on hit.",
+  "Name": "Void Seeker"
+ },
+ "AIO_ABILITY_KAYN_FORM_CHOICE": {
+  "Description": "Melee combat builds Rhaast progress, ranged combat Shadow Assassin progress. At 100 total progress the higher side unlocks at once and grants its form card; the other side unlocks after +50 more of its own progress or waiting 10 phases. Play the Rhaast/Shadow card to transform.",
+  "Name": "Form Choice"
+ },
+ "AIO_ABILITY_KAYN_REAPING_SLASH": {
+  "Description": "Sweeps his scythe and dashes; as Rhaast he heals from the damage dealt.",
+  "Name": "Reaping Slash"
+ },
+ "AIO_ABILITY_KAYN_SHADOW_STEP": {
+  "Description": "Slips through terrain to flank; as the Shadow Assassin his opening strike carries burst bonus damage.",
+  "Name": "Shadow Step"
+ },
+ "AIO_ABILITY_KINDRED_ARROWS": {
+  "Description": "Dashes and looses three arrows, each applying on-hit effects separately.",
+  "Name": "Three Arrows"
+ },
+ "AIO_ABILITY_KINDRED_LAMBS_RESPITE": {
+  "Description": "Lamb's Respite: allies inside cannot drop below an HP floor, then heal when it ends.",
+  "Name": "Lamb's Respite"
+ },
+ "AIO_ABILITY_KINDRED_MARKS": {
+  "Description": "Hunting marked prey and invading the jungle stack marks; each mark raises attack bonus.",
+  "Name": "Marks"
+ },
+ "AIO_ABILITY_PYKE_DEATH_FROM_BELOW": {
+  "Description": "Leaps to execute enemies below the line and shares the spoils; a successful execute can be cast again.",
+  "Name": "Death from Below"
+ },
+ "AIO_ABILITY_PYKE_EXECUTE_LINE": {
+  "Description": "Penetration raises the execute line; targets below it can be executed, and executes chain.",
+  "Name": "Execute Line"
+ },
+ "AIO_ABILITY_PYKE_HOOK": {
+  "Description": "Hooks a backline enemy into danger, then chases with a stun.",
+  "Name": "Hook"
+ },
+ "AIO_ABILITY_QIYANA_ELEMENTAL_ENCHANT": {
+  "Description": "Draws an element from river, brush or rock terrain to enchant her blade; swapping terrain swaps the enchant.",
+  "Name": "Elemental Enchant"
+ },
+ "AIO_ABILITY_QIYANA_SUPREME_DISPLAY": {
+  "Description": "Unleashes a shockwave that locks down a terrain zone, stunning enemies inside it for burst damage.",
+  "Name": "Supreme Display"
+ },
+ "AIO_ABILITY_QIYANA_TERRAIN_BLADE": {
+  "Description": "Strikes with the enchanted blade: river roots, brush stealths, rock deals bonus damage to wounded targets. The strike spends the enchant.",
+  "Name": "Terrain Blade"
+ },
+ "AIO_ABILITY_SHUANGJIN_EMBERGUARD_AEGIS": {
+  "Description": "In frost form, shields an ally for an amount that scales with armor growth, covering the tank-protection role.",
+  "Name": "Emberguard Aegis"
+ },
+ "AIO_ABILITY_SHUANGJIN_FROSTPLATE_GROWTH": {
+  "Description": "Armor grows permanently through fights (capped); the growth strengthens both frost-form protection and ember-form burst.",
+  "Name": "Frostplate Growth"
+ },
+ "AIO_ABILITY_SHUANGJIN_FROST_EMBER_TRANSFORM": {
+  "Description": "Transforms into ember form for a few rounds with a burst bonus fed by armor growth; then cools down, and cannot shield allies while transformed.",
+  "Name": "Frost-Ember Transformation"
+ },
+ "AIO_ABILITY_THRESH_HOOK": {
+  "Description": "Hooks an enemy to start the fight and can pull an ally in to follow up.",
+  "Name": "Death Hook"
+ },
+ "AIO_ABILITY_THRESH_LANTERN": {
+  "Description": "Throws his lantern to rescue an ally, shielding them and pulling them to safety.",
+  "Name": "Rescue Lantern"
+ },
+ "AIO_ABILITY_THRESH_SOULS": {
+  "Description": "Collects souls from fallen units to grow his defences, with diminishing returns.",
+  "Name": "Soul Collection"
+ },
+ "AIO_ABILITY_VIEGO_HEARTBREAKER": {
+  "Description": "Leaps and slams the target area with missing-HP scaling; this strike never crits.",
+  "Name": "Heartbreaker"
+ },
+ "AIO_ABILITY_VIEGO_SEVEN_SWORDS": {
+  "Description": "Each claimed soul switches him to the next of seven swords, cycling his stance.",
+  "Name": "Seven Swords"
+ },
+ "AIO_ABILITY_VIEGO_SOUL_CLAIM": {
+  "Description": "Claims a fallen soul, refreshing his core strike and stacking attack.",
+  "Name": "Soul Claim"
+ },
+ "AIO_ABILITY_YONE_FATE_SEALED": {
+  "Description": "Dashes through enemies in a line, knocking them up and gathering them together.",
+  "Name": "Fate Sealed"
+ },
+ "AIO_ABILITY_YONE_SPIRIT_FORM": {
+  "Description": "Leaves his body for a few rounds, recording damage dealt; on return it settles as true damage.",
+  "Name": "Spirit Form"
+ },
+ "AIO_ABILITY_YONE_STEEL": {
+  "Description": "Mixed-damage twin blades; two steel stacks arm a tornado engage. Steel strikes and the tornado can crit.",
+  "Name": "Steel"
+ },
+ "AIO_ABILITY_ZED_DEATH_MARK": {
+  "Description": "Marks a target and records damage dealt during the window; the mark then detonates for a share of the recorded damage.",
+  "Name": "Death Mark"
+ },
+ "AIO_ABILITY_ZED_SHADOWS": {
+  "Description": "Places shadows (max 2) that repeat his attacks for bonus damage.",
+  "Name": "Shadows"
+ },
+ "AIO_ABILITY_ZED_SHADOW_SWAP": {
+  "Description": "Swaps places with a shadow to dive in for the kill or slip out of danger.",
+  "Name": "Shadow Swap"
+ },
+ "AIO_HERO_AHRI": {
+  "Description": "Orb poke and Charm engage; spirit charges sustain pursuit.",
+  "Name": "Ahri"
+ },
+ "AIO_HERO_ANIVIA": {
+  "Description": "Ice wall divides the field, storm poke, and an egg rebirth.",
+  "Name": "Anivia"
+ },
+ "AIO_HERO_APHELIOS": {
+  "Description": "Five rotating weapons with shared pair ammo; the white blade stacks chakrams.",
+  "Name": "Aphelios"
+ },
+ "AIO_HERO_CAMILLE": {
+  "Description": "Physical first kick, true-damage second kick, focused pursuit of an isolated target.",
+  "Name": "Camille"
+ },
+ "AIO_HERO_ESSA": {
+  "Description": "Blade strikes build Sin; at full stacks, Absolution extends the fight.",
+  "Name": "Essa"
+ },
+ "AIO_HERO_EVELYNN": {
+  "Description": "Jungle only with map stealth and Allure; the recon lamp is the counterplay.",
+  "Name": "Evelynn"
+ },
+ "AIO_HERO_JANNA": {
+  "Description": "Tailwind binds an ally and discounts their skill cards; wind abilities protect allies.",
+  "Name": "Janna"
+ },
+ "AIO_HERO_JHIN": {
+  "Description": "Critical stats convert to attack; grenades bounce and the fourth shot finishes.",
+  "Name": "Jhin"
+ },
+ "AIO_HERO_KAISA": {
+  "Description": "Plasma stacks, Void Seeker poke, and a Killer Instinct dash.",
+  "Name": "Kai'Sa"
+ },
+ "AIO_HERO_KAYN": {
+  "Description": "Base, Rhaast and Shadow Assassin forms; combat growth chooses sustain or burst.",
+  "Name": "Kayn"
+ },
+ "AIO_HERO_KINDRED": {
+  "Description": "Marked prey and invasions stack marks; Lamb's Respite buys counterplay time.",
+  "Name": "Kindred"
+ },
+ "AIO_HERO_PYKE": {
+  "Description": "Hooks backliners, chases with a stun, and raises the execute line through penetration.",
+  "Name": "Pyke"
+ },
+ "AIO_HERO_QIYANA": {
+  "Description": "Elemental combos, terrain swaps, and a terrain-locking ultimate.",
+  "Name": "Qiyana"
+ },
+ "AIO_HERO_SHUANGJIN": {
+  "Description": "Shifts between tank protection and assassin burst; armor growth feeds the transformation.",
+  "Name": "Shuangjin"
+ },
+ "AIO_HERO_THRESH": {
+  "Description": "Hook engage that pulls an ally in, soul growth, and a rescue lantern.",
+  "Name": "Thresh"
+ },
+ "AIO_HERO_VIEGO": {
+  "Description": "Claims souls to switch seven swords and refresh his core strike.",
+  "Name": "Viego"
+ },
+ "AIO_HERO_YONE": {
+  "Description": "Builds steel, engages, deals mixed damage, and settles true damage on spirit return.",
+  "Name": "Yone"
+ },
+ "AIO_HERO_ZED": {
+  "Description": "Places shadows, records damage, and detonates the mark.",
+  "Name": "Zed"
+ }
+}

@@ -1,0 +1,542 @@
+{
+  "AIO_MASTERY_AHRI_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Twin Orbs",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_AHRI_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Keen Spirit",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_AHRI_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Charm",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_AHRI_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Nine-Tailed Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_AHRI_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Rush Instinct",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_AHRI_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Fox Spirit Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ANIVIA_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Frost Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ANIVIA_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Frost Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ANIVIA_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Wall First",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ANIVIA_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Phoenix Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ANIVIA_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Storm",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ANIVIA_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Rebirth Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_APHELIOS_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Rotation Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_APHELIOS_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Moonlight Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_APHELIOS_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Swap",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_APHELIOS_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Lunar Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_APHELIOS_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Vigil",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_APHELIOS_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Weapon Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_CAMILLE_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Protocol Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_CAMILLE_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Hextech Augment",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_CAMILLE_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Sweep",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_CAMILLE_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Steelshadow Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_CAMILLE_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Ultimatum",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_CAMILLE_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Perfect Hunter",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ESSA_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Sinblade Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ESSA_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Calamity Edge",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ESSA_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Flurry",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ESSA_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Sin Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ESSA_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Absolution",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ESSA_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Sin Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_EVELYNN_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Spike Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_EVELYNN_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Demon Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_EVELYNN_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Allure",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_EVELYNN_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Demon Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_EVELYNN_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Caress",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_EVELYNN_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Agony Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JANNA_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Everwind",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JANNA_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Wind Speaker",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JANNA_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Gale Prepared",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JANNA_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Cloudborne",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JANNA_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Heart of the Monsoon",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JANNA_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Avatar of Wind",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JHIN_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Twin Grenades",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JHIN_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "The Artist",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JHIN_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Flourish",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JHIN_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Stage Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JHIN_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Curtain",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JHIN_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Perfection Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAISA_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Rain Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAISA_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Void Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAISA_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Seeker",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAISA_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Hunter Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAISA_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Instinct",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAISA_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Evolution Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAYN_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Reaping Dance",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAYN_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Darkin Edge",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAYN_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Reach",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAYN_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Twin-Soul Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAYN_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Trespass First",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAYN_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Form Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KINDRED_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Arrow Dance",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KINDRED_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Hunter's Instinct",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KINDRED_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Wolf First",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KINDRED_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Twin Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KINDRED_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Respite Kept",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KINDRED_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Mark Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_PYKE_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Skewer Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_PYKE_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Bloodharbor Blade",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_PYKE_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Dive",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_PYKE_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Deepwater Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_PYKE_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "The List",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_PYKE_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Drowned Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_QIYANA_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Elemental Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_QIYANA_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Ixtal Blade",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_QIYANA_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Terrashape",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_QIYANA_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Empress Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_QIYANA_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Spectacle",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_QIYANA_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Elemental Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_SHUANGJIN_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Frostedge Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_SHUANGJIN_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Ember Edge",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_SHUANGJIN_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Aegis First",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_SHUANGJIN_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Frostplate Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_SHUANGJIN_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Transformation",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_SHUANGJIN_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Frost-Ember Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_THRESH_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Sentence Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_THRESH_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Soul Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_THRESH_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Lantern First",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_THRESH_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Warden Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_THRESH_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Box",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_THRESH_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Soul Collector",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_VIEGO_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Blade Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_VIEGO_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Ruined Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_VIEGO_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Maw",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_VIEGO_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Ruined King Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_VIEGO_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Heartbreaker",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_VIEGO_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Soul Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_YONE_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Steel Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_YONE_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Twin-Blade Keen",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_YONE_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Cleave",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_YONE_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Ronin Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_YONE_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Fate",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_YONE_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Spirit Growth",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ZED_M3A": {
+    "Description": "Start each battle with 1 extra copy of this hero's Q card.",
+    "Name": "Shuriken Chain",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ZED_M3B": {
+    "Description": "+8 Attack.",
+    "Name": "Shadow Blade",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ZED_M5A": {
+    "Description": "Start each battle with 1 extra copy of this hero's W card.",
+    "Name": "Opening Shadow",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ZED_M5B": {
+    "Description": "+150 max HP, +5 Armor.",
+    "Name": "Shadow Vigor",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ZED_M7A": {
+    "Description": "Start each battle with 1 extra copy of this hero's R card (no need to wait for level 6).",
+    "Name": "Early Death Mark",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ZED_M7B": {
+    "Description": "+2 Attack and +15 max HP per hero level.",
+    "Name": "Forbidden Growth",
+    "Type": "M7"
+  }
+}

@@ -1,0 +1,6 @@
+dist/
+reference-mods/
+reference-game/
+tools/.pylibs/
+*.zip
+*.dll

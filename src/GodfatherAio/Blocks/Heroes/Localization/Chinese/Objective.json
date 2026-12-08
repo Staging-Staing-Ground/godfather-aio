@@ -1,0 +1,34 @@
+{
+ "AIO_BARON_POWER": {
+  "Description": "击败男爵后获得，持续15个地图回合。",
+  "Name": "男爵之力"
+ },
+ "AIO_CARD_RECON_LAMP": {
+  "Description": "探照一格野区，命中后使伊芙琳显形8回合。",
+  "Name": "破魅明灯"
+ },
+ "AIO_DRAGON_SOUL_CHEMTECH": {
+  "Description": "残血时获得额外韧性与回复。",
+  "Name": "炼金龙魂"
+ },
+ "AIO_DRAGON_SOUL_EARTH": {
+  "Description": "获得持续护盾，脱离战斗后刷新。",
+  "Name": "土龙魂"
+ },
+ "AIO_DRAGON_SOUL_FIRE": {
+  "Description": "周期性攻击附带范围爆发伤害。",
+  "Name": "火龙魂"
+ },
+ "AIO_DRAGON_SOUL_ICE": {
+  "Description": "攻击附带减速，叠满后短暂冻结。",
+  "Name": "冰龙魂"
+ },
+ "AIO_DRAGON_SOUL_WATER": {
+  "Description": "持续回复生命与资源。",
+  "Name": "水龙魂"
+ },
+ "AIO_DRAGON_SOUL_WIND": {
+  "Description": "移动与技能节奏加快。",
+  "Name": "风龙魂"
+ }
+}

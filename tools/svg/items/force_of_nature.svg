@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: force_of_nature (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2230"/><stop offset="1" stop-color="#465470"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#e2f6ff" stop-opacity="0.30"/><stop offset="1" stop-color="#e2f6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="76" cy="76" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="38" cy="41" r="2" fill="#c8dcff" opacity="0.27"/>
+<circle cx="83" cy="53" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="41" cy="70" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="84" cy="72" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="106" cy="121" r="2" fill="#c8dcff" opacity="0.27"/>
+<circle cx="53" cy="83" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="26" cy="106" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#c8dcff" stroke-width="2" opacity="0.43"/>
+<polygon points="104.55,19.76 100.86,73.22 68.61,102.71 27.14,100.86 28.98,59.39 59.39,27.14" fill="#50be6e" stroke="#f5f5fa" stroke-width="2.76" stroke-linejoin="round"/>
+<line x1="32.67" y1="100.86" x2="99.02" y2="25.29" stroke="#f5f5fa" stroke-width="4.61" stroke-linecap="round"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#c8dcff" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#646e7f" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#c8dcff"/>
+<circle cx="117" cy="10" r="4" fill="#c8dcff"/>
+<circle cx="10" cy="117" r="4" fill="#c8dcff"/>
+<circle cx="117" cy="117" r="4" fill="#c8dcff"/>
+</svg>

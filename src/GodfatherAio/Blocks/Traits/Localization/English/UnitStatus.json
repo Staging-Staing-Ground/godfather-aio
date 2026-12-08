@@ -1,0 +1,482 @@
+{
+  "STATUS_AIO_BARON_POWER": {
+    "DefaultDescription": "After defeating Baron, the whole team gains +15 Attack, +10 Armor, +150 max HP and +3 Fight Speed for 15 map rounds.",
+    "Name": "Baron Power",
+    "Remain": "",
+    "ShowName": "Baron Power"
+  },
+  "STATUS_AIO_DRAGON_SOUL_CHEMTECH": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: +10 Armor; healing received +25% below 40% HP.",
+    "Name": "Chemtech Soul",
+    "Remain": "",
+    "ShowName": "Chemtech Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_EARTH": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: gain 60 shield at each phase start.",
+    "Name": "Earth Soul",
+    "Remain": "",
+    "ShowName": "Earth Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_FIRE": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: every 3rd damaging hit deals 60 bonus magic damage and splashes nearby enemies for 30.",
+    "Name": "Fire Soul",
+    "Remain": "",
+    "ShowName": "Fire Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_ICE": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: damaging hits slow the target; full stacks make it Vulnerable.",
+    "Name": "Ice Soul",
+    "Remain": "",
+    "ShowName": "Ice Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WATER": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: heal 40 and gain mana charge at each phase start.",
+    "Name": "Water Soul",
+    "Remain": "",
+    "ShowName": "Water Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WIND": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: +5 Fight Speed and move-speed charge each phase.",
+    "Name": "Wind Soul",
+    "Remain": "",
+    "ShowName": "Wind Soul"
+  },
+  "STATUS_AIO_OBJECTIVE_TRACKER": {
+    "DefaultDescription": "Objective observation (hidden).",
+    "Name": "Objective Tracker",
+    "Remain": "",
+    "ShowName": "Objective Tracker"
+  },
+  "STATUS_AIO_PERSONALITY_CP01": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Razor Edge Settlement",
+    "Remain": "",
+    "ShowName": "Razor Edge Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP02": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Ruthless Settlement",
+    "Remain": "",
+    "ShowName": "Ruthless Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP03": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Dependable Settlement",
+    "Remain": "",
+    "ShowName": "Dependable Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP04": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Competitive Settlement",
+    "Remain": "",
+    "ShowName": "Competitive Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP05": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Resilient Settlement",
+    "Remain": "",
+    "ShowName": "Resilient Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP06": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Relentless Settlement",
+    "Remain": "",
+    "ShowName": "Relentless Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP07": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Keen Eye Settlement",
+    "Remain": "",
+    "ShowName": "Keen Eye Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP08": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Bloodthirsty Settlement",
+    "Remain": "",
+    "ShowName": "Bloodthirsty Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP09": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Enabler Settlement",
+    "Remain": "",
+    "ShowName": "Enabler Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP10": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Showboat Settlement",
+    "Remain": "",
+    "ShowName": "Showboat Settlement"
+  },
+  "STATUS_AIO_RECON_REVEALED": {
+    "DefaultDescription": "Caught by the recon lamp: 10% Vulnerable, -5 Fight Speed.",
+    "Name": "Revealed",
+    "Remain": "",
+    "ShowName": "Revealed"
+  },
+  "STATUS_AIO_SOUL_FIRE_STACK": {
+    "DefaultDescription": "Fire Soul proc counter (hidden).",
+    "Name": "Fire Soul Counter",
+    "Remain": "",
+    "ShowName": "Fire Soul Counter"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Kiting Mastery Cooldown",
+    "Remain": "",
+    "ShowName": "Kiting Mastery Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Damage Engine Cooldown",
+    "Remain": "",
+    "ShowName": "Damage Engine Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Cleanup Closer Cooldown",
+    "Remain": "",
+    "ShowName": "Cleanup Closer Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Farm Tempo Cooldown",
+    "Remain": "",
+    "ShowName": "Farm Tempo Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Survival Footwork Cooldown",
+    "Remain": "",
+    "ShowName": "Survival Footwork Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Item Insight Cooldown",
+    "Remain": "",
+    "ShowName": "Item Insight Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Jungle Hunter Cooldown",
+    "Remain": "",
+    "ShowName": "Jungle Hunter Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Tempo Engine Cooldown",
+    "Remain": "",
+    "ShowName": "Tempo Engine Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Resource Control Cooldown",
+    "Remain": "",
+    "ShowName": "Resource Control Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Pathing Plan Cooldown",
+    "Remain": "",
+    "ShowName": "Pathing Plan Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Counter-Gank Sense Cooldown",
+    "Remain": "",
+    "ShowName": "Counter-Gank Sense Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Objective Caller Cooldown",
+    "Remain": "",
+    "ShowName": "Objective Caller Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Lane Priority Cooldown",
+    "Remain": "",
+    "ShowName": "Lane Priority Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Roam Support Cooldown",
+    "Remain": "",
+    "ShowName": "Roam Support Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Burst Core Cooldown",
+    "Remain": "",
+    "ShowName": "Burst Core Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Last-Hit Craft Cooldown",
+    "Remain": "",
+    "ShowName": "Last-Hit Craft Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Vision Control Cooldown",
+    "Remain": "",
+    "ShowName": "Vision Control Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Teamfight Positioning Cooldown",
+    "Remain": "",
+    "ShowName": "Teamfight Positioning Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "First Engage Cooldown",
+    "Remain": "",
+    "ShowName": "First Engage Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Core Guardian Cooldown",
+    "Remain": "",
+    "ShowName": "Core Guardian Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Vision Master Cooldown",
+    "Remain": "",
+    "ShowName": "Vision Master Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Roam Link Cooldown",
+    "Remain": "",
+    "ShowName": "Roam Link Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Poke and Pull Cooldown",
+    "Remain": "",
+    "ShowName": "Poke and Pull Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Shot Calling Cooldown",
+    "Remain": "",
+    "ShowName": "Shot Calling Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Line Pressure Cooldown",
+    "Remain": "",
+    "ShowName": "Line Pressure Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Island Watch Cooldown",
+    "Remain": "",
+    "ShowName": "Island Watch Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Flank Entry Cooldown",
+    "Remain": "",
+    "ShowName": "Flank Entry Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Pressure Farming Cooldown",
+    "Remain": "",
+    "ShowName": "Pressure Farming Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Split Threat Cooldown",
+    "Remain": "",
+    "ShowName": "Split Threat Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Teleport Support Cooldown",
+    "Remain": "",
+    "ShowName": "Teleport Support Cooldown"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Kiting Mastery Counter",
+    "Remain": "",
+    "ShowName": "Kiting Mastery Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Damage Engine Counter",
+    "Remain": "",
+    "ShowName": "Damage Engine Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Cleanup Closer Counter",
+    "Remain": "",
+    "ShowName": "Cleanup Closer Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Farm Tempo Counter",
+    "Remain": "",
+    "ShowName": "Farm Tempo Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Survival Footwork Counter",
+    "Remain": "",
+    "ShowName": "Survival Footwork Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Item Insight Counter",
+    "Remain": "",
+    "ShowName": "Item Insight Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Jungle Hunter Counter",
+    "Remain": "",
+    "ShowName": "Jungle Hunter Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Tempo Engine Counter",
+    "Remain": "",
+    "ShowName": "Tempo Engine Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Resource Control Counter",
+    "Remain": "",
+    "ShowName": "Resource Control Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Pathing Plan Counter",
+    "Remain": "",
+    "ShowName": "Pathing Plan Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Counter-Gank Sense Counter",
+    "Remain": "",
+    "ShowName": "Counter-Gank Sense Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Objective Caller Counter",
+    "Remain": "",
+    "ShowName": "Objective Caller Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Lane Priority Counter",
+    "Remain": "",
+    "ShowName": "Lane Priority Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Roam Support Counter",
+    "Remain": "",
+    "ShowName": "Roam Support Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Burst Core Counter",
+    "Remain": "",
+    "ShowName": "Burst Core Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Last-Hit Craft Counter",
+    "Remain": "",
+    "ShowName": "Last-Hit Craft Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Vision Control Counter",
+    "Remain": "",
+    "ShowName": "Vision Control Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Teamfight Positioning Counter",
+    "Remain": "",
+    "ShowName": "Teamfight Positioning Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "First Engage Counter",
+    "Remain": "",
+    "ShowName": "First Engage Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Core Guardian Counter",
+    "Remain": "",
+    "ShowName": "Core Guardian Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Vision Master Counter",
+    "Remain": "",
+    "ShowName": "Vision Master Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Roam Link Counter",
+    "Remain": "",
+    "ShowName": "Roam Link Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Poke and Pull Counter",
+    "Remain": "",
+    "ShowName": "Poke and Pull Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Shot Calling Counter",
+    "Remain": "",
+    "ShowName": "Shot Calling Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Line Pressure Counter",
+    "Remain": "",
+    "ShowName": "Line Pressure Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Island Watch Counter",
+    "Remain": "",
+    "ShowName": "Island Watch Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Flank Entry Counter",
+    "Remain": "",
+    "ShowName": "Flank Entry Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Pressure Farming Counter",
+    "Remain": "",
+    "ShowName": "Pressure Farming Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Split Threat Counter",
+    "Remain": "",
+    "ShowName": "Split Threat Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Teleport Support Counter",
+    "Remain": "",
+    "ShowName": "Teleport Support Counter"
+  }
+}

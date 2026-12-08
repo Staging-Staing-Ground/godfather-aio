@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: mikaels_crucible (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122c22"/><stop offset="1" stop-color="#266e4e"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ceffe7" stop-opacity="0.30"/><stop offset="1" stop-color="#ceffe7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="12" cy="12" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="70" cy="49" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="99" cy="54" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="49" cy="22" r="2" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="88" cy="66" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="108" cy="88" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="54" cy="99" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="91" cy="108" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#b4ffcd" stroke-width="2" opacity="0.43"/>
+<polygon points="64,108.24 21.61,62.16 36.35,30.82 64,51.1 91.65,30.82 106.39,62.16" fill="#dc3c50" stroke="#f5f5fa" stroke-width="2.76" stroke-linejoin="round"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#b4ffcd" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#5a7f66" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#b4ffcd"/>
+<circle cx="117" cy="10" r="4" fill="#b4ffcd"/>
+<circle cx="10" cy="117" r="4" fill="#b4ffcd"/>
+<circle cx="117" cy="117" r="4" fill="#b4ffcd"/>
+</svg>

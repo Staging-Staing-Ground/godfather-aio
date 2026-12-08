@@ -1,0 +1,22 @@
+# Godfather AIO portrait include/exclude list (personal-use build).
+# One set per line as Category/PortraitId. Prefix with - to exclude.
+# Category/* includes a whole category. Default: all 19 sets ON.
+Athlete_F/HonokaSummer
+Athlete_F/HonokaWithoutBG
+Athlete_F/Kasumi_(Venus_Vacation)SummerWithoutBG
+Athlete_F/Kasumi_(Venus_Vacation)WithoutBG
+Athlete_F/LunaSummerWithoutBG
+Athlete_F/LunaWithoutBG
+Athlete_F/Marie_RoseHot_Springs
+Athlete_F/Marie_RoseSummerWithoutBG
+Athlete_F/Marie_RoseWithoutBG
+Athlete_F/MisakiSummer
+Athlete_F/MisakiWithoutBG
+Athlete_F/MonicaSummer
+Athlete_F/MonicaWithoutBG
+Athlete_F/NagisaSummer
+Athlete_F/NagisaWithoutBG
+Athlete_F/NyotenguSummerWithoutBG
+Athlete_F/NyotenguWithoutBG
+Athlete_F/TamakiSummer
+Athlete_F/TamakiWithoutBG

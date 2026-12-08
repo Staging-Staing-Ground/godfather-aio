@@ -1,0 +1,11 @@
+{
+  "Godfather AIO": {
+    "Content.TraitsEffectors": "Trait & Objective Effectors",
+    "Content.TraitsEffectors.Enabled": "Enable trait/personality/objective effectors",
+    "Content.TraitsEffectors.Objectives": "Objective effects (Baron / dragon souls)",
+    "Content.TraitsEffectors.Personalities": "Career personality settlement & registration",
+    "Content.TraitsEffectors.ReconLamp": "Recon lamp (Evelynn counterplay)",
+    "Content.TraitsEffectors.RoleTraits": "Role trait effects & learnable",
+    "Content.TraitsEffectors.Trace": "Effector trace log"
+  }
+}

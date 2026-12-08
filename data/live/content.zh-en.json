@@ -1,0 +1,2372 @@
+{
+ "version": 1,
+ "_comment": "ORIGINAL content written for Godfather AIO (clean-room). No lines from any reference mod. ZH primary + EN paired. Expand toward 35-60 templates/category; slots multiply surface forms.",
+ "categories": {
+  "ambient": [
+   {
+    "id": "aio.live.ambient.001",
+    "family": "ambient:standoff",
+    "zh": "{opener}，就看谁先沉不住气",
+    "en": "{opener} — who blinks first",
+    "weight": 1.0,
+    "original": true,
+    "slots": {
+     "opener": {
+      "zh": [
+       "拉扯住了",
+       "气氛到了",
+       "都在等机会",
+       "僵持住了"
+      ],
+      "en": [
+       "Standoff",
+       "Tension building",
+       "Everyone waiting",
+       "Deadlock"
+      ]
+     }
+    }
+   },
+   {
+    "id": "aio.live.ambient.002",
+    "family": "ambient:vision",
+    "zh": "视野铺满了，这会儿抓人全靠猜",
+    "en": "Vision everywhere, picks are guesswork right now",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ambient.003",
+    "family": "ambient:tempo",
+    "zh": "节奏在{team}手里，对面只能跟着走",
+    "en": "{team} sets the tempo, the other side just follows",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ambient.004",
+    "family": "ambient:farm",
+    "zh": "都在闷头刷钱，暴风雨前的安静",
+    "en": "Everyone farming quietly — calm before the storm",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ambient.005",
+    "family": "ambient:coach",
+    "zh": "教练席上估计已经在算下一波了",
+    "en": "Coaching staff is surely plotting the next move",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ambient.006",
+    "family": "ambient:wait",
+    "zh": "别急，好戏还在后头",
+    "en": "Patience, the good part is coming",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "first": [
+   {
+    "id": "aio.live.first.001",
+    "family": "first:praise",
+    "zh": "一血！{name}出手没有半点犹豫",
+    "en": "First blood! {name} did not hesitate",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.first.002",
+    "family": "first:team",
+    "zh": "{team}先声夺人，气势占住了",
+    "en": "{team} strikes first and takes the momentum",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.first.003",
+    "family": "first:hero",
+    "zh": "{hero}拿到一血，这局要起飞了",
+    "en": "{hero} with first blood — this could snowball",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.first.004",
+    "family": "first:close",
+    "zh": "就差一点点，还是{name}更果断",
+    "en": "So close, but {name} was quicker on the trigger",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.first.005",
+    "family": "first:plan",
+    "zh": "这明显是设计好的，{team}有备而来",
+    "en": "That was clearly planned, {team} came prepared",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.first.006",
+    "family": "first:answer",
+    "zh": "一血没了不要紧，看后面怎么打回来",
+    "en": "First blood gone, now let's see the answer",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "kill": [
+   {
+    "id": "aio.live.kill.001",
+    "family": "kill:clean",
+    "zh": "{name}这波处理得干干净净",
+    "en": "{name} handled that cleanly",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.kill.002",
+    "family": "kill:hero",
+    "zh": "{hero}这伤害，脆皮根本站不住",
+    "en": "That {hero} damage — squishies just melt",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.kill.003",
+    "family": "kill:team",
+    "zh": "{team}配合拉满，这个人头拿得稳",
+    "en": "{team} coordinated perfectly for that kill",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.kill.004",
+    "family": "kill:chase",
+    "zh": "追到天涯海角也要收掉，{name}杀心很重",
+    "en": "Chased to the ends of the earth, {name} wanted that one",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.kill.005",
+    "family": "kill:trade",
+    "zh": "人头到手，还能全身而退",
+    "en": "Kill secured and walked away clean",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.kill.006",
+    "family": "kill:punish",
+    "zh": "走位失误被{name}抓个正着",
+    "en": "Caught out of position and {name} punished it",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "hot": [
+   {
+    "id": "aio.live.hot.001",
+    "family": "hot:streak",
+    "zh": "{name}已经连杀{count}个了，手感火热",
+    "en": "{name} is on a {count}-kill streak, feeling it",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.hot.002",
+    "family": "hot:stop",
+    "zh": "再不针对{name}，这局就没法玩了",
+    "en": "Deal with {name} soon or this game is over",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.hot.003",
+    "family": "hot:hero",
+    "zh": "{hero}现在见谁秒谁",
+    "en": "{hero} deletes anyone who walks up now",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.hot.004",
+    "family": "hot:team",
+    "zh": "{team}的进攻一波接一波，停不下来",
+    "en": "{team} keeps the pressure coming wave after wave",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.hot.005",
+    "family": "hot:confidence",
+    "zh": "{name}走位都开始飘了，这是自信",
+    "en": "{name} is styling now, that's pure confidence",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.hot.006",
+    "family": "hot:warning",
+    "zh": "对面得抱团了，落单就是送",
+    "en": "They have to group now, solo means death",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "carry": [
+   {
+    "id": "aio.live.carry.001",
+    "family": "carry:core",
+    "zh": "{name}就是{team}的定海神针",
+    "en": "{name} is the anchor holding {team} together",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.carry.002",
+    "family": "carry:damage",
+    "zh": "输出全靠{name}一个人撑着",
+    "en": "The damage is all on {name}'s shoulders",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.carry.003",
+    "family": "carry:hero",
+    "zh": "{hero}发育成型了，团战核心就位",
+    "en": "{hero} is online, the teamfight core is ready",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.carry.004",
+    "family": "carry:protect",
+    "zh": "保住{name}就等于保住胜算",
+    "en": "Protect {name} and you protect the win",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.carry.005",
+    "family": "carry:diff",
+    "zh": "这就是核心位的差距",
+    "en": "That's the carry gap right there",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.carry.006",
+    "family": "carry:trust",
+    "zh": "队友把资源全让给{name}，信任拉满",
+    "en": "The team funnels everything into {name}, full trust",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "legendary": [
+   {
+    "id": "aio.live.legendary.001",
+    "family": "legendary:god",
+    "zh": "{name}已经杀疯了，{count}连杀无人能挡",
+    "en": "{name} is unstoppable, {count} kills without dying",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.legendary.002",
+    "family": "legendary:hero",
+    "zh": "{hero}这状态，神挡杀神",
+    "en": "{hero} in this form stops for no one",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.legendary.003",
+    "family": "legendary:team",
+    "zh": "{team}围绕{name}打，体系完全转起来了",
+    "en": "{team} plays around {name} and the system sings",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.legendary.004",
+    "family": "legendary:fear",
+    "zh": "对面看到{name}都得绕着走",
+    "en": "The other side has to walk around {name} now",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.legendary.005",
+    "family": "legendary:record",
+    "zh": "这数据，赛后集锦预定了",
+    "en": "Those numbers are highlight-reel material",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.legendary.006",
+    "family": "legendary:answer",
+    "zh": "谁来终结{name}？悬赏越来越高了",
+    "en": "Who stops {name}? The bounty keeps growing",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "multi": [
+   {
+    "id": "aio.live.multi.001",
+    "family": "multi:count",
+    "zh": "{count}杀！{name}还在追！",
+    "en": "{count} kills! {name} is still chasing!",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.multi.002",
+    "family": "multi:team",
+    "zh": "{team}这波团战打得像教科书",
+    "en": "{team} played that fight like a textbook",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.multi.003",
+    "family": "multi:hero",
+    "zh": "{hero}进场时机完美，收割开始",
+    "en": "Perfect engage timing from {hero}, cleanup begins",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.multi.004",
+    "family": "multi:panic",
+    "zh": "对面阵型全散了，跑都跑不掉",
+    "en": "Their formation shattered, nowhere to run",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.multi.005",
+    "family": "multi:close",
+    "zh": "差一点就全灭了，太刺激了",
+    "en": "Nearly a wipe, that was intense",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.multi.006",
+    "family": "multi:swing",
+    "zh": "一波团战直接改写局势",
+    "en": "One fight just rewrote the whole game",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "damage30": [
+   {
+    "id": "aio.live.damage30.001",
+    "family": "damage:share30",
+    "zh": "伤害占比{share}，{name}输出拉满",
+    "en": "{share} of the damage, {name} is carrying the output",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage30.002",
+    "family": "damage:hero30",
+    "zh": "{hero}的伤害已经溢出来了",
+    "en": "{hero}'s damage is overflowing",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage30.003",
+    "family": "damage:team30",
+    "zh": "{team}的输出点很集中，就看{name}",
+    "en": "{team}'s damage is concentrated in {name}",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage30.004",
+    "family": "damage:note30",
+    "zh": "这伤害曲线，解说都得提一嘴",
+    "en": "That damage curve deserves a mention",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage30.005",
+    "family": "damage:build30",
+    "zh": "装备成型后{name}完全不一样了",
+    "en": "{name} is a different beast with items done",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage30.006",
+    "family": "damage:target30",
+    "zh": "对面第一目标肯定是{name}了",
+    "en": "{name} is target number one now, surely",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "damage40": [
+   {
+    "id": "aio.live.damage40.001",
+    "family": "damage:share40",
+    "zh": "{share}伤害占比，{name}一个人打了小半个队",
+    "en": "{share} damage share — {name} is nearly half the team",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage40.002",
+    "family": "damage:hero40",
+    "zh": "{hero}站桩输出，对面根本切不死",
+    "en": "{hero} free-hitting and nobody can dive them",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage40.003",
+    "family": "damage:protect40",
+    "zh": "四保一保{name}，这战术没毛病",
+    "en": "Four protect one around {name}, and it works",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage40.004",
+    "family": "damage:fear40",
+    "zh": "看到{name}的伤害面板我沉默了",
+    "en": "That damage chart from {name} left me speechless",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage40.005",
+    "family": "damage:plan40",
+    "zh": "{team}的团战就是给{name}创造输出空间",
+    "en": "{team}'s whole fight plan is making space for {name}",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage40.006",
+    "family": "damage:answer40",
+    "zh": "不处理{name}，团战永远赢不了",
+    "en": "Ignore {name} and you never win a fight",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "damage50": [
+   {
+    "id": "aio.live.damage50.001",
+    "family": "damage:share50",
+    "zh": "一半伤害是{name}打的，{share}！",
+    "en": "Half the damage is {name} — {share}!",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage50.002",
+    "family": "damage:solo50",
+    "zh": "这已经不是团队游戏了，是{name}的个人秀",
+    "en": "This is not a team game anymore, it's the {name} show",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage50.003",
+    "family": "damage:hero50",
+    "zh": "{hero}的输出对面五个人都扛不住",
+    "en": "Five players cannot tank {hero}'s output",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage50.004",
+    "family": "damage:record50",
+    "zh": "{share}占比，这数据要进纪录了",
+    "en": "{share} share, that is record-book territory",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage50.005",
+    "family": "damage:team50",
+    "zh": "{team}其他人只需要做好保镖",
+    "en": "Everyone else on {team} just needs to bodyguard",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.damage50.006",
+    "family": "damage:despair50",
+    "zh": "对面看着{name}的伤害只能叹气",
+    "en": "All they can do is sigh at {name}'s damage",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "tower": [
+   {
+    "id": "aio.live.tower.001",
+    "family": "tower:take",
+    "zh": "塔掉了，{team}推进节奏起来了",
+    "en": "Tower down, {team}'s push is rolling",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.tower.002",
+    "family": "tower:map",
+    "zh": "地图空间被{team}一点点压缩",
+    "en": "{team} is squeezing the map smaller and smaller",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.tower.003",
+    "family": "tower:trade",
+    "zh": "换塔不亏，{team}算得很清楚",
+    "en": "Trading towers, {team} did the math",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.tower.004",
+    "family": "tower:pressure",
+    "zh": "兵线压力给满，对面分身乏术",
+    "en": "Lane pressure everywhere, they cannot cover it all",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.tower.005",
+    "family": "tower:slow",
+    "zh": "不急不躁，{team}稳扎稳打拆塔",
+    "en": "Slow and steady, {team} dismantles the map",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.tower.006",
+    "family": "tower:defend",
+    "zh": "这塔守不住了，果断放弃止损",
+    "en": "That tower was lost, good call cutting losses",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "firsttower": [
+   {
+    "id": "aio.live.firsttower.001",
+    "family": "tower:first",
+    "zh": "一塔拿下，{team}节奏对了",
+    "en": "First tower down, {team} has the tempo",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.firsttower.002",
+    "family": "tower:firstgold",
+    "zh": "一塔的钱到账，{team}装备领先了",
+    "en": "First tower gold banked, {team} ahead on items",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.firsttower.003",
+    "family": "tower:firstplan",
+    "zh": "对线期结束，{team}开始转线运营",
+    "en": "Laning phase over, {team} rotates to operate",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.firsttower.004",
+    "family": "tower:firsthero",
+    "zh": "{hero}推塔速度太快了，根本守不住",
+    "en": "{hero} shreds towers, impossible to defend",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.firsttower.005",
+    "family": "tower:firstanswer",
+    "zh": "一塔丢了，看对面怎么交换资源",
+    "en": "First tower lost, watch how they trade back",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.firsttower.006",
+    "family": "tower:firsttempo",
+    "zh": "先拿一塔的一方掌握主动权",
+    "en": "First tower means dictating the pace",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "outertower": [
+   {
+    "id": "aio.live.outertower.001",
+    "family": "tower:outer",
+    "zh": "外塔全拔，{team}视野优势巨大",
+    "en": "Outer towers gone, {team} owns the vision game",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.outertower.002",
+    "family": "tower:outerpush",
+    "zh": "推进到二塔了，压力拉满",
+    "en": "Pushing to the inner ring, pressure is maxed",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.outertower.003",
+    "family": "tower:outermap",
+    "zh": "野区已经是{team}的后花园了",
+    "en": "The jungle is {team}'s backyard now",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.outertower.004",
+    "family": "tower:outerdef",
+    "zh": "对面只能缩在高地前清线",
+    "en": "They are stuck clearing waves at their doorstep",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.outertower.005",
+    "family": "tower:outertrade",
+    "zh": "外塔换资源，这波不亏",
+    "en": "Outer tower for resources, fair trade",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.outertower.006",
+    "family": "tower:outertempo",
+    "zh": "{team}的运营像滚雪球一样",
+    "en": "{team}'s macro snowballs relentlessly",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "innertower": [
+   {
+    "id": "aio.live.innertower.001",
+    "family": "tower:inner",
+    "zh": "内塔也掉了，{team}直逼高地",
+    "en": "Inner tower falls, {team} knocks on the base",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.innertower.002",
+    "family": "tower:innerpressure",
+    "zh": "高地压力来了，守塔如履薄冰",
+    "en": "Base pressure mounting, defense on thin ice",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.innertower.003",
+    "family": "tower:innerhero",
+    "zh": "{hero}点塔谁敢上前拦",
+    "en": "Who dares step up to stop {hero} hitting the tower",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.innertower.004",
+    "family": "tower:innerlast",
+    "zh": "最后一道防线了，再退就没了",
+    "en": "Last line of defense, no more room to give",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.innertower.005",
+    "family": "tower:innertrade",
+    "zh": "内塔换大龙资源？这波有得算",
+    "en": "Inner tower for objective resources? Interesting trade",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.innertower.006",
+    "family": "tower:innerend",
+    "zh": "{team}离胜利只差临门一脚",
+    "en": "{team} is one step from closing this out",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "dragon": [
+   {
+    "id": "aio.live.dragon.001",
+    "family": "dragon:take",
+    "zh": "龙拿到了，{team}这波运营满分",
+    "en": "Dragon secured, textbook play from {team}",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon.002",
+    "family": "dragon:fight",
+    "zh": "抢龙失败还丢人头，亏大了",
+    "en": "Failed steal and lost lives, that hurts",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon.003",
+    "family": "dragon:hero",
+    "zh": "{hero}控龙节奏太稳了",
+    "en": "{hero} controls the dragon pit so calmly",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon.004",
+    "family": "dragon:trade",
+    "zh": "放龙换塔，{team}的取舍很清醒",
+    "en": "Giving dragon for towers, clear-headed trade by {team}",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon.005",
+    "family": "dragon:buff",
+    "zh": "龙buff到手，团战又多一层底气",
+    "en": "Dragon buff secured, extra confidence in fights",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon.006",
+    "family": "dragon:contest",
+    "zh": "这条龙对面根本不敢接",
+    "en": "They did not dare contest that dragon",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "dragon_stack": [
+   {
+    "id": "aio.live.dragon_stack.001",
+    "family": "dragon:stack",
+    "zh": "{team}已经{count}条龙了，龙魂在望",
+    "en": "{team} at {count} dragons, soul point in sight",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_stack.002",
+    "family": "dragon:soul",
+    "zh": "再拿一条就龙魂了，对面必须接团",
+    "en": "One more for the soul, they must fight next time",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_stack.003",
+    "family": "dragon:stackpressure",
+    "zh": "龙层数压力拉满，下一条必争",
+    "en": "Dragon stacks piling up, the next one is do-or-die",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_stack.004",
+    "family": "dragon:stackplan",
+    "zh": "{team}围绕小龙做文章，运营老道",
+    "en": "{team} plays around dragons like veterans",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_stack.005",
+    "family": "dragon:stackanswer",
+    "zh": "对面再放龙就没法打了",
+    "en": "Give up another dragon and it is unplayable",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_stack.006",
+    "family": "dragon:stacktempo",
+    "zh": "小龙节奏完全在{team}手里",
+    "en": "{team} owns the dragon timer completely",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "pioneer": [
+   {
+    "id": "aio.live.pioneer.001",
+    "family": "pioneer:take",
+    "zh": "先锋拿下，{team}推进有保障了",
+    "en": "Pioneer secured, {team}'s push is guaranteed",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer.002",
+    "family": "pioneer:use",
+    "zh": "先锋一放，这塔必掉",
+    "en": "Drop the pioneer and that tower is gone",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer.003",
+    "family": "pioneer:fight",
+    "zh": "先锋团打赢了，{team}血赚",
+    "en": "Won the pioneer fight, huge for {team}",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer.004",
+    "family": "pioneer:trade",
+    "zh": "先锋换小龙，各取所需",
+    "en": "Pioneer for dragon, both sides take something",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer.005",
+    "family": "pioneer:hero",
+    "zh": "{hero}打先锋速度飞快",
+    "en": "{hero} melts the pioneer",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer.006",
+    "family": "pioneer:plan",
+    "zh": "{team}拿先锋就是要提速了",
+    "en": "{team} takes pioneer to speed the game up",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "pioneer_stack": [
+   {
+    "id": "aio.live.pioneer_stack.001",
+    "family": "pioneer:stack",
+    "zh": "{team}先锋层数{count}层了，推进无解",
+    "en": "{team} at {count} pioneer stacks, push is unstoppable",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_stack.002",
+    "family": "pioneer:stackpush",
+    "zh": "带着先锋buff推塔，对面只能看着",
+    "en": "Pushing with pioneer buff, they can only watch",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_stack.003",
+    "family": "pioneer:stackplan",
+    "zh": "{team}把先锋运营玩明白了",
+    "en": "{team} has the pioneer game figured out",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_stack.004",
+    "family": "pioneer:stackanswer",
+    "zh": "再让{team}叠先锋，高地都守不住",
+    "en": "Let {team} stack more pioneer and the base falls",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_stack.005",
+    "family": "pioneer:stacktempo",
+    "zh": "节奏被{team}越带越快",
+    "en": "{team} keeps accelerating the pace",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_stack.006",
+    "family": "pioneer:stackfight",
+    "zh": "下一波先锋团就是决战了",
+    "en": "The next pioneer fight decides everything",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "colossus": [
+   {
+    "id": "aio.live.colossus.001",
+    "family": "colossus:take",
+    "zh": "巨像拿下！{team}这波团战要起飞",
+    "en": "Colossus secured! {team} is about to take off",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus.002",
+    "family": "colossus:fight",
+    "zh": "巨像团打得天昏地暗，还是{team}赢了",
+    "en": "Chaotic colossus fight, {team} comes out on top",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus.003",
+    "family": "colossus:buff",
+    "zh": "巨像buff在手，{team}正面无敌",
+    "en": "Colossus buff in hand, {team} wins every front-to-back",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus.004",
+    "family": "colossus:steal",
+    "zh": "抢到了？！这都能抢，{name}大心脏",
+    "en": "Stolen?! {name} has nerves of steel",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus.005",
+    "family": "colossus:trade",
+    "zh": "放巨像换发育，这决策要打问号",
+    "en": "Giving colossus for farm, questionable call",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus.006",
+    "family": "colossus:hero",
+    "zh": "{hero}打巨像的伤害太夸张了",
+    "en": "{hero}'s colossus damage is absurd",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "colossus_stack": [
+   {
+    "id": "aio.live.colossus_stack.001",
+    "family": "colossus:stack",
+    "zh": "{team}巨像{count}层了，正面团没法接",
+    "en": "{team} at {count} colossus stacks, front-to-back is hopeless",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_stack.002",
+    "family": "colossus:stackend",
+    "zh": "巨像叠满，{team}要一波了",
+    "en": "Colossus maxed, {team} goes for the end",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_stack.003",
+    "family": "colossus:stackplan",
+    "zh": "{team}的巨像运营滴水不漏",
+    "en": "{team}'s colossus macro is airtight",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_stack.004",
+    "family": "colossus:stackanswer",
+    "zh": "对面只能靠偷家或者奇迹团了",
+    "en": "Only a backdoor or miracle fight saves them now",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_stack.005",
+    "family": "colossus:stackpressure",
+    "zh": "巨像压力下，对面每波团都如履薄冰",
+    "en": "Under colossus pressure every fight is thin ice",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_stack.006",
+    "family": "colossus:stacktempo",
+    "zh": "大龙区完全被{team}掌控",
+    "en": "{team} completely controls the pit area",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "dragon_soon": [
+   {
+    "id": "aio.live.dragon_soon.001",
+    "family": "dragon:soon",
+    "zh": "龙快刷了，团战预警",
+    "en": "Dragon spawning soon, fight incoming",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_soon.002",
+    "family": "dragon:soonvision",
+    "zh": "小龙坑视野争夺开始了",
+    "en": "Vision war around the dragon pit begins",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_soon.003",
+    "family": "dragon:soonplan",
+    "zh": "{team}提前落位，这条龙势在必得",
+    "en": "{team} sets up early, this dragon is theirs to lose",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_soon.004",
+    "family": "dragon:soonanswer",
+    "zh": "对面要接这条龙吗？装备差距有点大",
+    "en": "Will they contest? The item gap is real",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_soon.005",
+    "family": "dragon:sooncount",
+    "zh": "倒计时开始，双方都在往龙坑靠",
+    "en": "Countdown running, both sides drifting to the pit",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.dragon_soon.006",
+    "family": "dragon:soonkey",
+    "zh": "这条龙可能决定整局走向",
+    "en": "This dragon could decide the whole game",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "pioneer_soon": [
+   {
+    "id": "aio.live.pioneer_soon.001",
+    "family": "pioneer:soon",
+    "zh": "先锋快刷了，上半区要热闹了",
+    "en": "Pioneer spawning soon, top side gets busy",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_soon.002",
+    "family": "pioneer:soonplan",
+    "zh": "{team}提前布控先锋坑",
+    "en": "{team} sets up around the pioneer pit early",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_soon.003",
+    "family": "pioneer:soonfight",
+    "zh": "先锋团一触即发",
+    "en": "Pioneer fight about to erupt",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_soon.004",
+    "family": "pioneer:soontrade",
+    "zh": "先锋和小龙二选一，看双方取舍",
+    "en": "Pioneer or dragon, watch the trade-offs",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_soon.005",
+    "family": "pioneer:soonkey",
+    "zh": "这波先锋团输赢影响推塔节奏",
+    "en": "This pioneer fight shapes the whole push tempo",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.pioneer_soon.006",
+    "family": "pioneer:soonvision",
+    "zh": "先锋坑视野先做起来了",
+    "en": "Vision around pioneer pit comes first",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "colossus_soon": [
+   {
+    "id": "aio.live.colossus_soon.001",
+    "family": "colossus:soon",
+    "zh": "巨像快刷了，决战要来了",
+    "en": "Colossus spawning soon, the decisive fight approaches",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_soon.002",
+    "family": "colossus:soonplan",
+    "zh": "双方都在巨像坑附近拉扯",
+    "en": "Both sides posturing around the colossus pit",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_soon.003",
+    "family": "colossus:soonvision",
+    "zh": "巨像坑视野就是生命线",
+    "en": "Vision in the colossus pit is a lifeline",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_soon.004",
+    "family": "colossus:soonkey",
+    "zh": "这波巨像团基本定胜负了",
+    "en": "This colossus fight likely decides the game",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_soon.005",
+    "family": "colossus:soonback",
+    "zh": "回城补给，巨像团见真章",
+    "en": "Recall, resupply, then the colossus showdown",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.colossus_soon.006",
+    "family": "colossus:soontension",
+    "zh": "空气都凝固了，就等巨像刷新",
+    "en": "The air is frozen waiting for colossus to spawn",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "ace": [
+   {
+    "id": "aio.live.ace.001",
+    "family": "ace:wipe",
+    "zh": "团灭！{team}这波直接打穿了",
+    "en": "ACE! {team} just blew the game open",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ace.002",
+    "family": "ace:hero",
+    "zh": "{hero}收割全场，一个都别想跑",
+    "en": "{hero} cleans up, nobody escapes",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ace.003",
+    "family": "ace:perfect",
+    "zh": "完美团战，{team}零伤亡团灭对面",
+    "en": "Perfect fight, {team} aces them flawlessly",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ace.004",
+    "family": "ace:swing",
+    "zh": "一波团灭，局势彻底逆转",
+    "en": "One ace and the game flips completely",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ace.005",
+    "family": "ace:push",
+    "zh": "团灭之后就是一波推进，对面只能干看着",
+    "en": "Ace into a free push, they can only watch",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.ace.006",
+    "family": "ace:belief",
+    "zh": "这都能打赢？{team}的团战太强了",
+    "en": "How did they win that? {team}'s teamfighting is unreal",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "shutdown": [
+   {
+    "id": "aio.live.shutdown.001",
+    "family": "shutdown:bounty",
+    "zh": "终结！{name}的赏金被拿走了",
+    "en": "Shutdown! {name}'s bounty is claimed",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.shutdown.002",
+    "family": "shutdown:hero",
+    "zh": "{hero}倒下了，{team}的机会来了",
+    "en": "{hero} falls, here comes {team}'s chance",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.shutdown.003",
+    "family": "shutdown:gold",
+    "zh": "一大笔赏金到账，装备差距抹平了",
+    "en": "Huge bounty collected, item gap erased",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.shutdown.004",
+    "family": "shutdown:focus",
+    "zh": "五个人集火{name}，终于按死了",
+    "en": "Five-man focus finally puts {name} down",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.shutdown.005",
+    "family": "shutdown:turn",
+    "zh": "终结大人头，这局有变数了",
+    "en": "Big shutdown, this game just got interesting",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.shutdown.006",
+    "family": "shutdown:price",
+    "zh": "太浪了，{name}为自己的自信付了学费",
+    "en": "Too greedy, {name} paid tuition for that confidence",
+    "weight": 1.0,
+    "original": true
+   }
+  ]
+ },
+ "headlines": {
+  "first": [
+   {
+    "id": "aio.live.headline.first.001",
+    "family": "headline:first",
+    "zh": "一血爆发，{name}打开局面",
+    "en": "First blood — {name} opens the game",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.first.002",
+    "family": "headline:first",
+    "zh": "{team}先下一城",
+    "en": "{team} draws first blood",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "multi": [
+   {
+    "id": "aio.live.headline.multi.001",
+    "family": "headline:multi",
+    "zh": "{count}杀！{name}杀疯了",
+    "en": "{count} kills! {name} is on a rampage",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.multi.002",
+    "family": "headline:multi",
+    "zh": "{team}团战大获全胜",
+    "en": "{team} dominates the fight",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "legendary": [
+   {
+    "id": "aio.live.headline.legendary.001",
+    "family": "headline:legendary",
+    "zh": "{name}超神了，无人能挡",
+    "en": "{name} is legendary, unstoppable",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.legendary.002",
+    "family": "headline:legendary",
+    "zh": "{hero}主宰比赛",
+    "en": "{hero} takes over the game",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "firsttower": [
+   {
+    "id": "aio.live.headline.firsttower.001",
+    "family": "headline:firsttower",
+    "zh": "一塔告破，{team}掌握节奏",
+    "en": "First tower falls, {team} takes control",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.firsttower.002",
+    "family": "headline:firsttower",
+    "zh": "{team}推塔节奏起飞",
+    "en": "{team}'s push takes off",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "dragon": [
+   {
+    "id": "aio.live.headline.dragon.001",
+    "family": "headline:dragon",
+    "zh": "{team}拿下小龙",
+    "en": "{team} secures the dragon",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.dragon.002",
+    "family": "headline:dragon",
+    "zh": "龙归{team}，优势扩大",
+    "en": "Dragon to {team}, lead grows",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "pioneer": [
+   {
+    "id": "aio.live.headline.pioneer.001",
+    "family": "headline:pioneer",
+    "zh": "{team}拿下先锋",
+    "en": "{team} secures the pioneer",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.pioneer.002",
+    "family": "headline:pioneer",
+    "zh": "先锋到手，{team}准备推进",
+    "en": "Pioneer secured, {team} ready to push",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "colossus": [
+   {
+    "id": "aio.live.headline.colossus.001",
+    "family": "headline:colossus",
+    "zh": "{team}拿下巨像！",
+    "en": "{team} secures the colossus!",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.colossus.002",
+    "family": "headline:colossus",
+    "zh": "巨像归{team}，决战在即",
+    "en": "Colossus to {team}, endgame near",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "ace": [
+   {
+    "id": "aio.live.headline.ace.001",
+    "family": "headline:ace",
+    "zh": "团灭！{team}势不可挡",
+    "en": "ACE — {team} cannot be stopped",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.ace.002",
+    "family": "headline:ace",
+    "zh": "{team}完美团战",
+    "en": "Perfect teamfight from {team}",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "shutdown": [
+   {
+    "id": "aio.live.headline.shutdown.001",
+    "family": "headline:shutdown",
+    "zh": "终结！{name}倒下了",
+    "en": "Shutdown! {name} goes down",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.shutdown.002",
+    "family": "headline:shutdown",
+    "zh": "大人头到手，局势逆转",
+    "en": "Big bounty claimed, momentum flips",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "our_shutdown": [
+   {
+    "id": "aio.live.headline.our_shutdown.001",
+    "family": "headline:our_shutdown",
+    "zh": "我们的核心倒下了……",
+    "en": "Our carry has fallen...",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.our_shutdown.002",
+    "family": "headline:our_shutdown",
+    "zh": "{name}被终结，稳住别慌",
+    "en": "{name} shut down, stay calm",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "comeback": [
+   {
+    "id": "aio.live.headline.comeback.001",
+    "family": "headline:comeback",
+    "zh": "翻盘了？！{team}还没放弃",
+    "en": "Comeback?! {team} refuses to fold",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.comeback.002",
+    "family": "headline:comeback",
+    "zh": "{team}绝境反击",
+    "en": "{team} fights back from the brink",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "collapse": [
+   {
+    "id": "aio.live.headline.collapse.001",
+    "family": "headline:collapse",
+    "zh": "局势崩了，{team}还能撑住吗",
+    "en": "It is collapsing, can {team} hold on",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.collapse.002",
+    "family": "headline:collapse",
+    "zh": "对面起势了，危险",
+    "en": "The other side is surging, danger",
+    "weight": 1.0,
+    "original": true
+   }
+  ],
+  "finish": [
+   {
+    "id": "aio.live.headline.finish.001",
+    "family": "headline:finish",
+    "zh": "{team}拿下比赛！",
+    "en": "{team} takes the game!",
+    "weight": 1.0,
+    "original": true
+   },
+   {
+    "id": "aio.live.headline.finish.002",
+    "family": "headline:finish",
+    "zh": "比赛结束，{team}笑到最后",
+    "en": "Game over, {team} has the last laugh",
+    "weight": 1.0,
+    "original": true
+   }
+  ]
+ },
+ "reactions": {
+  "idle": {
+   "base": [
+    {
+     "id": "aio.live.react.idle.base.001",
+     "family": "idle:base",
+     "zh": "慢慢来，不着急",
+     "en": "Take it slow, no rush",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.idle.base.002",
+     "family": "idle:base",
+     "zh": "这局节奏偏慢啊",
+     "en": "Slow-paced game so far",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.idle.chant.001",
+     "family": "idle:chant",
+     "zh": "加油！加油！",
+     "en": "Let's go! Let's go!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.idle.chant.002",
+     "family": "idle:chant",
+     "zh": "稳住！稳住！",
+     "en": "Steady! Steady!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.idle.reply.001",
+     "family": "idle:reply",
+     "zh": "急什么，好戏在后面",
+     "en": "Why rush, the show comes later",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.idle.reply.002",
+     "family": "idle:reply",
+     "zh": "先发育，别浪",
+     "en": "Farm first, no greed",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "tension": {
+   "base": [
+    {
+     "id": "aio.live.react.tension.base.001",
+     "family": "tension:base",
+     "zh": "气氛紧张起来了",
+     "en": "The tension is rising",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.tension.base.002",
+     "family": "tension:base",
+     "zh": "谁先失误谁先崩",
+     "en": "First mistake loses everything",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.tension.chant.001",
+     "family": "tension:chant",
+     "zh": "顶住！顶住！",
+     "en": "Hold! Hold!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.tension.chant.002",
+     "family": "tension:chant",
+     "zh": "别慌！别慌！",
+     "en": "Don't panic!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.tension.reply.001",
+     "family": "tension:reply",
+     "zh": "慌的应该是你们吧",
+     "en": "You are the ones who should panic",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.tension.reply.002",
+     "family": "tension:reply",
+     "zh": "心跳都加速了",
+     "en": "My heart is racing",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "cheer": {
+   "base": [
+    {
+     "id": "aio.live.react.cheer.base.001",
+     "family": "cheer:base",
+     "zh": "打得漂亮！",
+     "en": "Beautifully played!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.cheer.base.002",
+     "family": "cheer:base",
+     "zh": "这波可以！",
+     "en": "That'll do nicely!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.cheer.chant.001",
+     "family": "cheer:chant",
+     "zh": "冲冲冲！",
+     "en": "Go go go!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.cheer.chant.002",
+     "family": "cheer:chant",
+     "zh": "漂亮！漂亮！",
+     "en": "Nice! Nice!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.cheer.reply.001",
+     "family": "cheer:reply",
+     "zh": "别得意太早",
+     "en": "Don't celebrate too early",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.cheer.reply.002",
+     "family": "cheer:reply",
+     "zh": "下一波见真章",
+     "en": "Next fight decides it",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "hype": {
+   "base": [
+    {
+     "id": "aio.live.react.hype.base.001",
+     "family": "hype:base",
+     "zh": "燃起来了！",
+     "en": "It's heating up!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.hype.base.002",
+     "family": "hype:base",
+     "zh": "这团战看得热血沸腾",
+     "en": "This fight is pure adrenaline",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.hype.chant.001",
+     "family": "hype:chant",
+     "zh": "杀！杀！杀！",
+     "en": "Fight! Fight! Fight!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.hype.chant.002",
+     "family": "hype:chant",
+     "zh": "上上上！",
+     "en": "In in in!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.hype.reply.001",
+     "family": "hype:reply",
+     "zh": "燃是燃，别上头",
+     "en": "Exciting, but don't throw",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.hype.reply.002",
+     "family": "hype:reply",
+     "zh": "冷静，冷静",
+     "en": "Calm down, calm down",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "shock": {
+   "base": [
+    {
+     "id": "aio.live.react.shock.base.001",
+     "family": "shock:base",
+     "zh": "啊？这也能行？",
+     "en": "Wait, that worked?",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.shock.base.002",
+     "family": "shock:base",
+     "zh": "我看到了什么",
+     "en": "What did I just witness",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.shock.chant.001",
+     "family": "shock:chant",
+     "zh": "离谱！离谱！",
+     "en": "Absurd! Absurd!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.shock.chant.002",
+     "family": "shock:chant",
+     "zh": "卧槽！",
+     "en": "No way!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.shock.reply.001",
+     "family": "shock:reply",
+     "zh": "运气好罢了",
+     "en": "Just luck, that's all",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.shock.reply.002",
+     "family": "shock:reply",
+     "zh": "这波纯属意外",
+     "en": "That was pure accident",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "godlike": {
+   "base": [
+    {
+     "id": "aio.live.react.godlike.base.001",
+     "family": "godlike:base",
+     "zh": "这操作封神了",
+     "en": "That play belongs in a museum",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.godlike.base.002",
+     "family": "godlike:base",
+     "zh": "凡人无法理解的操作",
+     "en": "Mortals cannot comprehend this",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.godlike.chant.001",
+     "family": "godlike:chant",
+     "zh": "神！神！神！",
+     "en": "Godlike! Godlike!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.godlike.chant.002",
+     "family": "godlike:chant",
+     "zh": "无敌！无敌！",
+     "en": "Unstoppable!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.godlike.reply.001",
+     "family": "godlike:reply",
+     "zh": "封神？先赢下比赛再说",
+     "en": "Godlike? Win the game first",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.godlike.reply.002",
+     "family": "godlike:reply",
+     "zh": "操作秀，比赛还没赢呢",
+     "en": "Fancy plays, game not won yet",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "output": {
+   "base": [
+    {
+     "id": "aio.live.react.output.base.001",
+     "family": "output:base",
+     "zh": "这伤害看不懂了",
+     "en": "That damage makes no sense",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.output.base.002",
+     "family": "output:base",
+     "zh": "输出拉满了",
+     "en": "Maximum output",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.output.chant.001",
+     "family": "output:chant",
+     "zh": "打打打！",
+     "en": "Hit them! Hit them!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.output.chant.002",
+     "family": "output:chant",
+     "zh": "秒了秒了！",
+     "en": "Deleted! Deleted!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.output.reply.001",
+     "family": "output:reply",
+     "zh": "伤害高有什么用，推不掉塔",
+     "en": "Damage means nothing without towers",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.output.reply.002",
+     "family": "output:reply",
+     "zh": "脆得像纸一样",
+     "en": "Squishy as paper though",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "push": {
+   "base": [
+    {
+     "id": "aio.live.react.push.base.001",
+     "family": "push:base",
+     "zh": "推进节奏起来了",
+     "en": "The push is rolling",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.push.base.002",
+     "family": "push:base",
+     "zh": "兵线压力拉满",
+     "en": "Lane pressure maxed out",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.push.chant.001",
+     "family": "push:chant",
+     "zh": "推推推！",
+     "en": "Push push push!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.push.chant.002",
+     "family": "push:chant",
+     "zh": "拆拆拆！",
+     "en": "Take it down!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.push.reply.001",
+     "family": "push:reply",
+     "zh": "推得动高地再说",
+     "en": "Try pushing the base then",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.push.reply.002",
+     "family": "push:reply",
+     "zh": "小心被包抄",
+     "en": "Watch the flank",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "dragon": {
+   "base": [
+    {
+     "id": "aio.live.react.dragon.base.001",
+     "family": "dragon:base",
+     "zh": "龙魂在望了",
+     "en": "Dragon soul in sight",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.dragon.base.002",
+     "family": "dragon:base",
+     "zh": "小龙节奏掌控中",
+     "en": "Dragon tempo under control",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.dragon.chant.001",
+     "family": "dragon:chant",
+     "zh": "拿龙！拿龙！",
+     "en": "Dragon! Dragon!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.dragon.chant.002",
+     "family": "dragon:chant",
+     "zh": "龙魂！龙魂！",
+     "en": "Soul point! Soul point!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.dragon.reply.001",
+     "family": "dragon:reply",
+     "zh": "一条龙而已",
+     "en": "It's just one dragon",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.dragon.reply.002",
+     "family": "dragon:reply",
+     "zh": "龙魂又不能直接赢",
+     "en": "Soul doesn't win by itself",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "ace": {
+   "base": [
+    {
+     "id": "aio.live.react.ace.base.001",
+     "family": "ace:base",
+     "zh": "团灭！一个不剩",
+     "en": "ACE! Nobody left standing",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.ace.base.002",
+     "family": "ace:base",
+     "zh": "这波团战封神",
+     "en": "That fight was legendary",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.ace.chant.001",
+     "family": "ace:chant",
+     "zh": "团灭！团灭！",
+     "en": "ACE! ACE!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.ace.chant.002",
+     "family": "ace:chant",
+     "zh": "全杀了！",
+     "en": "Wiped them all!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.ace.reply.001",
+     "family": "ace:reply",
+     "zh": "一波团灭而已，比赛还没结束",
+     "en": "One ace, game is not over",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.ace.reply.002",
+     "family": "ace:reply",
+     "zh": "复活出来再打过",
+     "en": "Respawn and run it back",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "despair": {
+   "base": [
+    {
+     "id": "aio.live.react.despair.base.001",
+     "family": "despair:base",
+     "zh": "这波太伤了……",
+     "en": "That one hurts...",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.despair.base.002",
+     "family": "despair:base",
+     "zh": "没法打了啊",
+     "en": "This is unplayable now",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.despair.chant.001",
+     "family": "despair:chant",
+     "zh": "稳住！还有机会！",
+     "en": "Hold on, there's still a chance!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.despair.chant.002",
+     "family": "despair:chant",
+     "zh": "别放弃！",
+     "en": "Don't give up!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.despair.reply.001",
+     "family": "despair:reply",
+     "zh": "让你们一波，别得意",
+     "en": "Enjoy that one, it won't happen twice",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.despair.reply.002",
+     "family": "despair:reply",
+     "zh": "比赛还没结束呢",
+     "en": "The game is not over yet",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "comeback": {
+   "base": [
+    {
+     "id": "aio.live.react.comeback.base.001",
+     "family": "comeback:base",
+     "zh": "有机会！真的有机会！",
+     "en": "There's a chance! A real chance!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.comeback.base.002",
+     "family": "comeback:base",
+     "zh": "翻盘的剧本来了",
+     "en": "The comeback script is here",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.comeback.chant.001",
+     "family": "comeback:chant",
+     "zh": "翻！翻！翻！",
+     "en": "Flip it! Flip it!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.comeback.chant.002",
+     "family": "comeback:chant",
+     "zh": "追回来！",
+     "en": "Bring it back!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.comeback.reply.001",
+     "family": "comeback:reply",
+     "zh": "领先这么多还能被翻？",
+     "en": "How do you throw a lead like that?",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.comeback.reply.002",
+     "family": "comeback:reply",
+     "zh": "别急，我们还领先",
+     "en": "Relax, we still lead",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "final_ahead": {
+   "base": [
+    {
+     "id": "aio.live.react.final_ahead.base.001",
+     "family": "final_ahead:base",
+     "zh": "胜券在握了",
+     "en": "Victory is in hand",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_ahead.base.002",
+     "family": "final_ahead:base",
+     "zh": "就差最后一波了",
+     "en": "One more fight to close it",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.final_ahead.chant.001",
+     "family": "final_ahead:chant",
+     "zh": "一波！一波！",
+     "en": "End it! End it!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_ahead.chant.002",
+     "family": "final_ahead:chant",
+     "zh": "冠军！冠军！",
+     "en": "Champions! Champions!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.final_ahead.reply.001",
+     "family": "final_ahead:reply",
+     "zh": "还没结束，别开香槟",
+     "en": "Not over yet, no champagne",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_ahead.reply.002",
+     "family": "final_ahead:reply",
+     "zh": "小心翻车",
+     "en": "Careful, don't throw now",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "final_behind": {
+   "base": [
+    {
+     "id": "aio.live.react.final_behind.base.001",
+     "family": "final_behind:base",
+     "zh": "最后一搏了",
+     "en": "Last stand time",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_behind.base.002",
+     "family": "final_behind:base",
+     "zh": "奇迹团，拜托了",
+     "en": "Miracle fight, please",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.final_behind.chant.001",
+     "family": "final_behind:chant",
+     "zh": "奇迹！奇迹！",
+     "en": "Miracle! Miracle!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_behind.chant.002",
+     "family": "final_behind:chant",
+     "zh": "拼了！拼了！",
+     "en": "All in! All in!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.final_behind.reply.001",
+     "family": "final_behind:reply",
+     "zh": "奇迹不会发生的",
+     "en": "Miracles don't happen",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_behind.reply.002",
+     "family": "final_behind:reply",
+     "zh": "认输吧",
+     "en": "Just surrender",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  },
+  "final_even": {
+   "base": [
+    {
+     "id": "aio.live.react.final_even.base.001",
+     "family": "final_even:base",
+     "zh": "一波定胜负了",
+     "en": "One fight decides everything",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_even.base.002",
+     "family": "final_even:base",
+     "zh": "谁赢团谁赢比赛",
+     "en": "Win the fight, win the game",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "chant": [
+    {
+     "id": "aio.live.react.final_even.chant.001",
+     "family": "final_even:chant",
+     "zh": "决战！决战！",
+     "en": "Final fight! Final fight!",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_even.chant.002",
+     "family": "final_even:chant",
+     "zh": "拼了！",
+     "en": "All or nothing!",
+     "weight": 1.0,
+     "original": true
+    }
+   ],
+   "reply": [
+    {
+     "id": "aio.live.react.final_even.reply.001",
+     "family": "final_even:reply",
+     "zh": "手心都出汗了",
+     "en": "Palms are sweating",
+     "weight": 1.0,
+     "original": true
+    },
+    {
+     "id": "aio.live.react.final_even.reply.002",
+     "family": "final_even:reply",
+     "zh": "这波谁失误谁回家",
+     "en": "One mistake sends you home",
+     "weight": 1.0,
+     "original": true
+    }
+   ]
+  }
+ },
+ "fallbacks": {
+  "unknownPlayer": {
+   "zh": "这位选手",
+   "en": "this player"
+  },
+  "unknownHero": {
+   "zh": "这个英雄",
+   "en": "this hero"
+  },
+  "unknownTeam": {
+   "zh": "这边",
+   "en": "this side"
+  }
+ },
+ "placeholders": [
+  "team",
+  "name",
+  "hero",
+  "count",
+  "share",
+  "kills"
+ ]
+}

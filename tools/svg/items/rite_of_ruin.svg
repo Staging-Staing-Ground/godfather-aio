@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: rite_of_ruin (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1440"/><stop offset="1" stop-color="#4a3496"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#c4d8ff" stop-opacity="0.30"/><stop offset="1" stop-color="#c4d8ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="54" cy="54" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="27" cy="102" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="77" cy="124" r="2" fill="#aabeff" opacity="0.27"/>
+<circle cx="102" cy="95" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="115" cy="11" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="121" cy="49" r="2" fill="#aabeff" opacity="0.27"/>
+<circle cx="124" cy="77" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="126" cy="121" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#aabeff" stroke-width="2" opacity="0.43"/>
+<polygon points="64,36.35 102.71,25.29 102.71,97.18 64,86.12 25.29,97.18 25.29,25.29" fill="#aabeff" stroke="#f5f5fa" stroke-width="2.76" stroke-linejoin="round"/>
+<line x1="64" y1="36.35" x2="64" y2="86.12" stroke="#f5f5fa" stroke-width="3" stroke-linecap="round"/>
+<line x1="34.51" y1="47.41" x2="56.63" y2="43.72" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.37" y1="43.72" x2="93.49" y2="47.41" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<line x1="34.51" y1="62.16" x2="56.63" y2="58.47" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.37" y1="58.47" x2="93.49" y2="62.16" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<line x1="34.51" y1="76.9" x2="56.63" y2="73.22" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.37" y1="73.22" x2="93.49" y2="76.9" stroke="#f5f5fa" stroke-width="2" stroke-linecap="round"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#aabeff" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#555f7f" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#aabeff"/>
+<circle cx="117" cy="10" r="4" fill="#aabeff"/>
+<circle cx="10" cy="117" r="4" fill="#aabeff"/>
+<circle cx="117" cy="117" r="4" fill="#aabeff"/>
+</svg>

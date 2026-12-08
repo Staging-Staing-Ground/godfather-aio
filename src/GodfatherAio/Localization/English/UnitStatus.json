@@ -1,0 +1,1588 @@
+{
+  "STATUS_AIO_GRIEVOUS_WOUNDS": {
+    "ShowName": "Grievous Wounds",
+    "Name": "Grievous Wounds",
+    "DefaultDescription": "Healing received reduced by 50%.",
+    "Remain": ""
+  },
+  "STATUS_AIO_BURN": {
+    "ShowName": "Torment Burn",
+    "Name": "Torment Burn",
+    "DefaultDescription": "Takes 4% max HP magic damage per turn.",
+    "Remain": ""
+  },
+  "STATUS_AIO_ARMOR_SHRED": {
+    "ShowName": "Armor Shred",
+    "Name": "Armor Shred",
+    "DefaultDescription": "-10 armor per stack.",
+    "Remain": ""
+  },
+  "STATUS_AIO_MANA": {
+    "ShowName": "Mana",
+    "Name": "Mana",
+    "DefaultDescription": "Every 20 consumed reduces hero skill-card cost (in development).",
+    "Remain": ""
+  },
+  "STATUS_AIO_ABILITY_HASTE": {
+    "ShowName": "Ability Haste",
+    "Name": "Ability Haste",
+    "DefaultDescription": "Every 20 consumed draws an extra card.",
+    "Remain": ""
+  },
+  "STATUS_AIO_MOVE_SPEED": {
+    "ShowName": "Move-Speed Charge",
+    "Name": "Move-Speed Charge",
+    "DefaultDescription": "Every 20 consumed grants a roam card (in development).",
+    "Remain": ""
+  },
+  "STATUS_AIO_REVIVE_STACK": {
+    "ShowName": "Revive Stack",
+    "Name": "Revive Stack",
+    "DefaultDescription": "At 10 stacks, revive once.",
+    "Remain": ""
+  },
+  "STATUS_AIO_MEJAI_STACK": {
+    "ShowName": "Glory Stack",
+    "Name": "Glory Stack",
+    "DefaultDescription": "+5 attack per stack.",
+    "Remain": ""
+  },
+  "STATUS_AIO_JAKSHO_CHARGE": {
+    "ShowName": "Protean Charge",
+    "Name": "Protean Charge",
+    "DefaultDescription": "At 4 charges, gain bonus armor.",
+    "Remain": ""
+  },
+  "STATUS_AIO_JAKSHO_ARMOR": {
+    "ShowName": "Protean Armor",
+    "Name": "Protean Armor",
+    "DefaultDescription": "+25 armor.",
+    "Remain": ""
+  },
+  "STATUS_AIO_ROD_OF_AGES_GROWTH": {
+    "ShowName": "Timeless Growth",
+    "Name": "Timeless Growth",
+    "DefaultDescription": "Each stack grants 1 attack and 10 max HP (max 20 stacks).",
+    "Remain": ""
+  },
+  "STATUS_AIO_HEARTSTEEL_GROWTH": {
+    "ShowName": "Heartsteel Growth",
+    "Name": "Heartsteel Growth",
+    "DefaultDescription": "Max HP increased by an amount equal to the layer count.",
+    "Remain": ""
+  },
+  "STATUS_AIO_ABYSSAL_AURA": {
+    "ShowName": "Abyssal Erosion",
+    "Name": "Abyssal Erosion",
+    "DefaultDescription": "Magical defence resistance reduced by 10.",
+    "Remain": ""
+  },
+  "STATUS_AIO_KNIGHTS_VOW_CHARGE": {
+    "ShowName": "Knight's Vow Charge",
+    "Name": "Knight's Vow Charge",
+    "DefaultDescription": "At 4 charges, gain a Knight's Guard card.",
+    "Remain": ""
+  },
+  "STATUS_AIO_LOCKET_CHARGE": {
+    "ShowName": "Locket Charge",
+    "Name": "Locket Charge",
+    "DefaultDescription": "At 4 charges, gain a Solari Shield card.",
+    "Remain": ""
+  },
+  "STATUS_AIO_REDEMPTION_CHARGE": {
+    "ShowName": "Redemption Charge",
+    "Name": "Redemption Charge",
+    "DefaultDescription": "At 4 charges, gain a Light of Redemption card.",
+    "Remain": ""
+  },
+  "STATUS_AIO_SHURELYAS_CHARGE": {
+    "ShowName": "Shurelya's Charge",
+    "Name": "Shurelya's Charge",
+    "DefaultDescription": "At 4 charges, gain a Battlesong Rush card.",
+    "Remain": ""
+  },
+  "STATUS_AIO_SLOW": {
+    "Name": "Slowed",
+    "Description": "Fight speed reduced (-5 per stack, max 3)."
+  },
+  "STATUS_AIO_SPEED_BUFF": {
+    "Name": "Tailwind",
+    "Description": "Fight speed increased (+5 per stack, max 3)."
+  },
+  "STATUS_AIO_ATTACK_BUFF": {
+    "Name": "Battle Fury",
+    "Description": "+5 Attack per stack (max 10)."
+  },
+  "STATUS_AIO_ARMOR_BUFF": {
+    "Name": "Ironhide",
+    "Description": "+5 Armor per stack (max 10)."
+  },
+  "STATUS_AIO_RESISTANCE_BUFF": {
+    "Name": "Resistance Surge",
+    "Description": "+5 physical and magic resistance per stack (max 10)."
+  },
+  "STATUS_AIO_VULNERABILITY": {
+    "Name": "Vulnerable",
+    "Description": "Damage taken increased (+5% per stack, max 5)."
+  },
+  "STATUS_AIO_REGEN": {
+    "Name": "Regeneration",
+    "Description": "Restore HP each phase (15 per stack)."
+  },
+  "STATUS_AIO_ADAPTIVE_PHYSICAL": {
+    "Name": "Physical Adaptation",
+    "Description": "+5 physical resistance per stack (max 6)."
+  },
+  "STATUS_AIO_ADAPTIVE_MAGICAL": {
+    "Name": "Magical Adaptation",
+    "Description": "+5 magic resistance per stack (max 6)."
+  },
+  "STATUS_AIO_MARK": {
+    "Name": "Marked",
+    "Description": "Slowed and takes 10% increased damage."
+  },
+  "STATUS_AIO_STACK_DEATHS_DANCE": {
+    "Name": "Death's Dance Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_DEATHS_DANCE": {
+    "Name": "Death's Dance Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_TRINITY_FORCE": {
+    "Name": "Trinity Force Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_TRINITY_FORCE": {
+    "Name": "Trinity Force Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ECLIPSE": {
+    "Name": "Eclipse Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ECLIPSE": {
+    "Name": "Eclipse Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_GOREDRINKER": {
+    "Name": "Goredrinker Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_GOREDRINKER": {
+    "Name": "Goredrinker Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_SPEAR_OF_SHOJIN": {
+    "Name": "Spear of Shojin Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_SPEAR_OF_SHOJIN": {
+    "Name": "Spear of Shojin Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_GALEFORCE": {
+    "Name": "Galeforce Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_GALEFORCE": {
+    "Name": "Galeforce Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_KRAKEN_SLAYER": {
+    "Name": "Kraken Slayer Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_KRAKEN_SLAYER": {
+    "Name": "Kraken Slayer Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_IMMORTAL_SHIELDBOW": {
+    "Name": "Immortal Shieldbow Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_IMMORTAL_SHIELDBOW": {
+    "Name": "Immortal Shieldbow Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_BLACKFIRE_TORCH": {
+    "Name": "Blackfire Torch Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_BLACKFIRE_TORCH": {
+    "Name": "Blackfire Torch Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_SHADOWFLAME": {
+    "Name": "Shadowflame Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_SHADOWFLAME": {
+    "Name": "Shadowflame Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ZHONYAS_HOURGLASS": {
+    "Name": "Zhonya's Hourglass Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ZHONYAS_HOURGLASS": {
+    "Name": "Zhonya's Hourglass Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_EXPLOSIVE_ORB": {
+    "Name": "Explosive Orb Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_EXPLOSIVE_ORB": {
+    "Name": "Explosive Orb Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_EVERFROST": {
+    "Name": "Everfrost Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_EVERFROST": {
+    "Name": "Everfrost Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "Duskblade of Draktharr Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "Duskblade of Draktharr Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_PROWLERS_CLAW": {
+    "Name": "Prowler's Claw Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_PROWLERS_CLAW": {
+    "Name": "Prowler's Claw Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "Electroshock Vortex Blade Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "Electroshock Vortex Blade Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_MALEFIC_EMBER_AXE": {
+    "Name": "Malefic Ember Axe Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_MALEFIC_EMBER_AXE": {
+    "Name": "Malefic Ember Axe Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_REGICIDE": {
+    "Name": "Regicide Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_REGICIDE": {
+    "Name": "Regicide Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_GARGOYLE_STONEPLATE": {
+    "Name": "Gargoyle Stoneplate Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_GARGOYLE_STONEPLATE": {
+    "Name": "Gargoyle Stoneplate Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_MOLTEN_SHIELD": {
+    "Name": "Molten Shield Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_MOLTEN_SHIELD": {
+    "Name": "Molten Shield Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_STARRY_NIGHT_CLOAK": {
+    "Name": "Starry Night Cloak Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_STARRY_NIGHT_CLOAK": {
+    "Name": "Starry Night Cloak Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_MOONSTONE_RENEWER": {
+    "Name": "Moonstone Renewer Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_MOONSTONE_RENEWER": {
+    "Name": "Moonstone Renewer Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ARDENT_CENSER": {
+    "Name": "Ardent Censer Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ARDENT_CENSER": {
+    "Name": "Ardent Censer Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_MIKAELS_CRUCIBLE": {
+    "Name": "Mikael's Crucible Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_MIKAELS_CRUCIBLE": {
+    "Name": "Mikael's Crucible Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ECHOES_OF_HELIA": {
+    "Name": "Echoes of Helia Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ECHOES_OF_HELIA": {
+    "Name": "Echoes of Helia Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_IMPERIAL_MANDATE": {
+    "Name": "Imperial Mandate Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_IMPERIAL_MANDATE": {
+    "Name": "Imperial Mandate Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_GUINSOOS_RAGEBLADE": {
+    "Name": "Guinsoo's Rageblade Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_GUINSOOS_RAGEBLADE": {
+    "Name": "Guinsoo's Rageblade Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_INNERVATING_LOCKET": {
+    "Name": "Innervating Locket Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_INNERVATING_LOCKET": {
+    "Name": "Innervating Locket Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_SANGUINE_GIFT": {
+    "Name": "Sanguine Gift Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_SANGUINE_GIFT": {
+    "Name": "Sanguine Gift Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_CRUELTY": {
+    "Name": "Cruelty Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_CRUELTY": {
+    "Name": "Cruelty Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_CARNIVOROUS_AXE": {
+    "Name": "Carnivorous Axe Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_CARNIVOROUS_AXE": {
+    "Name": "Carnivorous Axe Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_HEXTECH_BOLTSLING": {
+    "Name": "Hextech Boltsling Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_HEXTECH_BOLTSLING": {
+    "Name": "Hextech Boltsling Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "Crown of the Shattered Queen Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "Crown of the Shattered Queen Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_NIGHT_HARVESTER": {
+    "Name": "Night Harvester Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_NIGHT_HARVESTER": {
+    "Name": "Night Harvester Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_RIFTMAKER": {
+    "Name": "Riftmaker Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_RIFTMAKER": {
+    "Name": "Riftmaker Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_STRIDEBREAKER": {
+    "Name": "Stridebreaker Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_STRIDEBREAKER": {
+    "Name": "Stridebreaker Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_SUNDERED_SKY": {
+    "Name": "Sundered Sky Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_SUNDERED_SKY": {
+    "Name": "Sundered Sky Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_UNENDING_DESPAIR": {
+    "Name": "Unending Despair Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_UNENDING_DESPAIR": {
+    "Name": "Unending Despair Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_STERAKS_GAGE": {
+    "Name": "Sterak's Gage Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_STERAKS_GAGE": {
+    "Name": "Sterak's Gage Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_CRYPTBLOOM": {
+    "Name": "Cryptbloom Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_CRYPTBLOOM": {
+    "Name": "Cryptbloom Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_PROFANE_HYDRA": {
+    "Name": "Profane Hydra Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_PROFANE_HYDRA": {
+    "Name": "Profane Hydra Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ANATHEMAS_CHAINS": {
+    "Name": "Anathema's Chains Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ANATHEMAS_CHAINS": {
+    "Name": "Anathema's Chains Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "Lord Van Damm's Pillager Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "Lord Van Damm's Pillager Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ODYNS_VEIL": {
+    "Name": "Odyn's Veil Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ODYNS_VEIL": {
+    "Name": "Odyn's Veil Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_HEXTECH_SWEEPER": {
+    "Name": "Hextech Sweeper Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_HEXTECH_SWEEPER": {
+    "Name": "Hextech Sweeper Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_RITE_OF_RUIN": {
+    "Name": "Rite of Ruin Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_RITE_OF_RUIN": {
+    "Name": "Rite of Ruin Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_DEMONIC_EMBRACE": {
+    "Name": "Demonic Embrace Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_DEMONIC_EMBRACE": {
+    "Name": "Demonic Embrace Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_HEMOMANCERS_HELM": {
+    "Name": "Hemomancer's Helm Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_HEMOMANCERS_HELM": {
+    "Name": "Hemomancer's Helm Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_EMPYREAN_PROMISE": {
+    "Name": "Empyrean Promise Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_EMPYREAN_PROMISE": {
+    "Name": "Empyrean Promise Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_REVERBERATION": {
+    "Name": "Reverberation Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_REVERBERATION": {
+    "Name": "Reverberation Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_PYROMANCERS_CLOAK": {
+    "Name": "Pyromancer's Cloak Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_PYROMANCERS_CLOAK": {
+    "Name": "Pyromancer's Cloak Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_DEATHFIRE_GRASP": {
+    "Name": "Deathfire Grasp Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_DEATHFIRE_GRASP": {
+    "Name": "Deathfire Grasp Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_SWORD_OF_THE_DIVINE": {
+    "Name": "Sword of the Divine Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_SWORD_OF_THE_DIVINE": {
+    "Name": "Sword of the Divine Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_MADREDS_BLOODRAZOR": {
+    "Name": "Madred's Bloodrazor Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_MADREDS_BLOODRAZOR": {
+    "Name": "Madred's Bloodrazor Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_LEVIATHAN": {
+    "Name": "Leviathan Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_LEVIATHAN": {
+    "Name": "Leviathan Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_ADAPTIVE_HELM": {
+    "Name": "Adaptive Helm Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_ADAPTIVE_HELM": {
+    "Name": "Adaptive Helm Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_AEGIS_OF_THE_LEGION": {
+    "Name": "Aegis of the Legion Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_AEGIS_OF_THE_LEGION": {
+    "Name": "Aegis of the Legion Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_LUDENS_TEMPEST": {
+    "Name": "Luden's Tempest Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_LUDENS_TEMPEST": {
+    "Name": "Luden's Tempest Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_RADIANT_VIRTUE": {
+    "Name": "Radiant Virtue Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_RADIANT_VIRTUE": {
+    "Name": "Radiant Virtue Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_HULLBREAKER": {
+    "Name": "Hullbreaker Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_HULLBREAKER": {
+    "Name": "Hullbreaker Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_BLADE_OF_THE_RUINED_KING": {
+    "Name": "Blade of the Ruined King Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_BLADE_OF_THE_RUINED_KING": {
+    "Name": "Blade of the Ruined King Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_STACK_FORCE_OF_NATURE": {
+    "Name": "Force of Nature Stacks",
+    "Description": "Stack counter for this item."
+  },
+  "STATUS_AIO_COOLDOWN_FORCE_OF_NATURE": {
+    "Name": "Force of Nature Cooldown",
+    "Description": "This item's effect is on cooldown."
+  },
+  "STATUS_AIO_BARON_POWER": {
+    "DefaultDescription": "After defeating Baron, the whole team gains +15 Attack, +10 Armor, +150 max HP and +3 Fight Speed for 15 map rounds.",
+    "Name": "Baron Power",
+    "Remain": "",
+    "ShowName": "Baron Power"
+  },
+  "STATUS_AIO_DRAGON_SOUL_CHEMTECH": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: +10 Armor; healing received +25% below 40% HP.",
+    "Name": "Chemtech Soul",
+    "Remain": "",
+    "ShowName": "Chemtech Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_EARTH": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: gain 60 shield at each phase start.",
+    "Name": "Earth Soul",
+    "Remain": "",
+    "ShowName": "Earth Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_FIRE": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: every 3rd damaging hit deals 60 bonus magic damage and splashes nearby enemies for 30.",
+    "Name": "Fire Soul",
+    "Remain": "",
+    "ShowName": "Fire Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_ICE": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: damaging hits slow the target; full stacks make it Vulnerable.",
+    "Name": "Ice Soul",
+    "Remain": "",
+    "ShowName": "Ice Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WATER": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: heal 40 and gain mana charge at each phase start.",
+    "Name": "Water Soul",
+    "Remain": "",
+    "ShowName": "Water Soul"
+  },
+  "STATUS_AIO_DRAGON_SOUL_WIND": {
+    "DefaultDescription": "Unlocked after 2 dragon wins: +5 Fight Speed and move-speed charge each phase.",
+    "Name": "Wind Soul",
+    "Remain": "",
+    "ShowName": "Wind Soul"
+  },
+  "STATUS_AIO_OBJECTIVE_TRACKER": {
+    "DefaultDescription": "Objective observation (hidden).",
+    "Name": "Objective Tracker",
+    "Remain": "",
+    "ShowName": "Objective Tracker"
+  },
+  "STATUS_AIO_PERSONALITY_CP01": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Razor Edge Settlement",
+    "Remain": "",
+    "ShowName": "Razor Edge Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP02": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Ruthless Settlement",
+    "Remain": "",
+    "ShowName": "Ruthless Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP03": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Dependable Settlement",
+    "Remain": "",
+    "ShowName": "Dependable Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP04": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Competitive Settlement",
+    "Remain": "",
+    "ShowName": "Competitive Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP05": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Resilient Settlement",
+    "Remain": "",
+    "ShowName": "Resilient Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP06": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Relentless Settlement",
+    "Remain": "",
+    "ShowName": "Relentless Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP07": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Keen Eye Settlement",
+    "Remain": "",
+    "ShowName": "Keen Eye Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP08": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Bloodthirsty Settlement",
+    "Remain": "",
+    "ShowName": "Bloodthirsty Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP09": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Enabler Settlement",
+    "Remain": "",
+    "ShowName": "Enabler Settlement"
+  },
+  "STATUS_AIO_PERSONALITY_CP10": {
+    "DefaultDescription": "Layers equal this match's career-personality settlement bonus.",
+    "Name": "Showboat Settlement",
+    "Remain": "",
+    "ShowName": "Showboat Settlement"
+  },
+  "STATUS_AIO_RECON_REVEALED": {
+    "DefaultDescription": "Caught by the recon lamp: 10% Vulnerable, -5 Fight Speed.",
+    "Name": "Revealed",
+    "Remain": "",
+    "ShowName": "Revealed"
+  },
+  "STATUS_AIO_SOUL_FIRE_STACK": {
+    "DefaultDescription": "Fire Soul proc counter (hidden).",
+    "Name": "Fire Soul Counter",
+    "Remain": "",
+    "ShowName": "Fire Soul Counter"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Kiting Mastery Cooldown",
+    "Remain": "",
+    "ShowName": "Kiting Mastery Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Damage Engine Cooldown",
+    "Remain": "",
+    "ShowName": "Damage Engine Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Cleanup Closer Cooldown",
+    "Remain": "",
+    "ShowName": "Cleanup Closer Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Farm Tempo Cooldown",
+    "Remain": "",
+    "ShowName": "Farm Tempo Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Survival Footwork Cooldown",
+    "Remain": "",
+    "ShowName": "Survival Footwork Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Item Insight Cooldown",
+    "Remain": "",
+    "ShowName": "Item Insight Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Jungle Hunter Cooldown",
+    "Remain": "",
+    "ShowName": "Jungle Hunter Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Tempo Engine Cooldown",
+    "Remain": "",
+    "ShowName": "Tempo Engine Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Resource Control Cooldown",
+    "Remain": "",
+    "ShowName": "Resource Control Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Pathing Plan Cooldown",
+    "Remain": "",
+    "ShowName": "Pathing Plan Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Counter-Gank Sense Cooldown",
+    "Remain": "",
+    "ShowName": "Counter-Gank Sense Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Objective Caller Cooldown",
+    "Remain": "",
+    "ShowName": "Objective Caller Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Lane Priority Cooldown",
+    "Remain": "",
+    "ShowName": "Lane Priority Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Roam Support Cooldown",
+    "Remain": "",
+    "ShowName": "Roam Support Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Burst Core Cooldown",
+    "Remain": "",
+    "ShowName": "Burst Core Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Last-Hit Craft Cooldown",
+    "Remain": "",
+    "ShowName": "Last-Hit Craft Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Vision Control Cooldown",
+    "Remain": "",
+    "ShowName": "Vision Control Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Teamfight Positioning Cooldown",
+    "Remain": "",
+    "ShowName": "Teamfight Positioning Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "First Engage Cooldown",
+    "Remain": "",
+    "ShowName": "First Engage Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Core Guardian Cooldown",
+    "Remain": "",
+    "ShowName": "Core Guardian Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Vision Master Cooldown",
+    "Remain": "",
+    "ShowName": "Vision Master Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Roam Link Cooldown",
+    "Remain": "",
+    "ShowName": "Roam Link Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Poke and Pull Cooldown",
+    "Remain": "",
+    "ShowName": "Poke and Pull Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Shot Calling Cooldown",
+    "Remain": "",
+    "ShowName": "Shot Calling Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Line Pressure Cooldown",
+    "Remain": "",
+    "ShowName": "Line Pressure Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Island Watch Cooldown",
+    "Remain": "",
+    "ShowName": "Island Watch Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_COMBAT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Flank Entry Cooldown",
+    "Remain": "",
+    "ShowName": "Flank Entry Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Pressure Farming Cooldown",
+    "Remain": "",
+    "ShowName": "Pressure Farming Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Split Threat Cooldown",
+    "Remain": "",
+    "ShowName": "Split Threat Cooldown"
+  },
+  "STATUS_AIO_TRAIT_CD_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc cooldown (hidden).",
+    "Name": "Teleport Support Cooldown",
+    "Remain": "",
+    "ShowName": "Teleport Support Cooldown"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Kiting Mastery Counter",
+    "Remain": "",
+    "ShowName": "Kiting Mastery Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Damage Engine Counter",
+    "Remain": "",
+    "ShowName": "Damage Engine Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Cleanup Closer Counter",
+    "Remain": "",
+    "ShowName": "Cleanup Closer Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Farm Tempo Counter",
+    "Remain": "",
+    "ShowName": "Farm Tempo Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Survival Footwork Counter",
+    "Remain": "",
+    "ShowName": "Survival Footwork Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_ADC_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Item Insight Counter",
+    "Remain": "",
+    "ShowName": "Item Insight Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Jungle Hunter Counter",
+    "Remain": "",
+    "ShowName": "Jungle Hunter Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Tempo Engine Counter",
+    "Remain": "",
+    "ShowName": "Tempo Engine Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Resource Control Counter",
+    "Remain": "",
+    "ShowName": "Resource Control Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Pathing Plan Counter",
+    "Remain": "",
+    "ShowName": "Pathing Plan Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Counter-Gank Sense Counter",
+    "Remain": "",
+    "ShowName": "Counter-Gank Sense Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_JUG_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Objective Caller Counter",
+    "Remain": "",
+    "ShowName": "Objective Caller Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Lane Priority Counter",
+    "Remain": "",
+    "ShowName": "Lane Priority Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Roam Support Counter",
+    "Remain": "",
+    "ShowName": "Roam Support Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Burst Core Counter",
+    "Remain": "",
+    "ShowName": "Burst Core Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Last-Hit Craft Counter",
+    "Remain": "",
+    "ShowName": "Last-Hit Craft Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Vision Control Counter",
+    "Remain": "",
+    "ShowName": "Vision Control Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_MID_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Teamfight Positioning Counter",
+    "Remain": "",
+    "ShowName": "Teamfight Positioning Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "First Engage Counter",
+    "Remain": "",
+    "ShowName": "First Engage Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Core Guardian Counter",
+    "Remain": "",
+    "ShowName": "Core Guardian Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Vision Master Counter",
+    "Remain": "",
+    "ShowName": "Vision Master Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Roam Link Counter",
+    "Remain": "",
+    "ShowName": "Roam Link Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Poke and Pull Counter",
+    "Remain": "",
+    "ShowName": "Poke and Pull Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_SUP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Shot Calling Counter",
+    "Remain": "",
+    "ShowName": "Shot Calling Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Line Pressure Counter",
+    "Remain": "",
+    "ShowName": "Line Pressure Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Island Watch Counter",
+    "Remain": "",
+    "ShowName": "Island Watch Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_COMBAT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Flank Entry Counter",
+    "Remain": "",
+    "ShowName": "Flank Entry Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_1": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Pressure Farming Counter",
+    "Remain": "",
+    "ShowName": "Pressure Farming Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_2": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Split Threat Counter",
+    "Remain": "",
+    "ShowName": "Split Threat Counter"
+  },
+  "STATUS_AIO_TRAIT_STACK_TOP_DEVELOPMENT_3": {
+    "DefaultDescription": "Trait proc counter (hidden).",
+    "Name": "Teleport Support Counter",
+    "Remain": "",
+    "ShowName": "Teleport Support Counter"
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_SHUANGJIN": {
+    "ShowName": "Frostember Heart Stacks",
+    "Name": "Frostember Heart Stacks",
+    "DefaultDescription": "Counter stacks for Frostember Heart.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_SHUANGJIN": {
+    "ShowName": "Frostember Heart Cooldown",
+    "Name": "Frostember Heart Cooldown",
+    "DefaultDescription": "Frostember Heart is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ESSA": {
+    "ShowName": "Blade of Sin Stacks",
+    "Name": "Blade of Sin Stacks",
+    "DefaultDescription": "Counter stacks for Blade of Sin.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ESSA": {
+    "ShowName": "Blade of Sin Cooldown",
+    "Name": "Blade of Sin Cooldown",
+    "DefaultDescription": "Blade of Sin is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_APHELIOS": {
+    "ShowName": "Moonlight Arsenal Stacks",
+    "Name": "Moonlight Arsenal Stacks",
+    "DefaultDescription": "Counter stacks for Moonlight Arsenal.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_APHELIOS": {
+    "ShowName": "Moonlight Arsenal Cooldown",
+    "Name": "Moonlight Arsenal Cooldown",
+    "DefaultDescription": "Moonlight Arsenal is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_YONE": {
+    "ShowName": "Twin Blades Stacks",
+    "Name": "Twin Blades Stacks",
+    "DefaultDescription": "Counter stacks for Twin Blades.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_YONE": {
+    "ShowName": "Twin Blades Cooldown",
+    "Name": "Twin Blades Cooldown",
+    "DefaultDescription": "Twin Blades is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_AHRI": {
+    "ShowName": "Spirit Orb Stacks",
+    "Name": "Spirit Orb Stacks",
+    "DefaultDescription": "Counter stacks for Spirit Orb.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_AHRI": {
+    "ShowName": "Spirit Orb Cooldown",
+    "Name": "Spirit Orb Cooldown",
+    "DefaultDescription": "Spirit Orb is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_PYKE": {
+    "ShowName": "Drowned Hook Stacks",
+    "Name": "Drowned Hook Stacks",
+    "DefaultDescription": "Counter stacks for Drowned Hook.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_PYKE": {
+    "ShowName": "Drowned Hook Cooldown",
+    "Name": "Drowned Hook Cooldown",
+    "DefaultDescription": "Drowned Hook is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KINDRED": {
+    "ShowName": "Twin Marks Stacks",
+    "Name": "Twin Marks Stacks",
+    "DefaultDescription": "Counter stacks for Twin Marks.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KINDRED": {
+    "ShowName": "Twin Marks Cooldown",
+    "Name": "Twin Marks Cooldown",
+    "DefaultDescription": "Twin Marks is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_JHIN": {
+    "ShowName": "The Fourth Act Stacks",
+    "Name": "The Fourth Act Stacks",
+    "DefaultDescription": "Counter stacks for The Fourth Act.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_JHIN": {
+    "ShowName": "The Fourth Act Cooldown",
+    "Name": "The Fourth Act Cooldown",
+    "DefaultDescription": "The Fourth Act is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_CAMILLE": {
+    "ShowName": "Precision Legblades Stacks",
+    "Name": "Precision Legblades Stacks",
+    "DefaultDescription": "Counter stacks for Precision Legblades.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_CAMILLE": {
+    "ShowName": "Precision Legblades Cooldown",
+    "Name": "Precision Legblades Cooldown",
+    "DefaultDescription": "Precision Legblades is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KAYN": {
+    "ShowName": "Darkin Scythe Stacks",
+    "Name": "Darkin Scythe Stacks",
+    "DefaultDescription": "Counter stacks for Darkin Scythe.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KAYN": {
+    "ShowName": "Darkin Scythe Cooldown",
+    "Name": "Darkin Scythe Cooldown",
+    "DefaultDescription": "Darkin Scythe is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_THRESH": {
+    "ShowName": "Soul Lantern Stacks",
+    "Name": "Soul Lantern Stacks",
+    "DefaultDescription": "Counter stacks for Soul Lantern.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_THRESH": {
+    "ShowName": "Soul Lantern Cooldown",
+    "Name": "Soul Lantern Cooldown",
+    "DefaultDescription": "Soul Lantern is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ZED": {
+    "ShowName": "Shadow Dagger Stacks",
+    "Name": "Shadow Dagger Stacks",
+    "DefaultDescription": "Counter stacks for Shadow Dagger.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ZED": {
+    "ShowName": "Shadow Dagger Cooldown",
+    "Name": "Shadow Dagger Cooldown",
+    "DefaultDescription": "Shadow Dagger is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_EVELYNN": {
+    "ShowName": "Shade Claws Stacks",
+    "Name": "Shade Claws Stacks",
+    "DefaultDescription": "Counter stacks for Shade Claws.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_EVELYNN": {
+    "ShowName": "Shade Claws Cooldown",
+    "Name": "Shade Claws Cooldown",
+    "DefaultDescription": "Shade Claws is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_ANIVIA": {
+    "ShowName": "Glacial Heart Stacks",
+    "Name": "Glacial Heart Stacks",
+    "DefaultDescription": "Counter stacks for Glacial Heart.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_ANIVIA": {
+    "ShowName": "Glacial Heart Cooldown",
+    "Name": "Glacial Heart Cooldown",
+    "DefaultDescription": "Glacial Heart is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_QIYANA": {
+    "ShowName": "Elemental Ring Stacks",
+    "Name": "Elemental Ring Stacks",
+    "DefaultDescription": "Counter stacks for Elemental Ring.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_QIYANA": {
+    "ShowName": "Elemental Ring Cooldown",
+    "Name": "Elemental Ring Cooldown",
+    "DefaultDescription": "Elemental Ring is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_VIEGO": {
+    "ShowName": "Ruined Crown Stacks",
+    "Name": "Ruined Crown Stacks",
+    "DefaultDescription": "Counter stacks for Ruined Crown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_VIEGO": {
+    "ShowName": "Ruined Crown Cooldown",
+    "Name": "Ruined Crown Cooldown",
+    "DefaultDescription": "Ruined Crown is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_KAISA": {
+    "ShowName": "Void Carapace Stacks",
+    "Name": "Void Carapace Stacks",
+    "DefaultDescription": "Counter stacks for Void Carapace.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_KAISA": {
+    "ShowName": "Void Carapace Cooldown",
+    "Name": "Void Carapace Cooldown",
+    "DefaultDescription": "Void Carapace is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_STACK_EXCLUSIVE_JANNA": {
+    "ShowName": "Storm Staff Stacks",
+    "Name": "Storm Staff Stacks",
+    "DefaultDescription": "Counter stacks for Storm Staff.",
+    "Remain": ""
+  },
+  "STATUS_AIO_COOLDOWN_EXCLUSIVE_JANNA": {
+    "ShowName": "Storm Staff Cooldown",
+    "Name": "Storm Staff Cooldown",
+    "DefaultDescription": "Storm Staff is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JANNA_TAILWIND": {
+    "ShowName": "Tailwind",
+    "Name": "Tailwind",
+    "DefaultDescription": "Janna's Tailwind: shield and speed.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARGES": {
+    "ShowName": "Spirit Charges",
+    "Name": "Spirit Charges",
+    "DefaultDescription": "+5 Attack per charge; spent on pursuit.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARMED": {
+    "ShowName": "Charmed",
+    "Name": "Charmed",
+    "DefaultDescription": "Charmed by Ahri: takes more damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_EGG_CD": {
+    "ShowName": "Rebirth Cooldown",
+    "Name": "Rebirth Cooldown",
+    "DefaultDescription": "Egg rebirth is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_CHILLED": {
+    "ShowName": "Chilled",
+    "Name": "Chilled",
+    "DefaultDescription": "Chilled by Anivia; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_WEAPON": {
+    "ShowName": "Weapon Rotation",
+    "Name": "Weapon Rotation",
+    "DefaultDescription": "Aphelios current weapon index.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_CHAKRAMS": {
+    "ShowName": "Chakrams",
+    "Name": "Chakrams",
+    "DefaultDescription": "+4 Attack per chakram.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_Q_WINDOW": {
+    "ShowName": "Second Kick Window",
+    "Name": "Second Kick Window",
+    "DefaultDescription": "Camille second-kick window is open.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_LOCKED": {
+    "ShowName": "Hextech Ultimatum",
+    "Name": "Hextech Ultimatum",
+    "DefaultDescription": "Locked by Camille; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_SIN": {
+    "ShowName": "Sin",
+    "Name": "Sin",
+    "DefaultDescription": "+2 Attack per Sin; full stacks unleash Absolution.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_ABSOLUTION": {
+    "ShowName": "Absolution",
+    "Name": "Absolution",
+    "DefaultDescription": "Absolution: damage and sustain up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_STEALTH": {
+    "ShowName": "Demon Shade",
+    "Name": "Demon Shade",
+    "DefaultDescription": "Evelynn is stealthed; speed up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_ALLURE": {
+    "ShowName": "Allure",
+    "Name": "Allure",
+    "DefaultDescription": "Allured by Evelynn; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JHIN_SHOTS": {
+    "ShowName": "Shot Counter",
+    "Name": "Shot Counter",
+    "DefaultDescription": "Jhin shot counter.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAISA_PLASMA": {
+    "ShowName": "Plasma",
+    "Name": "Plasma",
+    "DefaultDescription": "Plasma stacks; ruptures at full stacks.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_MELEE_PROGRESS": {
+    "ShowName": "Rhaast Progress",
+    "Name": "Rhaast Progress",
+    "DefaultDescription": "Progress from melee combat.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RANGED_PROGRESS": {
+    "ShowName": "Shadow Progress",
+    "Name": "Shadow Progress",
+    "DefaultDescription": "Progress from ranged combat.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RHAAST": {
+    "ShowName": "Rhaast Form",
+    "Name": "Rhaast Form",
+    "DefaultDescription": "Rhaast form: damage heals.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_SHADOW": {
+    "ShowName": "Shadow Assassin Form",
+    "Name": "Shadow Assassin Form",
+    "DefaultDescription": "Shadow Assassin form: opening burst.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_MARKS": {
+    "ShowName": "Kindred Marks",
+    "Name": "Kindred Marks",
+    "DefaultDescription": "+2 Attack per mark.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_RESPITE": {
+    "ShowName": "Lamb's Respite",
+    "Name": "Lamb's Respite",
+    "DefaultDescription": "Protected by Lamb's Respite.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_PYKE_CHAIN": {
+    "ShowName": "Death From Below Chain",
+    "Name": "Death From Below Chain",
+    "DefaultDescription": "Execute chain: speed up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_RIVER": {
+    "ShowName": "River Enchant",
+    "Name": "River Enchant",
+    "DefaultDescription": "River enchant: hits root.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_BRUSH": {
+    "ShowName": "Brush Enchant",
+    "Name": "Brush Enchant",
+    "DefaultDescription": "Brush enchant: hits grant stealth speed.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_ROCK": {
+    "ShowName": "Rock Enchant",
+    "Name": "Rock Enchant",
+    "DefaultDescription": "Rock enchant: bonus vs wounded.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ELEMENT_CYCLE": {
+    "ShowName": "Element Cycle",
+    "Name": "Element Cycle",
+    "DefaultDescription": "Qiyana element cycle counter.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_GROWTH": {
+    "ShowName": "Frostplate Growth",
+    "Name": "Frostplate Growth",
+    "DefaultDescription": "+1 Armor per growth stack.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_EMBER_FORM": {
+    "ShowName": "Ember Form",
+    "Name": "Ember Form",
+    "DefaultDescription": "Ember form: burst up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_THRESH_SOULS": {
+    "ShowName": "Souls",
+    "Name": "Souls",
+    "DefaultDescription": "+1 Armor per soul.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SOULS": {
+    "ShowName": "Sovereign's Blade",
+    "Name": "Sovereign's Blade",
+    "DefaultDescription": "+2 Attack per claimed soul.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SWORD": {
+    "ShowName": "Seven Swords",
+    "Name": "Seven Swords",
+    "DefaultDescription": "Viego current sword index.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_STEEL": {
+    "ShowName": "Steel Tempest",
+    "Name": "Steel Tempest",
+    "DefaultDescription": "Steel stacks; full stacks unleash the tornado.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT": {
+    "ShowName": "Spirit Form",
+    "Name": "Spirit Form",
+    "DefaultDescription": "Spirit form: recording damage dealt.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT_RECORD": {
+    "ShowName": "Spirit Record",
+    "Name": "Spirit Record",
+    "DefaultDescription": "Damage recorded during spirit form.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_SHADOWS": {
+    "ShowName": "Living Shadow",
+    "Name": "Living Shadow",
+    "DefaultDescription": "+5 Attack per shadow.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_DEATH_MARK": {
+    "ShowName": "Death Mark",
+    "Name": "Death Mark",
+    "DefaultDescription": "Death Mark records damage taken.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_MARK_RECORD": {
+    "ShowName": "Mark Record",
+    "Name": "Mark Record",
+    "DefaultDescription": "Damage recorded in the mark window.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED": {
+    "ShowName": "Favoured Form",
+    "Name": "Favoured Form",
+    "DefaultDescription": "Favoured form locked at 100 total progress.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_BASELINE": {
+    "ShowName": "Unfavoured Baseline",
+    "Name": "Unfavoured Baseline",
+    "DefaultDescription": "Unfavoured progress at favoured unlock; +50 more unlocks it.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_WAIT_ROUNDS": {
+    "ShowName": "Form Wait",
+    "Name": "Form Wait",
+    "DefaultDescription": "Phases waited since favoured unlock; 10 unlocks the unfavoured form.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED_CARD": {
+    "ShowName": "Favoured Card Granted",
+    "Name": "Favoured Card Granted",
+    "DefaultDescription": "Favoured form card already granted.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_CARD": {
+    "ShowName": "Unfavoured Card Granted",
+    "Name": "Unfavoured Card Granted",
+    "DefaultDescription": "Unfavoured form card already granted.",
+    "Remain": ""
+  }
+}

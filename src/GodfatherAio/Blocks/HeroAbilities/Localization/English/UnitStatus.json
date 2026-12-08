@@ -1,0 +1,254 @@
+{
+  "STATUS_AIO_HERO_JANNA_TAILWIND": {
+    "ShowName": "Tailwind",
+    "Name": "Tailwind",
+    "DefaultDescription": "Janna's Tailwind: shield and speed.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARGES": {
+    "ShowName": "Spirit Charges",
+    "Name": "Spirit Charges",
+    "DefaultDescription": "+5 Attack per charge; spent on pursuit.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARMED": {
+    "ShowName": "Charmed",
+    "Name": "Charmed",
+    "DefaultDescription": "Charmed by Ahri: takes more damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_EGG_CD": {
+    "ShowName": "Rebirth Cooldown",
+    "Name": "Rebirth Cooldown",
+    "DefaultDescription": "Egg rebirth is on cooldown.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_CHILLED": {
+    "ShowName": "Chilled",
+    "Name": "Chilled",
+    "DefaultDescription": "Chilled by Anivia; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_WEAPON": {
+    "ShowName": "Weapon Rotation",
+    "Name": "Weapon Rotation",
+    "DefaultDescription": "Aphelios current weapon index.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_CHAKRAMS": {
+    "ShowName": "Chakrams",
+    "Name": "Chakrams",
+    "DefaultDescription": "+4 Attack per chakram.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_Q_WINDOW": {
+    "ShowName": "Second Kick Window",
+    "Name": "Second Kick Window",
+    "DefaultDescription": "Camille second-kick window is open.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_LOCKED": {
+    "ShowName": "Hextech Ultimatum",
+    "Name": "Hextech Ultimatum",
+    "DefaultDescription": "Locked by Camille; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_SIN": {
+    "ShowName": "Sin",
+    "Name": "Sin",
+    "DefaultDescription": "+2 Attack per Sin; full stacks unleash Absolution.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_ABSOLUTION": {
+    "ShowName": "Absolution",
+    "Name": "Absolution",
+    "DefaultDescription": "Absolution: damage and sustain up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_STEALTH": {
+    "ShowName": "Demon Shade",
+    "Name": "Demon Shade",
+    "DefaultDescription": "Evelynn is stealthed; speed up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_ALLURE": {
+    "ShowName": "Allure",
+    "Name": "Allure",
+    "DefaultDescription": "Allured by Evelynn; takes bonus damage.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JHIN_SHOTS": {
+    "ShowName": "Shot Counter",
+    "Name": "Shot Counter",
+    "DefaultDescription": "Jhin shot counter.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAISA_PLASMA": {
+    "ShowName": "Plasma",
+    "Name": "Plasma",
+    "DefaultDescription": "Plasma stacks; ruptures at full stacks.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_MELEE_PROGRESS": {
+    "ShowName": "Rhaast Progress",
+    "Name": "Rhaast Progress",
+    "DefaultDescription": "Progress from melee combat.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RANGED_PROGRESS": {
+    "ShowName": "Shadow Progress",
+    "Name": "Shadow Progress",
+    "DefaultDescription": "Progress from ranged combat.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RHAAST": {
+    "ShowName": "Rhaast Form",
+    "Name": "Rhaast Form",
+    "DefaultDescription": "Rhaast form: damage heals.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_SHADOW": {
+    "ShowName": "Shadow Assassin Form",
+    "Name": "Shadow Assassin Form",
+    "DefaultDescription": "Shadow Assassin form: opening burst.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_MARKS": {
+    "ShowName": "Kindred Marks",
+    "Name": "Kindred Marks",
+    "DefaultDescription": "+2 Attack per mark.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_RESPITE": {
+    "ShowName": "Lamb's Respite",
+    "Name": "Lamb's Respite",
+    "DefaultDescription": "Protected by Lamb's Respite.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_PYKE_CHAIN": {
+    "ShowName": "Death From Below Chain",
+    "Name": "Death From Below Chain",
+    "DefaultDescription": "Execute chain: speed up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_RIVER": {
+    "ShowName": "River Enchant",
+    "Name": "River Enchant",
+    "DefaultDescription": "River enchant: hits root.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_BRUSH": {
+    "ShowName": "Brush Enchant",
+    "Name": "Brush Enchant",
+    "DefaultDescription": "Brush enchant: hits grant stealth speed.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_ROCK": {
+    "ShowName": "Rock Enchant",
+    "Name": "Rock Enchant",
+    "DefaultDescription": "Rock enchant: bonus vs wounded.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ELEMENT_CYCLE": {
+    "ShowName": "Element Cycle",
+    "Name": "Element Cycle",
+    "DefaultDescription": "Qiyana element cycle counter.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_GROWTH": {
+    "ShowName": "Frostplate Growth",
+    "Name": "Frostplate Growth",
+    "DefaultDescription": "+1 Armor per growth stack.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_EMBER_FORM": {
+    "ShowName": "Ember Form",
+    "Name": "Ember Form",
+    "DefaultDescription": "Ember form: burst up.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_THRESH_SOULS": {
+    "ShowName": "Souls",
+    "Name": "Souls",
+    "DefaultDescription": "+1 Armor per soul.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SOULS": {
+    "ShowName": "Sovereign's Blade",
+    "Name": "Sovereign's Blade",
+    "DefaultDescription": "+2 Attack per claimed soul.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SWORD": {
+    "ShowName": "Seven Swords",
+    "Name": "Seven Swords",
+    "DefaultDescription": "Viego current sword index.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_STEEL": {
+    "ShowName": "Steel Tempest",
+    "Name": "Steel Tempest",
+    "DefaultDescription": "Steel stacks; full stacks unleash the tornado.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT": {
+    "ShowName": "Spirit Form",
+    "Name": "Spirit Form",
+    "DefaultDescription": "Spirit form: recording damage dealt.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT_RECORD": {
+    "ShowName": "Spirit Record",
+    "Name": "Spirit Record",
+    "DefaultDescription": "Damage recorded during spirit form.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_SHADOWS": {
+    "ShowName": "Living Shadow",
+    "Name": "Living Shadow",
+    "DefaultDescription": "+5 Attack per shadow.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_DEATH_MARK": {
+    "ShowName": "Death Mark",
+    "Name": "Death Mark",
+    "DefaultDescription": "Death Mark records damage taken.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_MARK_RECORD": {
+    "ShowName": "Mark Record",
+    "Name": "Mark Record",
+    "DefaultDescription": "Damage recorded in the mark window.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED": {
+    "ShowName": "Favoured Form",
+    "Name": "Favoured Form",
+    "DefaultDescription": "Favoured form locked at 100 total progress.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_BASELINE": {
+    "ShowName": "Unfavoured Baseline",
+    "Name": "Unfavoured Baseline",
+    "DefaultDescription": "Unfavoured progress at favoured unlock; +50 more unlocks it.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_WAIT_ROUNDS": {
+    "ShowName": "Form Wait",
+    "Name": "Form Wait",
+    "DefaultDescription": "Phases waited since favoured unlock; 10 unlocks the unfavoured form.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED_CARD": {
+    "ShowName": "Favoured Card Granted",
+    "Name": "Favoured Card Granted",
+    "DefaultDescription": "Favoured form card already granted.",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_CARD": {
+    "ShowName": "Unfavoured Card Granted",
+    "Name": "Unfavoured Card Granted",
+    "DefaultDescription": "Unfavoured form card already granted.",
+    "Remain": ""
+  }
+}

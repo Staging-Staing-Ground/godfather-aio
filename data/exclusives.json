@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "count": 18,
+  "price_gold": 1800,
+  "notes": "Phase 7C hero-exclusive registry (design-merged-content.md §2.4). Designed names/numbers, user veto. Owner lock is effect-side (no official owner field); see Blocks/Equipment/ExclusiveEquipment.cs.",
+  "exclusives": [
+    {
+      "id": "aio.exclusive.shuangjin",
+      "owner_hero": "shuangjin",
+      "key": "EQUIP_AIO_EXCLUSIVE_SHUANGJIN",
+      "name_zh": "霜烬之心",
+      "name_en": "Frostember Heart",
+      "icon": "Texture/items/exclusive_shuangjin.png",
+      "toggle": "Content.Heroes.shuangjin",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.essa",
+      "owner_hero": "essa",
+      "key": "EQUIP_AIO_EXCLUSIVE_ESSA",
+      "name_zh": "罪业之刃",
+      "name_en": "Blade of Sin",
+      "icon": "Texture/items/exclusive_essa.png",
+      "toggle": "Content.Heroes.essa",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.aphelios",
+      "owner_hero": "aphelios",
+      "key": "EQUIP_AIO_EXCLUSIVE_APHELIOS",
+      "name_zh": "月华武器匣",
+      "name_en": "Moonlight Arsenal",
+      "icon": "Texture/items/exclusive_aphelios.png",
+      "toggle": "Content.Heroes.aphelios",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.yone",
+      "owner_hero": "yone",
+      "key": "EQUIP_AIO_EXCLUSIVE_YONE",
+      "name_zh": "双生之刃",
+      "name_en": "Twin Blades",
+      "icon": "Texture/items/exclusive_yone.png",
+      "toggle": "Content.Heroes.yone",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.ahri",
+      "owner_hero": "ahri",
+      "key": "EQUIP_AIO_EXCLUSIVE_AHRI",
+      "name_zh": "灵魄宝珠",
+      "name_en": "Spirit Orb",
+      "icon": "Texture/items/exclusive_ahri.png",
+      "toggle": "Content.Heroes.ahri",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.pyke",
+      "owner_hero": "pyke",
+      "key": "EQUIP_AIO_EXCLUSIVE_PYKE",
+      "name_zh": "溺亡者之钩",
+      "name_en": "Drowned Hook",
+      "icon": "Texture/items/exclusive_pyke.png",
+      "toggle": "Content.Heroes.pyke",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.kindred",
+      "owner_hero": "kindred",
+      "key": "EQUIP_AIO_EXCLUSIVE_KINDRED",
+      "name_zh": "双生印记",
+      "name_en": "Twin Marks",
+      "icon": "Texture/items/exclusive_kindred.png",
+      "toggle": "Content.Heroes.kindred",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.jhin",
+      "owner_hero": "jhin",
+      "key": "EQUIP_AIO_EXCLUSIVE_JHIN",
+      "name_zh": "第四幕",
+      "name_en": "The Fourth Act",
+      "icon": "Texture/items/exclusive_jhin.png",
+      "toggle": "Content.Heroes.jhin",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.camille",
+      "owner_hero": "camille",
+      "key": "EQUIP_AIO_EXCLUSIVE_CAMILLE",
+      "name_zh": "精密腿刃",
+      "name_en": "Precision Legblades",
+      "icon": "Texture/items/exclusive_camille.png",
+      "toggle": "Content.Heroes.camille",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.kayn",
+      "owner_hero": "kayn",
+      "key": "EQUIP_AIO_EXCLUSIVE_KAYN",
+      "name_zh": "暗裔魔镰",
+      "name_en": "Darkin Scythe",
+      "icon": "Texture/items/exclusive_kayn.png",
+      "toggle": "Content.Heroes.kayn",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.thresh",
+      "owner_hero": "thresh",
+      "key": "EQUIP_AIO_EXCLUSIVE_THRESH",
+      "name_zh": "引魂灯",
+      "name_en": "Soul Lantern",
+      "icon": "Texture/items/exclusive_thresh.png",
+      "toggle": "Content.Heroes.thresh",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.zed",
+      "owner_hero": "zed",
+      "key": "EQUIP_AIO_EXCLUSIVE_ZED",
+      "name_zh": "影之匕",
+      "name_en": "Shadow Dagger",
+      "icon": "Texture/items/exclusive_zed.png",
+      "toggle": "Content.Heroes.zed",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.evelynn",
+      "owner_hero": "evelynn",
+      "key": "EQUIP_AIO_EXCLUSIVE_EVELYNN",
+      "name_zh": "魅影之爪",
+      "name_en": "Shade Claws",
+      "icon": "Texture/items/exclusive_evelynn.png",
+      "toggle": "Content.Heroes.evelynn",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.anivia",
+      "owner_hero": "anivia",
+      "key": "EQUIP_AIO_EXCLUSIVE_ANIVIA",
+      "name_zh": "极地之心",
+      "name_en": "Glacial Heart",
+      "icon": "Texture/items/exclusive_anivia.png",
+      "toggle": "Content.Heroes.anivia",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.qiyana",
+      "owner_hero": "qiyana",
+      "key": "EQUIP_AIO_EXCLUSIVE_QIYANA",
+      "name_zh": "元素之环",
+      "name_en": "Elemental Ring",
+      "icon": "Texture/items/exclusive_qiyana.png",
+      "toggle": "Content.Heroes.qiyana",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.viego",
+      "owner_hero": "viego",
+      "key": "EQUIP_AIO_EXCLUSIVE_VIEGO",
+      "name_zh": "破败王冠",
+      "name_en": "Ruined Crown",
+      "icon": "Texture/items/exclusive_viego.png",
+      "toggle": "Content.Heroes.viego",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.kaisa",
+      "owner_hero": "kaisa",
+      "key": "EQUIP_AIO_EXCLUSIVE_KAISA",
+      "name_zh": "虚空甲壳",
+      "name_en": "Void Carapace",
+      "icon": "Texture/items/exclusive_kaisa.png",
+      "toggle": "Content.Heroes.kaisa",
+      "default_on": true
+    },
+    {
+      "id": "aio.exclusive.janna",
+      "owner_hero": "janna",
+      "key": "EQUIP_AIO_EXCLUSIVE_JANNA",
+      "name_zh": "风暴之杖",
+      "name_en": "Storm Staff",
+      "icon": "Texture/items/exclusive_janna.png",
+      "toggle": "Content.Heroes.janna",
+      "default_on": true
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "CARD_AIO_DEATHFIRE": {
+    "Description": "Deal magic damage of 150 + 70% Attack to the lowest-HP enemy hero and make them vulnerable.",
+    "Name": "Deathfire Burst"
+  },
+  "CARD_AIO_EVERFROST": {
+    "Description": "Deal magic damage of 80 + 40% Attack to all enemy heroes and slow them for 2 turns.",
+    "Name": "Everfrost"
+  },
+  "CARD_AIO_GALEFORCE": {
+    "Description": "Move forward 1 cell and damage the nearest enemy hero for 100 + 50% Attack.",
+    "Name": "Galeforce Dash"
+  },
+  "CARD_AIO_GARGOYLE": {
+    "Description": "Gain 150 shield plus 75 per nearby enemy hero, and gain Armor and Resistance stacks.",
+    "Name": "Gargoyle Bulwark"
+  },
+  "CARD_AIO_HERO_AHRI_E": {
+    "CardName": "Fox-Fire",
+    "Description": "Deal 90 + 45% Attack magic damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_Q": {
+    "CardName": "Orb of Deception",
+    "Description": "Deal 120 + 60% Attack magic damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_R": {
+    "CardName": "Spirit Rush",
+    "Description": "Move forward 1 cell, deal 160 + 70% Attack magic damage to the lowest-HP enemy hero, and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_W": {
+    "CardName": "Charm",
+    "Description": "Deal 80 + 40% Attack magic damage to the highest-Attack enemy hero and make them vulnerable (+5% damage taken per stack, 2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_E": {
+    "CardName": "Frostbite",
+    "Description": "Deal 140 + 70% Attack magic damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_Q": {
+    "CardName": "Flash Frost",
+    "Description": "Deal 80 + 40% Attack magic damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_R": {
+    "CardName": "Glacial Storm",
+    "Description": "Deal 130 + 55% Attack magic damage to all enemy heroes, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_W": {
+    "CardName": "Crystallize",
+    "Description": "Shield all ally heroes for 140 + 30% Attack.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_E": {
+    "CardName": "Weapon Mastery",
+    "Description": "Deal 90 + 45% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_Q": {
+    "CardName": "Weapon Rotation",
+    "Description": "Deal 110 + 55% Attack physical damage to the lowest-HP enemy hero and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_R": {
+    "CardName": "Moonlight Vigil",
+    "Description": "Deal 150 + 65% Attack physical damage to all enemy heroes and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_W": {
+    "CardName": "Weapon Swap",
+    "Description": "Gain a shield of 100 + 25% Attack and 5 move-speed charge, and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_E": {
+    "CardName": "Hookshot",
+    "Description": "Move forward 1 cell, deal 110 + 55% Attack physical damage to the highest-Attack enemy hero and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_Q": {
+    "CardName": "Precision Protocol",
+    "Description": "Deal 120 + 60% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_R": {
+    "CardName": "Hextech Ultimatum",
+    "Description": "Deal 180 + 80% Attack physical damage to the highest-Attack enemy hero, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_W": {
+    "CardName": "Tactical Sweep",
+    "Description": "Deal 80 + 40% Attack physical damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_E": {
+    "CardName": "Sin Siphon",
+    "Description": "Heal for 150 + 40% Attack and gain 5 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_Q": {
+    "CardName": "Blade of Sin",
+    "Description": "Deal 120 + 60% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_R": {
+    "CardName": "Absolution",
+    "Description": "Deal 195 + 85% Attack physical damage to the lowest-HP enemy hero; execute them if they are at or below 15% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_W": {
+    "CardName": "Calamity Flurry",
+    "Description": "Deal 85 + 40% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_E": {
+    "CardName": "Whiplash",
+    "Description": "Move forward 1 cell and deal 120 + 60% Attack magic damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_Q": {
+    "CardName": "Hate Spike",
+    "Description": "Deal 110 + 55% Attack magic damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_R": {
+    "CardName": "Last Caress",
+    "Description": "Deal 150 + 65% Attack magic damage to all enemy heroes; execute enemy heroes at or below 20% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_W": {
+    "CardName": "Allure",
+    "Description": "Deal 80 + 40% Attack magic damage to the highest-Attack enemy hero, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_E": {
+    "CardName": "Eye of the Storm",
+    "Description": "Shield all ally heroes for 180 + 35% Attack.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_Q": {
+    "CardName": "Tailwind Ward",
+    "Description": "Shield the lowest-HP ally hero for 160 + 40% Attack and grant them 5 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_R": {
+    "CardName": "Monsoon",
+    "Description": "Heal all ally heroes for 260 + 50% Attack and slow all enemy heroes for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_W": {
+    "CardName": "Howling Gale",
+    "Description": "Deal 70 + 30% Attack magic damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_E": {
+    "CardName": "Captive Audience",
+    "Description": "Deal 80 + 40% Attack magic damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_Q": {
+    "CardName": "Dancing Grenade",
+    "Description": "Deal 85 + 45% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_R": {
+    "CardName": "Curtain Call",
+    "Description": "Deal 220 + 100% Attack physical damage to the lowest-HP enemy hero; execute them if they are at or below 15% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_W": {
+    "CardName": "Deadly Flourish",
+    "Description": "Deal 120 + 60% Attack physical damage to the highest-Attack enemy hero and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_E": {
+    "CardName": "Supercharge",
+    "Description": "Move forward 1 cell, gain a shield of 130 + 30% Attack and 10 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_Q": {
+    "CardName": "Icathian Rain",
+    "Description": "Deal 85 + 45% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_R": {
+    "CardName": "Killer Instinct",
+    "Description": "Move forward 1 cell, deal 170 + 75% Attack physical damage to the lowest-HP enemy hero, and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_W": {
+    "CardName": "Void Seeker",
+    "Description": "Deal 120 + 60% Attack magic damage to the highest-Attack enemy hero and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_E": {
+    "CardName": "Shadow Step",
+    "Description": "Move forward 1 cell, gain a shield of 140 + 30% Attack and 10 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_Q": {
+    "CardName": "Reaping Slash",
+    "Description": "Deal 90 + 45% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_R": {
+    "CardName": "Umbral Trespass",
+    "Description": "Deal 190 + 85% Attack physical damage to the lowest-HP enemy hero; execute them if they are at or below 15% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_W": {
+    "CardName": "Blade's Reach",
+    "Description": "Deal 110 + 55% Attack physical damage to the highest-Attack enemy hero and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_E": {
+    "CardName": "Mounting Dread",
+    "Description": "Deal 110 + 50% Attack physical damage to the highest-Attack enemy hero, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_Q": {
+    "CardName": "Dance of Arrows",
+    "Description": "Move forward 1 cell and deal 100 + 50% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_R": {
+    "CardName": "Lamb's Respite",
+    "Description": "Heal all ally heroes for 200 + 40% Attack and shield them for 200 + 40% Attack.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_W": {
+    "CardName": "Wolf's Frenzy",
+    "Description": "Deal 80 + 40% Attack physical damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_E": {
+    "CardName": "Phantom Undertow",
+    "Description": "Deal 90 + 45% Attack physical damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_Q": {
+    "CardName": "Bone Skewer",
+    "Description": "Deal 110 + 55% Attack physical damage to the highest-Attack enemy hero and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_R": {
+    "CardName": "Death from Below",
+    "Description": "Deal 180 + 80% Attack physical damage to the lowest-HP enemy hero; execute them if they are at or below 20% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_W": {
+    "CardName": "Ghostwater Dive",
+    "Description": "Move forward 1 cell, gain a shield of 140 + 30% Attack and 10 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_E": {
+    "CardName": "Audacity",
+    "Description": "Move forward 1 cell and deal 110 + 55% Attack physical damage to the highest-Attack enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_Q": {
+    "CardName": "Edge of Ixtal",
+    "Description": "Deal 120 + 60% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_R": {
+    "CardName": "Supreme Display of Talent",
+    "Description": "Deal 150 + 65% Attack physical damage to all enemy heroes, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_W": {
+    "CardName": "Terrashape",
+    "Description": "Move forward 1 cell, gain 10 move-speed charge, and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_E": {
+    "CardName": "Ember Sweep",
+    "Description": "Deal 55 + 25% Attack physical damage and 35 + 20% Attack magic damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_Q": {
+    "CardName": "Frostedge Slash",
+    "Description": "Deal 115 + 55% Attack physical damage to the lowest-HP enemy hero and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_R": {
+    "CardName": "Frost-Ember Transformation",
+    "Description": "Take ember form and deal 120 + 50% Attack physical damage and 70 + 35% Attack magic damage to the highest-Attack enemy hero, making them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_W": {
+    "CardName": "Emberguard Aegis",
+    "Description": "Shield the lowest-HP ally hero for 170 + 40% Attack and grant them 5 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_E": {
+    "CardName": "Flay",
+    "Description": "Deal 70 + 35% Attack magic damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_Q": {
+    "CardName": "Death Sentence",
+    "Description": "Deal 90 + 45% Attack magic damage to the highest-Attack enemy hero, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_R": {
+    "CardName": "The Box",
+    "Description": "Deal 140 + 60% Attack magic damage to all enemy heroes, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_W": {
+    "CardName": "Dark Passage",
+    "Description": "Shield the lowest-HP ally hero for 180 + 40% Attack and grant them 5 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_E": {
+    "CardName": "Harrowed Path",
+    "Description": "Move forward 1 cell, gain a shield of 120 + 30% Attack and 10 move-speed charge.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_Q": {
+    "CardName": "Blade of the Ruined King",
+    "Description": "Deal 115 + 55% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_R": {
+    "CardName": "Heartbreaker",
+    "Description": "Deal 190 + 85% Attack physical damage to the lowest-HP enemy hero; execute them if they are at or below 15% HP.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_W": {
+    "CardName": "Spectral Maw",
+    "Description": "Deal 100 + 50% Attack magic damage to the highest-Attack enemy hero and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_E": {
+    "CardName": "Soul Unbound",
+    "Description": "Move forward 1 cell and deal 110 + 55% Attack magic damage to the highest-Attack enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_Q": {
+    "CardName": "Mortal Steel",
+    "Description": "Deal 120 + 60% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_R": {
+    "CardName": "Fate Sealed",
+    "Description": "Deal 160 + 70% Attack physical damage to all enemy heroes, slow them and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_W": {
+    "CardName": "Spirit Cleave",
+    "Description": "Deal 85 + 40% Attack physical damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_E": {
+    "CardName": "Shadow Slash",
+    "Description": "Deal 90 + 45% Attack physical damage to all enemy heroes and slow them for 2 rounds.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_Q": {
+    "CardName": "Razor Shuriken",
+    "Description": "Deal 120 + 60% Attack physical damage to the lowest-HP enemy hero.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_R": {
+    "CardName": "Death Mark",
+    "Description": "Deal 200 + 90% Attack physical damage to the highest-Attack enemy hero and make them vulnerable (2 stacks).",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_W": {
+    "CardName": "Living Shadow",
+    "Description": "Move forward 1 cell, gain 10 move-speed charge, and draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HEXTECH_SWEEPER": {
+    "Description": "Dispel all enemy heroes' positive statuses, deal magic damage of 60 + 30% Attack and slow them.",
+    "Name": "Hextech Sweep"
+  },
+  "CARD_AIO_KNIGHTS_VOW": {
+    "CardName": "Knight's Guard",
+    "Description": "Shield the lowest-HP ally hero for 300 + 20 per hero level, and heal them for half that amount.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_LOCKET": {
+    "CardName": "Solari Shield",
+    "Description": "Shield all ally heroes for 200 + 15 per hero level.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_MIKAELS": {
+    "Description": "Cleanse the lowest-HP ally's negative statuses and heal them for 250 + 20 x hero level.",
+    "Name": "Mikael's Cleanse"
+  },
+  "CARD_AIO_PROWLERS": {
+    "Description": "Move forward 1 cell, damage the nearest enemy hero for 120 + 60% Attack and slow them.",
+    "Name": "Prowler Strike"
+  },
+  "CARD_AIO_RECON_LAMP": {
+    "Description": "Cost 1. Granted to the opposing team every 15 map rounds while Evelynn is in the match; reveals Evelynn for 8 rounds (10% Vulnerable, -5 Fight Speed) and slows her.",
+    "Name": "Recon Lamp"
+  },
+  "CARD_AIO_REDEMPTION": {
+    "CardName": "Light of Redemption",
+    "Description": "Heal all ally heroes for 250 + 20 per hero level, and deal 10% max HP damage to all enemy heroes.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_SHURELYAS": {
+    "CardName": "Battlesong Rush",
+    "Description": "All ally heroes gain 10 move-speed charge; draw 1 card.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_SPEED_BONUS": {
+    "CardName": "Rush",
+    "Description": "Move forward 1 cell.",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_STRIDEBREAKER": {
+    "Description": "Damage enemy heroes within 2 cells for 80 + 40% Attack, slow them, and gain 10 move-speed charge.",
+    "Name": "Stridebreaker Sweep"
+  },
+  "CARD_AIO_ZHONYAS": {
+    "Description": "Cleanse your negative statuses, gain a shield of 300 + 20% max HP and Armor stacks.",
+    "Name": "Stasis"
+  },
+  "CARD_AIO_KAYN_RHAAST": {
+    "CardName": "Rhaast",
+    "Description": "Transform into Rhaast: damage heals you, and immediately restore 20% max HP. Playable only once Rhaast is unlocked.",
+    "Name": "Rhaast",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_KAYN_SHADOW": {
+    "CardName": "Shadow Assassin",
+    "Description": "Transform into the Shadow Assassin: opening strike deals bonus burst damage, and gain an attack buff. Playable only once the Shadow Assassin is unlocked.",
+    "Name": "Shadow Assassin",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  }
+}

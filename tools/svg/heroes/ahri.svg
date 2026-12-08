@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: ahri (hero). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34142c"/><stop offset="1" stop-color="#823460"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ffd8fb" stop-opacity="0.30"/><stop offset="1" stop-color="#ffd8fb" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+<rect x="0" y="0" width="512" height="512" fill="url(#glow)"/>
+<line x1="358.78" y1="141.85" x2="420.45" y2="73.36" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="402.08" y1="208.53" x2="489.73" y2="180.06" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="406.24" y1="287.94" x2="496.39" y2="307.1" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="370.15" y1="358.78" x2="438.64" y2="420.45" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="303.47" y1="402.08" x2="331.94" y2="489.73" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="224.06" y1="406.24" x2="204.9" y2="496.39" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="153.22" y1="370.15" x2="91.55" y2="438.64" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="109.92" y1="303.47" x2="22.27" y2="331.94" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="105.76" y1="224.06" x2="15.61" y2="204.9" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="141.85" y1="153.22" x2="73.36" y2="91.55" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="208.53" y1="109.92" x2="180.06" y2="22.27" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<line x1="287.94" y1="105.76" x2="307.1" y2="15.61" stroke="#553f4b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="174.08" fill="none" stroke="#553f4b" stroke-width="3"/>
+<circle cx="256" cy="256" r="215.04" fill="none" stroke="#553f4b" stroke-width="3"/>
+<circle cx="256" cy="256" r="133.32" fill="#ffbee1" stroke="#f5f5fa" stroke-width="15.87"/>
+<ellipse cx="211.56" cy="186.16" rx="38.09" ry="38.09" fill="#f5f5fa"/>
+<path d="M415.44,288.42 A165.07,76.19 0 0 1 96.56,288.42" fill="none" stroke="#f5f5fa" stroke-width="19.05" stroke-linecap="round"/>
+<rect x="2" y="2" width="508" height="508" fill="none" stroke="#ffbee1" stroke-width="8"/>
+<rect x="7" y="7" width="498" height="498" fill="none" stroke="#7f5f70" stroke-width="1"/>
+<circle cx="10" cy="10" r="16" fill="#ffbee1"/>
+<circle cx="501" cy="10" r="16" fill="#ffbee1"/>
+<circle cx="10" cy="501" r="16" fill="#ffbee1"/>
+<circle cx="501" cy="501" r="16" fill="#ffbee1"/>
+</svg>

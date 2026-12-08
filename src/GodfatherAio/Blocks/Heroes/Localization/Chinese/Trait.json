@@ -1,0 +1,182 @@
+{
+ "TRAIT_AIO_ADC_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "走砍精通",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "输出机器",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "残局收割",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "发育节奏",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "保命走位",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "装备理解",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "野区猎手",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "节奏引擎",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "资源掌控",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "路线规划",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "反蹲意识",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "先锋指挥",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "线权压制",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "游走支援",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "爆发核心",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "补刀功底",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "视野布控",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "团战站位",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "开团先手",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "保护核心",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "视野大师",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "游走联动",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "消耗拉扯",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "指挥调度",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "压线先锋",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "孤岛守望",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "战斗特性（4级技能）：随等级提升本位置的战斗收益，收藏节点附带代价。",
+  "Name": "侧翼切入",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "抗压发育",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "单带牵制",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "养成特性（4级技能）：随等级提升本位置的成长收益，收藏节点附带代价。",
+  "Name": "传送支援",
+  "Status": ""
+ }
+}

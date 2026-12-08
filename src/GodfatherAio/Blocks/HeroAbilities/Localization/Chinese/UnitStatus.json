@@ -1,0 +1,254 @@
+{
+  "STATUS_AIO_HERO_JANNA_TAILWIND": {
+    "ShowName": "顺风",
+    "Name": "顺风",
+    "DefaultDescription": "迦娜的顺风庇护：获得护盾与速度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARGES": {
+    "ShowName": "灵魄充能",
+    "Name": "灵魄充能",
+    "DefaultDescription": "每层+5攻击，追击时消耗。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_AHRI_CHARMED": {
+    "ShowName": "魅惑",
+    "Name": "魅惑",
+    "DefaultDescription": "被阿狸魅惑：更易受到伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_EGG_CD": {
+    "ShowName": "涅槃冷却",
+    "Name": "涅槃冷却",
+    "DefaultDescription": "冰蛋涅槃正在冷却。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ANIVIA_CHILLED": {
+    "ShowName": "冰冻",
+    "Name": "冰冻",
+    "DefaultDescription": "被艾尼维亚冰冻，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_WEAPON": {
+    "ShowName": "武器轮转",
+    "Name": "武器轮转",
+    "DefaultDescription": "厄斐琉斯当前武器序号。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_APHELIOS_CHAKRAMS": {
+    "ShowName": "飞轮",
+    "Name": "飞轮",
+    "DefaultDescription": "每层+4攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_Q_WINDOW": {
+    "ShowName": "第二踢窗口",
+    "Name": "第二踢窗口",
+    "DefaultDescription": "卡蜜尔第二踢窗口已打开。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_CAMILLE_LOCKED": {
+    "ShowName": "海克斯最后通牒",
+    "Name": "海克斯最后通牒",
+    "DefaultDescription": "被卡蜜尔锁定，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_SIN": {
+    "ShowName": "罪业",
+    "Name": "罪业",
+    "DefaultDescription": "每层+2攻击，叠满释放大赦。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ESSA_ABSOLUTION": {
+    "ShowName": "大赦",
+    "Name": "大赦",
+    "DefaultDescription": "大赦期间攻击与续航提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_STEALTH": {
+    "ShowName": "恶魔魅影",
+    "Name": "恶魔魅影",
+    "DefaultDescription": "伊芙琳潜行中，速度提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_EVELYNN_ALLURE": {
+    "ShowName": "引诱",
+    "Name": "引诱",
+    "DefaultDescription": "被伊芙琳引诱，承受额外伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_JHIN_SHOTS": {
+    "ShowName": "子弹计数",
+    "Name": "子弹计数",
+    "DefaultDescription": "烬当前弹仓计数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAISA_PLASMA": {
+    "ShowName": "电浆",
+    "Name": "电浆",
+    "DefaultDescription": "电浆叠层，叠满引爆。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_MELEE_PROGRESS": {
+    "ShowName": "暗裔进度",
+    "Name": "暗裔进度",
+    "DefaultDescription": "与近战交手积累的暗裔进度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RANGED_PROGRESS": {
+    "ShowName": "影流进度",
+    "Name": "影流进度",
+    "DefaultDescription": "与远程交手积累的影流进度。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_RHAAST": {
+    "ShowName": "暗裔形态",
+    "Name": "暗裔形态",
+    "DefaultDescription": "暗裔形态：造成伤害回复生命。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_SHADOW": {
+    "ShowName": "影流形态",
+    "Name": "影流形态",
+    "DefaultDescription": "影流形态：现身首击爆发。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_MARKS": {
+    "ShowName": "千珏印记",
+    "Name": "千珏印记",
+    "DefaultDescription": "每层+2攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KINDRED_RESPITE": {
+    "ShowName": "羊灵生息",
+    "Name": "羊灵生息",
+    "DefaultDescription": "羊灵生息庇护中。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_PYKE_CHAIN": {
+    "ShowName": "涌泉之恨连锁",
+    "Name": "涌泉之恨连锁",
+    "DefaultDescription": "处决连锁中，速度提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_RIVER": {
+    "ShowName": "河流附魔",
+    "Name": "河流附魔",
+    "DefaultDescription": "河流附魔：命中禁锢。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_BRUSH": {
+    "ShowName": "草丛附魔",
+    "Name": "草丛附魔",
+    "DefaultDescription": "草丛附魔：命中隐身加速。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ENCHANT_ROCK": {
+    "ShowName": "岩石附魔",
+    "Name": "岩石附魔",
+    "DefaultDescription": "岩石附魔：对残血增伤。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_QIYANA_ELEMENT_CYCLE": {
+    "ShowName": "元素轮转",
+    "Name": "元素轮转",
+    "DefaultDescription": "奇亚娜元素轮转计数。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_GROWTH": {
+    "ShowName": "霜甲成长",
+    "Name": "霜甲成长",
+    "DefaultDescription": "每层+1护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_SHUANGJIN_EMBER_FORM": {
+    "ShowName": "烬形态",
+    "Name": "烬形态",
+    "DefaultDescription": "烬形态：爆发提高。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_THRESH_SOULS": {
+    "ShowName": "灵魂",
+    "Name": "灵魂",
+    "DefaultDescription": "每层+1护甲。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SOULS": {
+    "ShowName": "君王之剑",
+    "Name": "君王之剑",
+    "DefaultDescription": "每层+2攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_VIEGO_SWORD": {
+    "ShowName": "七剑轮转",
+    "Name": "七剑轮转",
+    "DefaultDescription": "佛耶戈当前剑序号。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_STEEL": {
+    "ShowName": "剑势",
+    "Name": "剑势",
+    "DefaultDescription": "剑势叠层，叠满释放旋风。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT": {
+    "ShowName": "灵体出窍",
+    "Name": "灵体出窍",
+    "DefaultDescription": "灵体出窍中，记录造成的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_YONE_SPIRIT_RECORD": {
+    "ShowName": "灵体记录",
+    "Name": "灵体记录",
+    "DefaultDescription": "灵体期间记录的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_SHADOWS": {
+    "ShowName": "影分身",
+    "Name": "影分身",
+    "DefaultDescription": "每层+5攻击。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_DEATH_MARK": {
+    "ShowName": "死亡印记",
+    "Name": "死亡印记",
+    "DefaultDescription": "死亡印记记录受到的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_ZED_MARK_RECORD": {
+    "ShowName": "印记记录",
+    "Name": "印记记录",
+    "DefaultDescription": "印记窗口内记录的伤害。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED": {
+    "ShowName": "优势形态",
+    "Name": "优势形态",
+    "DefaultDescription": "总进度达100时锁定的优势形态。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_BASELINE": {
+    "ShowName": "劣势进度基线",
+    "Name": "劣势进度基线",
+    "DefaultDescription": "优势形态解锁时劣势侧的进度，劣势侧需在此基础上再积累50点。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_WAIT_ROUNDS": {
+    "ShowName": "形态等待",
+    "Name": "形态等待",
+    "DefaultDescription": "优势形态解锁后等待的阶段数，满10阶段解锁劣势形态。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_FAVOURED_CARD": {
+    "ShowName": "优势形态卡已发放",
+    "Name": "优势形态卡已发放",
+    "DefaultDescription": "优势形态变身卡已加入手牌。",
+    "Remain": ""
+  },
+  "STATUS_AIO_HERO_KAYN_UNFAVOURED_CARD": {
+    "ShowName": "劣势形态卡已发放",
+    "Name": "劣势形态卡已发放",
+    "DefaultDescription": "劣势形态变身卡已加入手牌。",
+    "Remain": ""
+  }
+}

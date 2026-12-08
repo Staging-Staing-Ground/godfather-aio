@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: stridebreaker (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1812"/><stop offset="1" stop-color="#924020"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ffd888" stop-opacity="0.30"/><stop offset="1" stop-color="#ffd888" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="114" cy="114" r="2" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="57" cy="110" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="92" cy="125" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="110" cy="79" r="2" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="119" cy="121" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="123" cy="127" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="125" cy="92" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="62" cy="123" r="3" fill="#ffbe6e" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#ffbe6e" stroke-width="2" opacity="0.43"/>
+<line x1="32.67" y1="106.39" x2="84.28" y2="36.35" stroke="#ffbe6e" stroke-width="10.14" stroke-linecap="round"/>
+<path d="M90.27,47.41 L87.57,16.2 A30.87,31.33 0 0 1 107.97,73.08 Z" fill="#f5f5fa" stroke="#ffbe6e" stroke-width="2.76"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#ffbe6e" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#7f5f37" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#ffbe6e"/>
+<circle cx="117" cy="10" r="4" fill="#ffbe6e"/>
+<circle cx="10" cy="117" r="4" fill="#ffbe6e"/>
+<circle cx="117" cy="117" r="4" fill="#ffbe6e"/>
+</svg>

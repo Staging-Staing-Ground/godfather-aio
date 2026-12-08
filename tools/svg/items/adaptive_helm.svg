@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: adaptive_helm (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2230"/><stop offset="1" stop-color="#465470"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#e2f6ff" stop-opacity="0.30"/><stop offset="1" stop-color="#e2f6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="81" cy="81" r="2" fill="#c8dcff" opacity="0.27"/>
+<circle cx="104" cy="90" r="1" fill="#c8dcff" opacity="0.27"/>
+<circle cx="52" cy="107" r="1" fill="#c8dcff" opacity="0.27"/>
+<circle cx="90" cy="77" r="1" fill="#c8dcff" opacity="0.27"/>
+<circle cx="45" cy="73" r="1" fill="#c8dcff" opacity="0.27"/>
+<circle cx="86" cy="25" r="2" fill="#c8dcff" opacity="0.27"/>
+<circle cx="107" cy="52" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="53" cy="86" r="3" fill="#c8dcff" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#c8dcff" stroke-width="2" opacity="0.43"/>
+<path d="M64,58.47 L25.29,58.47 A38.71,38.71 0 0 1 102.71,58.47 Z" fill="#c8dcff" stroke="#f5f5fa" stroke-width="2.76"/>
+<rect x="25.29" y="58.47" width="77.41" height="44.24" fill="#c8dcff" stroke="#f5f5fa" stroke-width="2.76"/>
+<rect x="36.35" y="71.37" width="55.3" height="9.22" fill="#14141c"/>
+<polygon points="64,6.86 73.22,27.14 54.78,27.14" fill="#f5f5fa"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#c8dcff" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#646e7f" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#c8dcff"/>
+<circle cx="117" cy="10" r="4" fill="#c8dcff"/>
+<circle cx="10" cy="117" r="4" fill="#c8dcff"/>
+<circle cx="117" cy="117" r="4" fill="#c8dcff"/>
+</svg>

@@ -1,0 +1,779 @@
+{
+  "EQUIP_AIO_INFINITY_EDGE": {
+    "Name": "Infinity Edge",
+    "EffectUniversal": "Greatly increased attack and critical damage.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_RANDUINS_OMEN": {
+    "Name": "Randuin's Omen",
+    "EffectUniversal": "+10 physical damage resistance. When damaged, gain a shield equal to 30% of the damage taken.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_BLOODTHIRSTER": {
+    "Name": "Bloodthirster",
+    "EffectUniversal": "Heal for 20% of damage dealt; overhealing becomes a shield (max 10).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_RABADONS_DEATHCAP": {
+    "Name": "Rabadon's Deathcap",
+    "EffectUniversal": "Attack granted by equipment is increased by 70%.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_THORNMAIL": {
+    "Name": "Thornmail",
+    "EffectUniversal": "+10 physical damage resistance. Attackers become grievously wounded and take 30 magic damage.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LIANDRYS_TORMENT": {
+    "Name": "Liandry's Torment",
+    "EffectUniversal": "Damage ignites the target: 4% max HP magic damage per turn for 3 turns (non-lethal).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_VOID_STAFF": {
+    "Name": "Void Staff",
+    "EffectUniversal": "Attacks ignore 50% of target armor.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LORD_DOMINIKS_REGARDS": {
+    "Name": "Lord Dominik's Regards",
+    "EffectUniversal": "Attacks ignore 40% of target armor.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MORTAL_REMINDER": {
+    "Name": "Mortal Reminder",
+    "EffectUniversal": "Attacks ignore 40% of target armor. Damage applies grievous wounds (-50% healing received).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_THE_COLLECTOR": {
+    "Name": "The Collector",
+    "EffectUniversal": "Your damage executes units below 5% max HP (excluding equipment-effect damage).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_GUARDIAN_ANGEL": {
+    "Name": "Guardian Angel",
+    "EffectUniversal": "Gain 1 revive stack per round; at 10 stacks, revive from lethal damage. Last item slot only.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MEJAIS_SOULSTEALER": {
+    "Name": "Mejai's Soulstealer",
+    "EffectUniversal": "Kills +4 stacks, assists +2, death -10 (max 25); +5 attack per stack. At 10+ stacks, gain 2 move-speed charge per round; at 20 move-speed charge, gain a 0-cost Rush card.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_WARMOGS_ARMOR": {
+    "Name": "Warmog's Armor",
+    "EffectUniversal": "Regenerate 40 HP and gain 1 move-speed charge per round. Out of combat, regenerate an extra 5% max HP per round.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_HEARTSTEEL": {
+    "Name": "Heartsteel",
+    "EffectUniversal": "Regenerate 60 HP per round. At round start, if an enemy hero is within 2 cells, deal 80 + 5% of your max HP to them and permanently gain 20 max HP (for this match).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_JAKSHO_THE_PROTEAN": {
+    "Name": "Jak'Sho, The Protean",
+    "EffectUniversal": "Gain 1 charge per fight turn; at 4 charges gain +25 armor until the fight ends.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_OVERLORDS_BLOODMAIL": {
+    "Name": "Overlord's Bloodmail",
+    "EffectUniversal": "Gain bonus attack equal to 1% max HP plus 5% missing HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ROD_OF_AGES": {
+    "Name": "Rod of Ages",
+    "EffectUniversal": "+40 mana cap. Each round gain mana charge and 1 Timeless Growth stack (max 20); each stack grants 1 attack and 10 max HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MANAMUNE": {
+    "Name": "Manamune",
+    "EffectUniversal": "+40 mana cap; bonus attack equal to 50% of mana cap. Transforms into Muramana after consuming 120 mana.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MURAMANA": {
+    "Name": "Muramana",
+    "EffectUniversal": "+80 mana cap; bonus attack equal to 50% of mana cap. Damage dealt adds bonus physical damage.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ARCHANGELS_STAFF": {
+    "Name": "Archangel's Staff",
+    "EffectUniversal": "+40 mana cap; bonus attack equal to 50% of mana cap. Transforms into Seraph's Embrace after consuming 120 mana.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SERAPHS_EMBRACE": {
+    "Name": "Seraph's Embrace",
+    "EffectUniversal": "+80 mana cap; bonus attack equal to 50% of mana cap. When damage would drop HP to/below 30%, spend 45% current mana for a shield of 100 + mana spent x level.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ESSENCE_REAVER": {
+    "Name": "Essence Reaver",
+    "EffectUniversal": "Gain 3 ability haste per round. Damage adds 15% total attack as physical damage and restores mana equal to 2.5% of cap.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_KNIGHTS_VOW": {
+    "Name": "Knight's Vow",
+    "EffectUniversal": "Regenerate 40 HP and gain 2 ability haste and 1 Knight's Vow charge per round; at 4 charges, gain a Knight's Guard card.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_LOCKET_OF_THE_IRON_SOLARI": {
+    "Name": "Locket of the Iron Solari",
+    "EffectUniversal": "Gain 2 ability haste and 1 Locket charge per round; at 4 charges, gain a Solari Shield card.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_REDEMPTION": {
+    "Name": "Redemption",
+    "EffectUniversal": "Healing and shields you provide are increased by 25%. Gain 2 mana, 2 ability haste and 1 Redemption charge per round; at 4 charges, gain a Light of Redemption card.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SHURELYAS_BATTLESONG": {
+    "Name": "Shurelya's Battlesong",
+    "EffectUniversal": "Gain 2 mana, 2 ability haste, 1 move-speed charge and 1 Shurelya's charge per round; at 4 charges, gain a Battlesong Rush card.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_BLACK_CLEAVER": {
+    "Name": "Black Cleaver",
+    "EffectUniversal": "Gain 3 ability haste per round. Damage shreds 10 armor, stacking up to 6 times.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SERPENTS_FANG": {
+    "Name": "Serpent's Fang",
+    "EffectUniversal": "+15 armor penetration. Damage halves the target's shield.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_ABYSSAL_MASK": {
+    "Name": "Abyssal Mask",
+    "EffectUniversal": "Gain 2 ability haste per round. At round start, enemy heroes within 2 cells lose 10 magical defence resistance for 2 rounds.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_SPIRIT_VISAGE": {
+    "Name": "Spirit Visage",
+    "EffectUniversal": "Healing and shields received are increased by 25%. Regenerate 40 HP and gain 2 ability haste per round.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_MORELLONOMICON": {
+    "Name": "Morellonomicon",
+    "EffectUniversal": "Gain 2 ability haste per round. Damage applies grievous wounds (-50% healing received).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_DEATHS_DANCE": {
+    "Name": "Death's Dance",
+    "EffectUniversal": "Taking non-indirect damage grants a shield equal to 20% of it; kills restore 15% max HP.",
+    "EffectBattle": "Taking non-indirect damage grants a shield equal to 20% of it; kills restore 15% max HP.",
+    "EffectFight": "Taking non-indirect damage grants a shield equal to 20% of it; kills restore 15% max HP.",
+    "Description": "Taking non-indirect damage grants a shield equal to 20% of it; kills restore 15% max HP."
+  },
+  "EQUIP_AIO_TRINITY_FORCE": {
+    "Name": "Trinity Force",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus physical damage equal to 75% Attack.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus physical damage equal to 75% Attack.",
+    "EffectFight": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus physical damage equal to 75% Attack.",
+    "Description": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus physical damage equal to 75% Attack."
+  },
+  "EQUIP_AIO_ECLIPSE": {
+    "Name": "Eclipse",
+    "EffectUniversal": "On damage, if ready, deal bonus damage equal to 6% of the target's max HP and gain a shield of 80 + 10% max HP (3-turn cooldown).",
+    "EffectBattle": "On damage, if ready, deal bonus damage equal to 6% of the target's max HP and gain a shield of 80 + 10% max HP (3-turn cooldown).",
+    "EffectFight": "On damage, if ready, deal bonus damage equal to 6% of the target's max HP and gain a shield of 80 + 10% max HP (3-turn cooldown).",
+    "Description": "On damage, if ready, deal bonus damage equal to 6% of the target's max HP and gain a shield of 80 + 10% max HP (3-turn cooldown)."
+  },
+  "EQUIP_AIO_GOREDRINKER": {
+    "Name": "Goredrinker",
+    "EffectUniversal": "Each phase, if enemies are near, damage enemies within 2 cells for 60 + 30% Attack and heal per enemy hit (max 3, 3-turn cooldown).",
+    "EffectBattle": "Each phase, if enemies are near, damage enemies within 2 cells for 60 + 30% Attack and heal per enemy hit (max 3, 3-turn cooldown).",
+    "EffectFight": "Each phase, if enemies are near, damage enemies within 2 cells for 60 + 30% Attack and heal per enemy hit (max 3, 3-turn cooldown).",
+    "Description": "Each phase, if enemies are near, damage enemies within 2 cells for 60 + 30% Attack and heal per enemy hit (max 3, 3-turn cooldown)."
+  },
+  "EQUIP_AIO_SPEAR_OF_SHOJIN": {
+    "Name": "Spear of Shojin",
+    "EffectUniversal": "Gain 3 ability-haste charge each phase; non-attack damage heals you for 8% of it.",
+    "EffectBattle": "Gain 3 ability-haste charge each phase; non-attack damage heals you for 8% of it.",
+    "EffectFight": "Gain 3 ability-haste charge each phase; non-attack damage heals you for 8% of it.",
+    "Description": "Gain 3 ability-haste charge each phase; non-attack damage heals you for 8% of it."
+  },
+  "EQUIP_AIO_GALEFORCE": {
+    "Name": "Galeforce",
+    "EffectUniversal": "Critical hits deal 40 bonus damage; gain a Galeforce Dash card every 4 phases.",
+    "EffectBattle": "Critical hits deal 40 bonus damage; gain a Galeforce Dash card every 4 phases.",
+    "EffectFight": "Critical hits deal 40 bonus damage; gain a Galeforce Dash card every 4 phases.",
+    "Description": "Critical hits deal 40 bonus damage; gain a Galeforce Dash card every 4 phases."
+  },
+  "EQUIP_AIO_KRAKEN_SLAYER": {
+    "Name": "Kraken Slayer",
+    "EffectUniversal": "Every 3rd attack deals bonus damage of 80 + 4% of the target's max HP.",
+    "EffectBattle": "Every 3rd attack deals bonus damage of 80 + 4% of the target's max HP.",
+    "EffectFight": "Every 3rd attack deals bonus damage of 80 + 4% of the target's max HP.",
+    "Description": "Every 3rd attack deals bonus damage of 80 + 4% of the target's max HP."
+  },
+  "EQUIP_AIO_IMMORTAL_SHIELDBOW": {
+    "Name": "Immortal Shieldbow",
+    "EffectUniversal": "Attack damage heals for 10%; dropping to 30% HP or below grants a shield of 25% max HP (8-turn cooldown).",
+    "EffectBattle": "Attack damage heals for 10%; dropping to 30% HP or below grants a shield of 25% max HP (8-turn cooldown).",
+    "EffectFight": "Attack damage heals for 10%; dropping to 30% HP or below grants a shield of 25% max HP (8-turn cooldown).",
+    "Description": "Attack damage heals for 10%; dropping to 30% HP or below grants a shield of 25% max HP (8-turn cooldown)."
+  },
+  "EQUIP_AIO_BLACKFIRE_TORCH": {
+    "Name": "Blackfire Torch",
+    "EffectUniversal": "Magic damage burns the target for 3 turns and makes it vulnerable (+5% per stack, max 5).",
+    "EffectBattle": "Magic damage burns the target for 3 turns and makes it vulnerable (+5% per stack, max 5).",
+    "EffectFight": "Magic damage burns the target for 3 turns and makes it vulnerable (+5% per stack, max 5).",
+    "Description": "Magic damage burns the target for 3 turns and makes it vulnerable (+5% per stack, max 5)."
+  },
+  "EQUIP_AIO_SHADOWFLAME": {
+    "Name": "Shadowflame",
+    "EffectUniversal": "Magic damage against shielded targets or targets below 40% HP deals 15% bonus magic damage.",
+    "EffectBattle": "Magic damage against shielded targets or targets below 40% HP deals 15% bonus magic damage.",
+    "EffectFight": "Magic damage against shielded targets or targets below 40% HP deals 15% bonus magic damage.",
+    "Description": "Magic damage against shielded targets or targets below 40% HP deals 15% bonus magic damage."
+  },
+  "EQUIP_AIO_ZHONYAS_HOURGLASS": {
+    "Name": "Zhonya's Hourglass",
+    "EffectUniversal": "Grants +10 physical and magic damage resistance; gain a Stasis card every 4 phases.",
+    "EffectBattle": "Grants +10 physical and magic damage resistance; gain a Stasis card every 4 phases.",
+    "EffectFight": "Grants +10 physical and magic damage resistance; gain a Stasis card every 4 phases.",
+    "Description": "Grants +10 physical and magic damage resistance; gain a Stasis card every 4 phases."
+  },
+  "EQUIP_AIO_EXPLOSIVE_ORB": {
+    "Name": "Explosive Orb",
+    "EffectUniversal": "Magic damage explodes to other enemy heroes near the target for 50% of the damage (2-turn cooldown).",
+    "EffectBattle": "Magic damage explodes to other enemy heroes near the target for 50% of the damage (2-turn cooldown).",
+    "EffectFight": "Magic damage explodes to other enemy heroes near the target for 50% of the damage (2-turn cooldown).",
+    "Description": "Magic damage explodes to other enemy heroes near the target for 50% of the damage (2-turn cooldown)."
+  },
+  "EQUIP_AIO_EVERFROST": {
+    "Name": "Everfrost",
+    "EffectUniversal": "Gain 2 mana and 2 ability-haste charge each phase; gain an Everfrost card every 4 phases.",
+    "EffectBattle": "Gain 2 mana and 2 ability-haste charge each phase; gain an Everfrost card every 4 phases.",
+    "EffectFight": "Gain 2 mana and 2 ability-haste charge each phase; gain an Everfrost card every 4 phases.",
+    "Description": "Gain 2 mana and 2 ability-haste charge each phase; gain an Everfrost card every 4 phases."
+  },
+  "EQUIP_AIO_DUSKBLADE_OF_DRAKTHARR": {
+    "Name": "Duskblade of Draktharr",
+    "EffectUniversal": "When ready, attacks deal bonus damage of 100 + 50% Attack and slow the target; kills reset the cooldown (4 turns).",
+    "EffectBattle": "When ready, attacks deal bonus damage of 100 + 50% Attack and slow the target; kills reset the cooldown (4 turns).",
+    "EffectFight": "When ready, attacks deal bonus damage of 100 + 50% Attack and slow the target; kills reset the cooldown (4 turns).",
+    "Description": "When ready, attacks deal bonus damage of 100 + 50% Attack and slow the target; kills reset the cooldown (4 turns)."
+  },
+  "EQUIP_AIO_PROWLERS_CLAW": {
+    "Name": "Prowler's Claw",
+    "EffectUniversal": "Gain a Prowler Strike card every 4 phases.",
+    "EffectBattle": "Gain a Prowler Strike card every 4 phases.",
+    "EffectFight": "Gain a Prowler Strike card every 4 phases.",
+    "Description": "Gain a Prowler Strike card every 4 phases."
+  },
+  "EQUIP_AIO_ELECTROSHOCK_VORTEX_BLADE": {
+    "Name": "Electroshock Vortex Blade",
+    "EffectUniversal": "When ready, attacks arc to other enemy heroes near the target for 40% of the damage as magic damage (3-turn cooldown).",
+    "EffectBattle": "When ready, attacks arc to other enemy heroes near the target for 40% of the damage as magic damage (3-turn cooldown).",
+    "EffectFight": "When ready, attacks arc to other enemy heroes near the target for 40% of the damage as magic damage (3-turn cooldown).",
+    "Description": "When ready, attacks arc to other enemy heroes near the target for 40% of the damage as magic damage (3-turn cooldown)."
+  },
+  "EQUIP_AIO_MALEFIC_EMBER_AXE": {
+    "Name": "Malefic Ember Axe",
+    "EffectUniversal": "Damage burns the target and shreds armor (-10 per stack, max 6).",
+    "EffectBattle": "Damage burns the target and shreds armor (-10 per stack, max 6).",
+    "EffectFight": "Damage burns the target and shreds armor (-10 per stack, max 6).",
+    "Description": "Damage burns the target and shreds armor (-10 per stack, max 6)."
+  },
+  "EQUIP_AIO_REGICIDE": {
+    "Name": "Regicide",
+    "EffectUniversal": "Deal 12% bonus damage to targets with Attack at least yours; kills grant 50 bonus gold.",
+    "EffectBattle": "Deal 12% bonus damage to targets with Attack at least yours; kills grant 50 bonus gold.",
+    "EffectFight": "Deal 12% bonus damage to targets with Attack at least yours; kills grant 50 bonus gold.",
+    "Description": "Deal 12% bonus damage to targets with Attack at least yours; kills grant 50 bonus gold."
+  },
+  "EQUIP_AIO_GARGOYLE_STONEPLATE": {
+    "Name": "Gargoyle Stoneplate",
+    "EffectUniversal": "Grants +10 physical and magic damage resistance; gain a Gargoyle Bulwark card every 4 phases.",
+    "EffectBattle": "Grants +10 physical and magic damage resistance; gain a Gargoyle Bulwark card every 4 phases.",
+    "EffectFight": "Grants +10 physical and magic damage resistance; gain a Gargoyle Bulwark card every 4 phases.",
+    "Description": "Grants +10 physical and magic damage resistance; gain a Gargoyle Bulwark card every 4 phases."
+  },
+  "EQUIP_AIO_MOLTEN_SHIELD": {
+    "Name": "Molten Shield",
+    "EffectUniversal": "Gain 60 shield each phase; attackers take magic damage of 30 + 3% of your max HP.",
+    "EffectBattle": "Gain 60 shield each phase; attackers take magic damage of 30 + 3% of your max HP.",
+    "EffectFight": "Gain 60 shield each phase; attackers take magic damage of 30 + 3% of your max HP.",
+    "Description": "Gain 60 shield each phase; attackers take magic damage of 30 + 3% of your max HP."
+  },
+  "EQUIP_AIO_STARRY_NIGHT_CLOAK": {
+    "Name": "Starry Night Cloak",
+    "EffectUniversal": "Healing and shielding +10%; each phase shield allied heroes within 2 cells for 50 and gain 2 ability-haste charge.",
+    "EffectBattle": "Healing and shielding +10%; each phase shield allied heroes within 2 cells for 50 and gain 2 ability-haste charge.",
+    "EffectFight": "Healing and shielding +10%; each phase shield allied heroes within 2 cells for 50 and gain 2 ability-haste charge.",
+    "Description": "Healing and shielding +10%; each phase shield allied heroes within 2 cells for 50 and gain 2 ability-haste charge."
+  },
+  "EQUIP_AIO_MOONSTONE_RENEWER": {
+    "Name": "Moonstone Renewer",
+    "EffectUniversal": "Healing or shielding an ally also heals the lowest-HP ally for 60 (2-turn cooldown).",
+    "EffectBattle": "Healing or shielding an ally also heals the lowest-HP ally for 60 (2-turn cooldown).",
+    "EffectFight": "Healing or shielding an ally also heals the lowest-HP ally for 60 (2-turn cooldown).",
+    "Description": "Healing or shielding an ally also heals the lowest-HP ally for 60 (2-turn cooldown)."
+  },
+  "EQUIP_AIO_ARDENT_CENSER": {
+    "Name": "Ardent Censer",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; healing or shielding an ally raises their Attack (+5 per stack, max 5, 3 turns).",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; healing or shielding an ally raises their Attack (+5 per stack, max 5, 3 turns).",
+    "EffectFight": "Gain 2 ability-haste charge each phase; healing or shielding an ally raises their Attack (+5 per stack, max 5, 3 turns).",
+    "Description": "Gain 2 ability-haste charge each phase; healing or shielding an ally raises their Attack (+5 per stack, max 5, 3 turns)."
+  },
+  "EQUIP_AIO_MIKAELS_CRUCIBLE": {
+    "Name": "Mikael's Crucible",
+    "EffectUniversal": "Healing and shielding +15%; each phase heal the lowest-HP ally for 40; gain a Mikael's Cleanse card every 4 phases.",
+    "EffectBattle": "Healing and shielding +15%; each phase heal the lowest-HP ally for 40; gain a Mikael's Cleanse card every 4 phases.",
+    "EffectFight": "Healing and shielding +15%; each phase heal the lowest-HP ally for 40; gain a Mikael's Cleanse card every 4 phases.",
+    "Description": "Healing and shielding +15%; each phase heal the lowest-HP ally for 40; gain a Mikael's Cleanse card every 4 phases."
+  },
+  "EQUIP_AIO_ECHOES_OF_HELIA": {
+    "Name": "Echoes of Helia",
+    "EffectUniversal": "Damage grants Echo stacks (max 5); healing or shielding an ally consumes them for +20 healing and 20 magic damage to the nearest enemy hero per stack.",
+    "EffectBattle": "Damage grants Echo stacks (max 5); healing or shielding an ally consumes them for +20 healing and 20 magic damage to the nearest enemy hero per stack.",
+    "EffectFight": "Damage grants Echo stacks (max 5); healing or shielding an ally consumes them for +20 healing and 20 magic damage to the nearest enemy hero per stack.",
+    "Description": "Damage grants Echo stacks (max 5); healing or shielding an ally consumes them for +20 healing and 20 magic damage to the nearest enemy hero per stack."
+  },
+  "EQUIP_AIO_IMPERIAL_MANDATE": {
+    "Name": "Imperial Mandate",
+    "EffectUniversal": "Damage slows the target and makes it vulnerable (+5% per stack, max 5); deal 10% bonus damage to vulnerable targets.",
+    "EffectBattle": "Damage slows the target and makes it vulnerable (+5% per stack, max 5); deal 10% bonus damage to vulnerable targets.",
+    "EffectFight": "Damage slows the target and makes it vulnerable (+5% per stack, max 5); deal 10% bonus damage to vulnerable targets.",
+    "Description": "Damage slows the target and makes it vulnerable (+5% per stack, max 5); deal 10% bonus damage to vulnerable targets."
+  },
+  "EQUIP_AIO_GUINSOOS_RAGEBLADE": {
+    "Name": "Guinsoo's Rageblade",
+    "EffectUniversal": "Attacks grant Attack stacks (+5 each, max 5); every 3rd attack deals bonus magic damage of 60 + 30% Attack.",
+    "EffectBattle": "Attacks grant Attack stacks (+5 each, max 5); every 3rd attack deals bonus magic damage of 60 + 30% Attack.",
+    "EffectFight": "Attacks grant Attack stacks (+5 each, max 5); every 3rd attack deals bonus magic damage of 60 + 30% Attack.",
+    "Description": "Attacks grant Attack stacks (+5 each, max 5); every 3rd attack deals bonus magic damage of 60 + 30% Attack."
+  },
+  "EQUIP_AIO_INNERVATING_LOCKET": {
+    "Name": "Innervating Locket",
+    "EffectUniversal": "Gain 2 mana charge each phase; healing or shielding an ally grants you both 2 ability-haste charge and heals you for 30 (2-turn cooldown).",
+    "EffectBattle": "Gain 2 mana charge each phase; healing or shielding an ally grants you both 2 ability-haste charge and heals you for 30 (2-turn cooldown).",
+    "EffectFight": "Gain 2 mana charge each phase; healing or shielding an ally grants you both 2 ability-haste charge and heals you for 30 (2-turn cooldown).",
+    "Description": "Gain 2 mana charge each phase; healing or shielding an ally grants you both 2 ability-haste charge and heals you for 30 (2-turn cooldown)."
+  },
+  "EQUIP_AIO_SANGUINE_GIFT": {
+    "Name": "Sanguine Gift",
+    "EffectUniversal": "Damage heals for 15%; kills grant Attack stacks (+5 each, max 10).",
+    "EffectBattle": "Damage heals for 15%; kills grant Attack stacks (+5 each, max 10).",
+    "EffectFight": "Damage heals for 15%; kills grant Attack stacks (+5 each, max 10).",
+    "Description": "Damage heals for 15%; kills grant Attack stacks (+5 each, max 10)."
+  },
+  "EQUIP_AIO_CRUELTY": {
+    "Name": "Cruelty",
+    "EffectUniversal": "Deal 15% bonus damage to targets below 40% HP; your damage executes units below 8% HP (item-effect damage excluded).",
+    "EffectBattle": "Deal 15% bonus damage to targets below 40% HP; your damage executes units below 8% HP (item-effect damage excluded).",
+    "EffectFight": "Deal 15% bonus damage to targets below 40% HP; your damage executes units below 8% HP (item-effect damage excluded).",
+    "Description": "Deal 15% bonus damage to targets below 40% HP; your damage executes units below 8% HP (item-effect damage excluded)."
+  },
+  "EQUIP_AIO_CARNIVOROUS_AXE": {
+    "Name": "Carnivorous Axe",
+    "EffectUniversal": "Damage heals for 8%; kills and assists grant growth stacks, each +3 Attack and +15 max HP (max 10).",
+    "EffectBattle": "Damage heals for 8%; kills and assists grant growth stacks, each +3 Attack and +15 max HP (max 10).",
+    "EffectFight": "Damage heals for 8%; kills and assists grant growth stacks, each +3 Attack and +15 max HP (max 10).",
+    "Description": "Damage heals for 8%; kills and assists grant growth stacks, each +3 Attack and +15 max HP (max 10)."
+  },
+  "EQUIP_AIO_HEXTECH_BOLTSLING": {
+    "Name": "Hextech Boltsling",
+    "EffectUniversal": "Every 4th attack arcs to other enemy heroes near the target, slows the main target, and grants 5 move-speed charge.",
+    "EffectBattle": "Every 4th attack arcs to other enemy heroes near the target, slows the main target, and grants 5 move-speed charge.",
+    "EffectFight": "Every 4th attack arcs to other enemy heroes near the target, slows the main target, and grants 5 move-speed charge.",
+    "Description": "Every 4th attack arcs to other enemy heroes near the target, slows the main target, and grants 5 move-speed charge."
+  },
+  "EQUIP_AIO_CROWN_OF_THE_SHATTERED_QUEEN": {
+    "Name": "Crown of the Shattered Queen",
+    "EffectUniversal": "Each phase, if you have no shield, gain 150 shield; while shielded, +30 Attack.",
+    "EffectBattle": "Each phase, if you have no shield, gain 150 shield; while shielded, +30 Attack.",
+    "EffectFight": "Each phase, if you have no shield, gain 150 shield; while shielded, +30 Attack.",
+    "Description": "Each phase, if you have no shield, gain 150 shield; while shielded, +30 Attack."
+  },
+  "EQUIP_AIO_NIGHT_HARVESTER": {
+    "Name": "Night Harvester",
+    "EffectUniversal": "On damage, if ready, deal bonus magic damage of 90 + 40% Attack, heal 50, and gain 5 move-speed charge (4-turn cooldown).",
+    "EffectBattle": "On damage, if ready, deal bonus magic damage of 90 + 40% Attack, heal 50, and gain 5 move-speed charge (4-turn cooldown).",
+    "EffectFight": "On damage, if ready, deal bonus magic damage of 90 + 40% Attack, heal 50, and gain 5 move-speed charge (4-turn cooldown).",
+    "Description": "On damage, if ready, deal bonus magic damage of 90 + 40% Attack, heal 50, and gain 5 move-speed charge (4-turn cooldown)."
+  },
+  "EQUIP_AIO_RIFTMAKER": {
+    "Name": "Riftmaker",
+    "EffectUniversal": "Gain a Rift stack each phase (max 5), each +4 Attack; damage heals for 2% per stack.",
+    "EffectBattle": "Gain a Rift stack each phase (max 5), each +4 Attack; damage heals for 2% per stack.",
+    "EffectFight": "Gain a Rift stack each phase (max 5), each +4 Attack; damage heals for 2% per stack.",
+    "Description": "Gain a Rift stack each phase (max 5), each +4 Attack; damage heals for 2% per stack."
+  },
+  "EQUIP_AIO_STRIDEBREAKER": {
+    "Name": "Stridebreaker",
+    "EffectUniversal": "Gain 1 move-speed charge each phase; gain a Stridebreaker Sweep card every 4 phases.",
+    "EffectBattle": "Gain 1 move-speed charge each phase; gain a Stridebreaker Sweep card every 4 phases.",
+    "EffectFight": "Gain 1 move-speed charge each phase; gain a Stridebreaker Sweep card every 4 phases.",
+    "Description": "Gain 1 move-speed charge each phase; gain a Stridebreaker Sweep card every 4 phases."
+  },
+  "EQUIP_AIO_SUNDERED_SKY": {
+    "Name": "Sundered Sky",
+    "EffectUniversal": "When ready, attacks deal bonus damage equal to 80% Attack and heal for 10% of missing HP (4-turn cooldown).",
+    "EffectBattle": "When ready, attacks deal bonus damage equal to 80% Attack and heal for 10% of missing HP (4-turn cooldown).",
+    "EffectFight": "When ready, attacks deal bonus damage equal to 80% Attack and heal for 10% of missing HP (4-turn cooldown).",
+    "Description": "When ready, attacks deal bonus damage equal to 80% Attack and heal for 10% of missing HP (4-turn cooldown)."
+  },
+  "EQUIP_AIO_UNENDING_DESPAIR": {
+    "Name": "Unending Despair",
+    "EffectUniversal": "Each phase drain enemy heroes within 2 cells for 3% of their max HP as magic damage, healing for 50% of the total.",
+    "EffectBattle": "Each phase drain enemy heroes within 2 cells for 3% of their max HP as magic damage, healing for 50% of the total.",
+    "EffectFight": "Each phase drain enemy heroes within 2 cells for 3% of their max HP as magic damage, healing for 50% of the total.",
+    "Description": "Each phase drain enemy heroes within 2 cells for 3% of their max HP as magic damage, healing for 50% of the total."
+  },
+  "EQUIP_AIO_STERAKS_GAGE": {
+    "Name": "Sterak's Gage",
+    "EffectUniversal": "Dropping to 35% HP or below grants a shield of 25% max HP, cleanses negative statuses, and grants Attack stacks (8-turn cooldown).",
+    "EffectBattle": "Dropping to 35% HP or below grants a shield of 25% max HP, cleanses negative statuses, and grants Attack stacks (8-turn cooldown).",
+    "EffectFight": "Dropping to 35% HP or below grants a shield of 25% max HP, cleanses negative statuses, and grants Attack stacks (8-turn cooldown).",
+    "Description": "Dropping to 35% HP or below grants a shield of 25% max HP, cleanses negative statuses, and grants Attack stacks (8-turn cooldown)."
+  },
+  "EQUIP_AIO_CRYPTBLOOM": {
+    "Name": "Cryptbloom",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; kills heal all allied heroes for 100.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; kills heal all allied heroes for 100.",
+    "EffectFight": "Gain 2 ability-haste charge each phase; kills heal all allied heroes for 100.",
+    "Description": "Gain 2 ability-haste charge each phase; kills heal all allied heroes for 100."
+  },
+  "EQUIP_AIO_PROFANE_HYDRA": {
+    "Name": "Profane Hydra",
+    "EffectUniversal": "Attacks splash to other enemy heroes near the target for 40% of the damage as physical damage; your damage executes units below 5% HP.",
+    "EffectBattle": "Attacks splash to other enemy heroes near the target for 40% of the damage as physical damage; your damage executes units below 5% HP.",
+    "EffectFight": "Attacks splash to other enemy heroes near the target for 40% of the damage as physical damage; your damage executes units below 5% HP.",
+    "Description": "Attacks splash to other enemy heroes near the target for 40% of the damage as physical damage; your damage executes units below 5% HP."
+  },
+  "EQUIP_AIO_ANATHEMAS_CHAINS": {
+    "Name": "Anathema's Chains",
+    "EffectUniversal": "Each phase mark the highest-Attack enemy hero, slowing it and making it 10% vulnerable for 2 turns; grants +10 physical and magic resistance.",
+    "EffectBattle": "Each phase mark the highest-Attack enemy hero, slowing it and making it 10% vulnerable for 2 turns; grants +10 physical and magic resistance.",
+    "EffectFight": "Each phase mark the highest-Attack enemy hero, slowing it and making it 10% vulnerable for 2 turns; grants +10 physical and magic resistance.",
+    "Description": "Each phase mark the highest-Attack enemy hero, slowing it and making it 10% vulnerable for 2 turns; grants +10 physical and magic resistance."
+  },
+  "EQUIP_AIO_LORD_VAN_DAMMS_PILLAGER": {
+    "Name": "Lord Van Damm's Pillager",
+    "EffectUniversal": "Attacks ignore 25% armor; critical hits grant 10 bonus gold.",
+    "EffectBattle": "Attacks ignore 25% armor; critical hits grant 10 bonus gold.",
+    "EffectFight": "Attacks ignore 25% armor; critical hits grant 10 bonus gold.",
+    "Description": "Attacks ignore 25% armor; critical hits grant 10 bonus gold."
+  },
+  "EQUIP_AIO_ODYNS_VEIL": {
+    "Name": "Odyn's Veil",
+    "EffectUniversal": "Grants +20 magic resistance; taking magic damage grants a shield equal to 25% of it; gain 50 shield each phase.",
+    "EffectBattle": "Grants +20 magic resistance; taking magic damage grants a shield equal to 25% of it; gain 50 shield each phase.",
+    "EffectFight": "Grants +20 magic resistance; taking magic damage grants a shield equal to 25% of it; gain 50 shield each phase.",
+    "Description": "Grants +20 magic resistance; taking magic damage grants a shield equal to 25% of it; gain 50 shield each phase."
+  },
+  "EQUIP_AIO_HEXTECH_SWEEPER": {
+    "Name": "Hextech Sweeper",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase and slow enemy heroes within 2 cells; gain a Hextech Sweep card every 4 phases.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase and slow enemy heroes within 2 cells; gain a Hextech Sweep card every 4 phases.",
+    "EffectFight": "Gain 2 ability-haste charge each phase and slow enemy heroes within 2 cells; gain a Hextech Sweep card every 4 phases.",
+    "Description": "Gain 2 ability-haste charge each phase and slow enemy heroes within 2 cells; gain a Hextech Sweep card every 4 phases."
+  },
+  "EQUIP_AIO_RITE_OF_RUIN": {
+    "Name": "Rite of Ruin",
+    "EffectUniversal": "Damage grants Rite stacks; at 5 stacks consume them to deal magic damage of 120 + 50% Attack to the target and nearby enemy heroes and make them vulnerable.",
+    "EffectBattle": "Damage grants Rite stacks; at 5 stacks consume them to deal magic damage of 120 + 50% Attack to the target and nearby enemy heroes and make them vulnerable.",
+    "EffectFight": "Damage grants Rite stacks; at 5 stacks consume them to deal magic damage of 120 + 50% Attack to the target and nearby enemy heroes and make them vulnerable.",
+    "Description": "Damage grants Rite stacks; at 5 stacks consume them to deal magic damage of 120 + 50% Attack to the target and nearby enemy heroes and make them vulnerable."
+  },
+  "EQUIP_AIO_DEMONIC_EMBRACE": {
+    "Name": "Demonic Embrace",
+    "EffectUniversal": "2% of max HP is converted to Attack; damage burns the target for 3 turns.",
+    "EffectBattle": "2% of max HP is converted to Attack; damage burns the target for 3 turns.",
+    "EffectFight": "2% of max HP is converted to Attack; damage burns the target for 3 turns.",
+    "Description": "2% of max HP is converted to Attack; damage burns the target for 3 turns."
+  },
+  "EQUIP_AIO_HEMOMANCERS_HELM": {
+    "Name": "Hemomancer's Helm",
+    "EffectUniversal": "Healing +15%; damage heals for 12%.",
+    "EffectBattle": "Healing +15%; damage heals for 12%.",
+    "EffectFight": "Healing +15%; damage heals for 12%.",
+    "Description": "Healing +15%; damage heals for 12%."
+  },
+  "EQUIP_AIO_EMPYREAN_PROMISE": {
+    "Name": "Empyrean Promise",
+    "EffectUniversal": "Each phase shield the lowest-HP ally for 80; if they are below 40% HP, also heal them for 120.",
+    "EffectBattle": "Each phase shield the lowest-HP ally for 80; if they are below 40% HP, also heal them for 120.",
+    "EffectFight": "Each phase shield the lowest-HP ally for 80; if they are below 40% HP, also heal them for 120.",
+    "Description": "Each phase shield the lowest-HP ally for 80; if they are below 40% HP, also heal them for 120."
+  },
+  "EQUIP_AIO_REVERBERATION": {
+    "Name": "Reverberation",
+    "EffectUniversal": "Every 3rd non-attack damage echoes for 25% bonus magic damage.",
+    "EffectBattle": "Every 3rd non-attack damage echoes for 25% bonus magic damage.",
+    "EffectFight": "Every 3rd non-attack damage echoes for 25% bonus magic damage.",
+    "Description": "Every 3rd non-attack damage echoes for 25% bonus magic damage."
+  },
+  "EQUIP_AIO_PYROMANCERS_CLOAK": {
+    "Name": "Pyromancer's Cloak",
+    "EffectUniversal": "Grants +15 magic resistance; each phase burn enemy heroes within 2 cells for 3 turns.",
+    "EffectBattle": "Grants +15 magic resistance; each phase burn enemy heroes within 2 cells for 3 turns.",
+    "EffectFight": "Grants +15 magic resistance; each phase burn enemy heroes within 2 cells for 3 turns.",
+    "Description": "Grants +15 magic resistance; each phase burn enemy heroes within 2 cells for 3 turns."
+  },
+  "EQUIP_AIO_DEATHFIRE_GRASP": {
+    "Name": "Deathfire Grasp",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; gain a Deathfire Burst card every 4 phases.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; gain a Deathfire Burst card every 4 phases.",
+    "EffectFight": "Gain 2 ability-haste charge each phase; gain a Deathfire Burst card every 4 phases.",
+    "Description": "Gain 2 ability-haste charge each phase; gain a Deathfire Burst card every 4 phases."
+  },
+  "EQUIP_AIO_SWORD_OF_THE_DIVINE": {
+    "Name": "Sword of the Divine",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus damage equal to 100% Attack.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus damage equal to 100% Attack.",
+    "EffectFight": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus damage equal to 100% Attack.",
+    "Description": "Gain 2 ability-haste charge each phase; every 3rd attack deals bonus damage equal to 100% Attack."
+  },
+  "EQUIP_AIO_MADREDS_BLOODRAZOR": {
+    "Name": "Madred's Bloodrazor",
+    "EffectUniversal": "Gain 2 ability-haste charge each phase; attacks deal bonus magic damage equal to 3% of the target's current HP.",
+    "EffectBattle": "Gain 2 ability-haste charge each phase; attacks deal bonus magic damage equal to 3% of the target's current HP.",
+    "EffectFight": "Gain 2 ability-haste charge each phase; attacks deal bonus magic damage equal to 3% of the target's current HP.",
+    "Description": "Gain 2 ability-haste charge each phase; attacks deal bonus magic damage equal to 3% of the target's current HP."
+  },
+  "EQUIP_AIO_LEVIATHAN": {
+    "Name": "Leviathan",
+    "EffectUniversal": "Kills and assists grant Leviathan stacks (max 10), each +3 Attack, +15 max HP and +2 Armor; death loses half.",
+    "EffectBattle": "Kills and assists grant Leviathan stacks (max 10), each +3 Attack, +15 max HP and +2 Armor; death loses half.",
+    "EffectFight": "Kills and assists grant Leviathan stacks (max 10), each +3 Attack, +15 max HP and +2 Armor; death loses half.",
+    "Description": "Kills and assists grant Leviathan stacks (max 10), each +3 Attack, +15 max HP and +2 Armor; death loses half."
+  },
+  "EQUIP_AIO_ADAPTIVE_HELM": {
+    "Name": "Adaptive Helm",
+    "EffectUniversal": "Taking physical or magic damage grants matching resistance stacks (+5 each, max 6).",
+    "EffectBattle": "Taking physical or magic damage grants matching resistance stacks (+5 each, max 6).",
+    "EffectFight": "Taking physical or magic damage grants matching resistance stacks (+5 each, max 6).",
+    "Description": "Taking physical or magic damage grants matching resistance stacks (+5 each, max 6)."
+  },
+  "EQUIP_AIO_AEGIS_OF_THE_LEGION": {
+    "Name": "Aegis of the Legion",
+    "EffectUniversal": "Grants +10 physical and magic resistance; each phase allied heroes within 2 cells gain armor and resistance stacks for 2 turns.",
+    "EffectBattle": "Grants +10 physical and magic resistance; each phase allied heroes within 2 cells gain armor and resistance stacks for 2 turns.",
+    "EffectFight": "Grants +10 physical and magic resistance; each phase allied heroes within 2 cells gain armor and resistance stacks for 2 turns.",
+    "Description": "Grants +10 physical and magic resistance; each phase allied heroes within 2 cells gain armor and resistance stacks for 2 turns."
+  },
+  "EQUIP_AIO_LUDENS_TEMPEST": {
+    "Name": "Luden's Tempest",
+    "EffectUniversal": "Gain 2 mana and 2 ability-haste charge each phase; non-attack damage, if ready, deals bonus magic damage of 70 + 30% Attack and splashes nearby enemies (3-turn cooldown).",
+    "EffectBattle": "Gain 2 mana and 2 ability-haste charge each phase; non-attack damage, if ready, deals bonus magic damage of 70 + 30% Attack and splashes nearby enemies (3-turn cooldown).",
+    "EffectFight": "Gain 2 mana and 2 ability-haste charge each phase; non-attack damage, if ready, deals bonus magic damage of 70 + 30% Attack and splashes nearby enemies (3-turn cooldown).",
+    "Description": "Gain 2 mana and 2 ability-haste charge each phase; non-attack damage, if ready, deals bonus magic damage of 70 + 30% Attack and splashes nearby enemies (3-turn cooldown)."
+  },
+  "EQUIP_AIO_RADIANT_VIRTUE": {
+    "Name": "Radiant Virtue",
+    "EffectUniversal": "Each phase heal allied heroes within 2 cells for 60 and shield yourself for 60.",
+    "EffectBattle": "Each phase heal allied heroes within 2 cells for 60 and shield yourself for 60.",
+    "EffectFight": "Each phase heal allied heroes within 2 cells for 60 and shield yourself for 60.",
+    "Description": "Each phase heal allied heroes within 2 cells for 60 and shield yourself for 60."
+  },
+  "EQUIP_AIO_HULLBREAKER": {
+    "Name": "Hullbreaker",
+    "EffectUniversal": "Each phase, if no ally is within 2 cells, gain Attack and Armor stacks (max 5); deal 20% bonus damage to non-hero units.",
+    "EffectBattle": "Each phase, if no ally is within 2 cells, gain Attack and Armor stacks (max 5); deal 20% bonus damage to non-hero units.",
+    "EffectFight": "Each phase, if no ally is within 2 cells, gain Attack and Armor stacks (max 5); deal 20% bonus damage to non-hero units.",
+    "Description": "Each phase, if no ally is within 2 cells, gain Attack and Armor stacks (max 5); deal 20% bonus damage to non-hero units."
+  },
+  "EQUIP_AIO_BLADE_OF_THE_RUINED_KING": {
+    "Name": "Blade of the Ruined King",
+    "EffectUniversal": "Attacks deal bonus physical damage equal to 4% of the target's current HP; damage heals for 12%; attacks slow the target (3-turn cooldown).",
+    "EffectBattle": "Attacks deal bonus physical damage equal to 4% of the target's current HP; damage heals for 12%; attacks slow the target (3-turn cooldown).",
+    "EffectFight": "Attacks deal bonus physical damage equal to 4% of the target's current HP; damage heals for 12%; attacks slow the target (3-turn cooldown).",
+    "Description": "Attacks deal bonus physical damage equal to 4% of the target's current HP; damage heals for 12%; attacks slow the target (3-turn cooldown)."
+  },
+  "EQUIP_AIO_FORCE_OF_NATURE": {
+    "Name": "Force of Nature",
+    "EffectUniversal": "Grants +15 magic resistance; taking magic damage grants Nature stacks (max 5), each +3 magic resistance; each phase gain 2 move-speed charge and heal 30.",
+    "EffectBattle": "Grants +15 magic resistance; taking magic damage grants Nature stacks (max 5), each +3 magic resistance; each phase gain 2 move-speed charge and heal 30.",
+    "EffectFight": "Grants +15 magic resistance; taking magic damage grants Nature stacks (max 5), each +3 magic resistance; each phase gain 2 move-speed charge and heal 30.",
+    "Description": "Grants +15 magic resistance; taking magic damage grants Nature stacks (max 5), each +3 magic resistance; each phase gain 2 move-speed charge and heal 30."
+  },
+  "EQUIP_AIO_EXCLUSIVE_SHUANGJIN": {
+    "Name": "Frostember Heart",
+    "EffectUniversal": "Shuangjin only. +20 Attack, +400 HP, +15 Armor. Gain 60 shield each phase; taking damage grants Ironhide; kills restore 10% max HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ESSA": {
+    "Name": "Blade of Sin",
+    "EffectUniversal": "Essa only. +55 Attack, +150 HP, +10% crit chance. Every 4th damage instance deals bonus physical damage of 60 + 40% Attack; kills restore 8% max HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_APHELIOS": {
+    "Name": "Moonlight Arsenal",
+    "EffectUniversal": "Aphelios only. +45 Attack, +100 HP, +15% crit chance. Gain 2 ability-haste charge each phase; every 3rd attack deals bonus magic damage of 50 + 30% Attack.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_YONE": {
+    "Name": "Twin Blades",
+    "EffectUniversal": "Yone only. +50 Attack, +150 HP, +5 Armor, +10% crit chance. Damage heals for 6% of it; every 3rd damage instance makes the target vulnerable.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_AHRI": {
+    "Name": "Spirit Orb",
+    "EffectUniversal": "Ahri only. +55 Attack, +150 HP. Gain 2 mana and 2 ability-haste charge each phase; non-attack damage heals for 12% of it and slows the target (3-turn cooldown).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_PYKE": {
+    "Name": "Drowned Hook",
+    "EffectUniversal": "Pyke only. +55 Attack, +100 HP, +10% crit chance. Attacks ignore 25% armor; your damage executes units below 12% HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KINDRED": {
+    "Name": "Twin Marks",
+    "EffectUniversal": "Kindred only. +45 Attack, +150 HP, +5 Armor, +10% crit chance. Each phase mark the highest-Attack enemy hero and make it vulnerable; kills and assists grant Battle Fury.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_JHIN": {
+    "Name": "The Fourth Act",
+    "EffectUniversal": "Jhin only. +50 Attack, +100 HP, +20% crit chance. Every 4th attack deals bonus physical damage equal to 100% Attack.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_CAMILLE": {
+    "Name": "Precision Legblades",
+    "EffectUniversal": "Camille only. +50 Attack, +200 HP, +5 Armor. Every 2nd attack deals bonus physical damage of 50 + 30% Attack and slows the target.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KAYN": {
+    "Name": "Darkin Scythe",
+    "EffectUniversal": "Kayn only. +50 Attack, +250 HP, +5 Armor. Damage heals for 10% of it; each phase, if below 50% HP, gain 120 shield (6-turn cooldown).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_THRESH": {
+    "Name": "Soul Lantern",
+    "EffectUniversal": "Thresh only. +15 Attack, +350 HP, +10 Armor. Each phase shield the lowest-HP ally for 70; healing or shielding an ally grants them Ironhide.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ZED": {
+    "Name": "Shadow Dagger",
+    "EffectUniversal": "Zed only. +60 Attack, +80 HP, +10% crit chance. Damage makes the target vulnerable and deals 40 bonus magic damage (2-turn cooldown).",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_EVELYNN": {
+    "Name": "Shade Claws",
+    "EffectUniversal": "Evelynn only. +55 Attack, +120 HP. Gain 2 move-speed charge each phase; deal 12% bonus magic damage to targets below 40% HP.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_ANIVIA": {
+    "Name": "Glacial Heart",
+    "EffectUniversal": "Anivia only. +45 Attack, +300 HP, +10 Armor. Gain 80 shield each phase; attackers are slowed.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_QIYANA": {
+    "Name": "Elemental Ring",
+    "EffectUniversal": "Qiyana only. +55 Attack, +120 HP. Every 3rd damage instance slows and makes the target vulnerable, dealing bonus magic damage of 60 + 30% Attack.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_VIEGO": {
+    "Name": "Ruined Crown",
+    "EffectUniversal": "Viego only. +50 Attack, +200 HP, +5 Armor. Damage heals for 8% of it; kills restore 15% max HP and grant 2 Battle Fury.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_KAISA": {
+    "Name": "Void Carapace",
+    "EffectUniversal": "Kai'Sa only. +45 Attack, +150 HP, +5 Armor, +10% crit chance. Every 3rd attack deals bonus magic damage of 70 + 30% Attack and grants 50 shield.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  },
+  "EQUIP_AIO_EXCLUSIVE_JANNA": {
+    "Name": "Storm Staff",
+    "EffectUniversal": "Janna only. +20 Attack, +300 HP, +5 Armor. Each phase shield the lowest-HP ally for 60 and gain 2 ability-haste charge; healing or shielding an ally grants them Tailwind.",
+    "EffectBattle": "",
+    "EffectFight": "",
+    "Description": ""
+  }
+}

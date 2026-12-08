@@ -1,0 +1,13 @@
+{
+  "author": "Li (personal build)",
+  "dependency": [],
+  "dllPaths": [
+    "GodfatherAio\\GodfatherAio.dll"
+  ],
+  "name": "Godfather AIO",
+  "name_localization": {
+    "Chinese": "Godfather AIO",
+    "English": "Godfather AIO"
+  },
+  "version": "0.8.0-phase8"
+}

@@ -1,0 +1,542 @@
+{
+  "AIO_MASTERY_AHRI_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "宝珠双生",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_AHRI_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "灵魄锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_AHRI_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "魅惑先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_AHRI_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "九尾体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_AHRI_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "突袭本能",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_AHRI_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "灵狐成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ANIVIA_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "闪耀连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ANIVIA_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "寒冰锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ANIVIA_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "冰墙先行",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ANIVIA_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "凤凰体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ANIVIA_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "风暴提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ANIVIA_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "涅槃成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_APHELIOS_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "轮转连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_APHELIOS_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "月光锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_APHELIOS_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "切换先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_APHELIOS_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "皎月体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_APHELIOS_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "夜凝提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_APHELIOS_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "武器成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_CAMILLE_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "礼仪连段",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_CAMILLE_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "海克斯强化",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_CAMILLE_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "横扫先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_CAMILLE_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "钢影体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_CAMILLE_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "通牒提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_CAMILLE_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "完美猎手",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ESSA_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "罪锋连斩",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ESSA_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "厄刃锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ESSA_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "连斩先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ESSA_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "罪业体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ESSA_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "大赦提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ESSA_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "罪业成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_EVELYNN_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "尖刺连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_EVELYNN_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "恶魔锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_EVELYNN_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "引诱先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_EVELYNN_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "魅魔体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_EVELYNN_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "抚慰提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_EVELYNN_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "痛苦成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JANNA_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "顺风常驻",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JANNA_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "风语者",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JANNA_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "飓风预备",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JANNA_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "云端体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JANNA_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "季风之心",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JANNA_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "风之化身",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JHIN_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "手雷双生",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JHIN_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "艺术家",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_JHIN_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "华彩先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JHIN_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "舞台体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_JHIN_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "谢幕提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_JHIN_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "完美成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAISA_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "暴雨连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAISA_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "虚空锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAISA_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "索敌先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAISA_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "猎手体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAISA_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "本能提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAISA_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "进化成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAYN_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "巨镰连舞",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAYN_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "暗裔利刃",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KAYN_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "纵贯先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAYN_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "双魂体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KAYN_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "裂舍先行",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KAYN_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "形态成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KINDRED_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "箭舞连绵",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KINDRED_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "猎手本能",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_KINDRED_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "狼灵先行",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KINDRED_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "双生体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_KINDRED_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "生息常驻",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_KINDRED_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "印记成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_PYKE_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "尖钉连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_PYKE_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "血港利刃",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_PYKE_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "潜行先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_PYKE_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "深海体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_PYKE_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "斩杀名单",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_PYKE_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "溺亡者成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_QIYANA_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "元素连怒",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_QIYANA_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "以绪塔尔利刃",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_QIYANA_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "塑令先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_QIYANA_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "女皇体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_QIYANA_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "绝景提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_QIYANA_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "元素成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_SHUANGJIN_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "霜刃连斩",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_SHUANGJIN_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "烬火利刃",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_SHUANGJIN_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "守盾先行",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_SHUANGJIN_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "霜甲体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_SHUANGJIN_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "变身提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_SHUANGJIN_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "霜烬成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_THRESH_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "判决连锁",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_THRESH_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "灵魂锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_THRESH_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "魂灯先行",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_THRESH_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "典狱体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_THRESH_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "监牢提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_THRESH_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "灵魂收藏",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_VIEGO_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "王剑连斩",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_VIEGO_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "破败锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_VIEGO_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "幽咽先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_VIEGO_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "亡君体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_VIEGO_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "痛贯提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_VIEGO_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "夺魂成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_YONE_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "错玉连切",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_YONE_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "双剑锐利",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_YONE_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "凛神先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_YONE_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "浪人体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_YONE_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "绝念提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_YONE_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "灵体成长",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ZED_M3A": {
+    "Description": "开局额外获得1张该英雄的Q技能牌。",
+    "Name": "诸刃连发",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ZED_M3B": {
+    "Description": "攻击力+8。",
+    "Name": "影流利刃",
+    "Type": "M3"
+  },
+  "AIO_MASTERY_ZED_M5A": {
+    "Description": "开局额外获得1张该英雄的W技能牌。",
+    "Name": "分身先手",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ZED_M5B": {
+    "Description": "最大生命+150，护甲+5。",
+    "Name": "影流体魄",
+    "Type": "M5"
+  },
+  "AIO_MASTERY_ZED_M7A": {
+    "Description": "开局额外获得1张该英雄的R技能牌（无需等待6级）。",
+    "Name": "杀阵提前",
+    "Type": "M7"
+  },
+  "AIO_MASTERY_ZED_M7B": {
+    "Description": "每英雄等级攻击力+2、最大生命+15。",
+    "Name": "禁奥义成长",
+    "Type": "M7"
+  }
+}

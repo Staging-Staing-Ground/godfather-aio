@@ -1,0 +1,282 @@
+{
+ "AIO_ABILITY_AHRI_CHARM": {
+  "Description": "魅惑一名敌人并打开短暂的开战窗口，命中时积攒一层灵魄充能。",
+  "Name": "魅惑"
+ },
+ "AIO_ABILITY_AHRI_SPIRIT_CHARGES": {
+  "Description": "宝珠或魅惑命中时积攒灵魄充能（上限3层），消耗充能可突进追击。",
+  "Name": "灵魄充能"
+ },
+ "AIO_ABILITY_AHRI_SPIRIT_RUSH": {
+  "Description": "消耗灵魄充能连续突进，追击残血目标；充能越多追击伤害越高。",
+  "Name": "灵魄突袭"
+ },
+ "AIO_ABILITY_ANIVIA_GLACIAL_STORM": {
+  "Description": "召唤极寒风暴持续消耗并冰冻敌人，被冰冻的目标受到霜寒刺骨的额外伤害。",
+  "Name": "极寒风暴"
+ },
+ "AIO_ABILITY_ANIVIA_ICE_WALL": {
+  "Description": "竖起冰墙分割战场，阻断敌方走位与支援路线。",
+  "Name": "冰墙"
+ },
+ "AIO_ABILITY_ANIVIA_REBIRTH": {
+  "Description": "受到致命伤害时化为冰蛋，冰蛋存活两回合后以半血涅槃重生；冰蛋被击碎则进入长冷却。",
+  "Name": "涅槃重生"
+ },
+ "AIO_ABILITY_APHELIOS_CHAKRAMS": {
+  "Description": "白刀折镜攻击时积累飞轮，飞轮越多额外伤害越高。",
+  "Name": "飞轮"
+ },
+ "AIO_ABILITY_APHELIOS_MOONFALL": {
+  "Description": "向前发射月光并以当前主武器引爆命中的所有敌人。",
+  "Name": "清辉夜凝"
+ },
+ "AIO_ABILITY_APHELIOS_WEAPON_ROTATION": {
+  "Description": "五种武器按固定顺序轮转，主副武器共享弹药，弹药耗尽时自动换枪。",
+  "Name": "武器轮转"
+ },
+ "AIO_ABILITY_CAMILLE_HOOKSHOT_PURSUIT": {
+  "Description": "钩索突进贴近目标，持续追击被锁定的核心。",
+  "Name": "钩索追击"
+ },
+ "AIO_ABILITY_CAMILLE_TWO_KICKS": {
+  "Description": "第一踢为物理伤害并打开短暂窗口，窗口内的第二踢将部分伤害转化为真实伤害。",
+  "Name": "精准双踢"
+ },
+ "AIO_ABILITY_CAMILLE_ULTIMATUM": {
+  "Description": "划定决斗区域锁住一名敌人，区域内对该目标增伤，孤立目标承受更高增伤。",
+  "Name": "决斗通牒"
+ },
+ "AIO_ABILITY_ESSA_ABSOLUTION": {
+  "Description": "罪业叠满十二层后释放大赦：消耗全部罪业，延长交战并获得伤害与续航加成；期间参与击杀可进一步延长大赦（有上限）。",
+  "Name": "大赦"
+ },
+ "AIO_ABILITY_ESSA_BLADE_OF_SIN": {
+  "Description": "剑锋命中积累罪业，暴击额外积累一层；罪业上限十二层。",
+  "Name": "罪业之锋"
+ },
+ "AIO_ABILITY_ESSA_CALAMITY_FLURRY": {
+  "Description": "厄刃连斩快速积累罪业，有冷却时间。",
+  "Name": "厄刃连斩"
+ },
+ "AIO_ABILITY_EVELYNN_ALLURE": {
+  "Description": "对目标施加引诱，蓄力完成后魅惑目标，蓄力期间目标可选择撤退。",
+  "Name": "欲望引诱"
+ },
+ "AIO_ABILITY_EVELYNN_FINISHER": {
+  "Description": "现身处理残血目标，目标生命越低终结伤害越高，随后重新潜入阴影。",
+  "Name": "终结现身"
+ },
+ "AIO_ABILITY_EVELYNN_STEALTH": {
+  "Description": "仅打野：地图上保持隐身引诱对手，侦查灯可将其照出并暴露数回合。",
+  "Name": "暗影潜行"
+ },
+ "AIO_ABILITY_JANNA_TAILWIND": {
+  "Description": "顺风绑定一名队友并立即降低其技能牌费用，风系技能保护友军。",
+  "Name": "顺风"
+ },
+ "AIO_ABILITY_JHIN_CURTAIN_CALL": {
+  "Description": "架起长枪射出四发子弹，最后一发可暴击并完成收割。",
+  "Name": "完美谢幕"
+ },
+ "AIO_ABILITY_JHIN_FOUR_SHOTS": {
+  "Description": "每轮四发子弹，第四发必定暴击并按目标已损失生命增伤，随后装弹；暴击属性转化为攻击力。",
+  "Name": "四发子弹"
+ },
+ "AIO_ABILITY_JHIN_GRENADE": {
+  "Description": "投出手雷在敌人之间弹跳，每次弹跳伤害递增。",
+  "Name": "弹跳手雷"
+ },
+ "AIO_ABILITY_KAISA_KILLER_INSTINCT": {
+  "Description": "突进到被电浆标记的敌人身边并获得护盾，贴身完成收割。",
+  "Name": "猎手本能"
+ },
+ "AIO_ABILITY_KAISA_PLASMA": {
+  "Description": "攻击为目标叠加电浆（上限5层），叠满后引爆并按目标已损失生命增伤。",
+  "Name": "电浆"
+ },
+ "AIO_ABILITY_KAISA_VOID_SEEKER": {
+  "Description": "远程发射虚空索敌，命中时一次叠加两层电浆。",
+  "Name": "虚空索敌"
+ },
+ "AIO_ABILITY_KAYN_FORM_CHOICE": {
+  "Description": "与近战交手积累暗裔进度，与远程交手积累影流进度。总进度达100时较高一侧立即解锁并获得变身卡；另一侧需再积累50点自身进度或等待10个阶段后解锁。打出暗裔/影流卡完成变身。",
+  "Name": "形态抉择"
+ },
+ "AIO_ABILITY_KAYN_REAPING_SLASH": {
+  "Description": "挥镰横扫并突进，暗裔形态下按造成伤害回复生命。",
+  "Name": "收割横扫"
+ },
+ "AIO_ABILITY_KAYN_SHADOW_STEP": {
+  "Description": "穿墙潜行绕后，影流形态下现身首击附带爆发增伤。",
+  "Name": "影步潜行"
+ },
+ "AIO_ABILITY_KINDRED_ARROWS": {
+  "Description": "跃动射出三支箭矢，分别触发攻击特效。",
+  "Name": "三箭跃动"
+ },
+ "AIO_ABILITY_KINDRED_LAMBS_RESPITE": {
+  "Description": "羊灵生息：区域内友军生命不会降至下限以下，结束时获得治疗。",
+  "Name": "羊灵生息"
+ },
+ "AIO_ABILITY_KINDRED_MARKS": {
+  "Description": "狩猎标记猎物或入侵野区积累印记，每层印记提高攻击收益。",
+  "Name": "千珏之印"
+ },
+ "AIO_ABILITY_PYKE_DEATH_FROM_BELOW": {
+  "Description": "跃起处决斩杀线以下的敌人，并与队友分享战利品；成功处决可再次释放。",
+  "Name": "涌泉之恨"
+ },
+ "AIO_ABILITY_PYKE_EXECUTE_LINE": {
+  "Description": "穿甲抬高斩杀线：目标生命低于斩杀线时可被处决，处决后可连续释放。",
+  "Name": "斩杀线"
+ },
+ "AIO_ABILITY_PYKE_HOOK": {
+  "Description": "出钩把后排敌人拖入险境，随后追击眩晕。",
+  "Name": "透骨尖钉"
+ },
+ "AIO_ABILITY_QIYANA_ELEMENTAL_ENCHANT": {
+  "Description": "从河流、草丛或岩石地形中汲取元素附魔武器，切换地形即可更换附魔。",
+  "Name": "元素附魔"
+ },
+ "AIO_ABILITY_QIYANA_SUPREME_DISPLAY": {
+  "Description": "释放冲击波封锁一片地形区域，区域内的敌人被眩晕并受到爆发伤害。",
+  "Name": "惊才绝景"
+ },
+ "AIO_ABILITY_QIYANA_TERRAIN_BLADE": {
+  "Description": "挥出附魔之刃：河流禁锢、草丛隐身、岩石对残血目标增伤，挥击后消耗附魔。",
+  "Name": "地形之刃"
+ },
+ "AIO_ABILITY_SHUANGJIN_EMBERGUARD_AEGIS": {
+  "Description": "霜形态下为一名队友套上随护甲成长提高的护盾，承担坦克守护职责。",
+  "Name": "守烬之盾"
+ },
+ "AIO_ABILITY_SHUANGJIN_FROSTPLATE_GROWTH": {
+  "Description": "护甲随交战永久成长（有上限），成长同时提高霜形态的守护与烬形态的爆发。",
+  "Name": "霜甲生长"
+ },
+ "AIO_ABILITY_SHUANGJIN_FROST_EMBER_TRANSFORM": {
+  "Description": "变身为烬形态数回合，获得随护甲成长提高的爆发加成；结束后进入冷却，期间无法守护队友。",
+  "Name": "霜烬变身"
+ },
+ "AIO_ABILITY_THRESH_HOOK": {
+  "Description": "出钩命中开战，并可把一名队友拉入战场跟进。",
+  "Name": "夺命钩锁"
+ },
+ "AIO_ABILITY_THRESH_LANTERN": {
+  "Description": "抛出引魂灯救援队友，为其提供护盾并拉回安全位置。",
+  "Name": "引魂之灯"
+ },
+ "AIO_ABILITY_THRESH_SOULS": {
+  "Description": "收集阵亡单位的灵魂成长防御，灵魂越多收益递减。",
+  "Name": "灵魂收集"
+ },
+ "AIO_ABILITY_VIEGO_HEARTBREAKER": {
+  "Description": "跃起重斩目标区域，按目标已损失生命增伤；此斩击永不暴击。",
+  "Name": "痛贯天灵"
+ },
+ "AIO_ABILITY_VIEGO_SEVEN_SWORDS": {
+  "Description": "每拾取一个灵魂便切换到七把剑中的下一把，剑势不断轮转。",
+  "Name": "七剑轮转"
+ },
+ "AIO_ABILITY_VIEGO_SOUL_CLAIM": {
+  "Description": "拾取阵亡者的灵魂，刷新核心斩击并叠加攻击力。",
+  "Name": "灵魂拾取"
+ },
+ "AIO_ABILITY_YONE_FATE_SEALED": {
+  "Description": "突进斩击一条直线上的敌人并将其击飞聚拢。",
+  "Name": "封尘绝念"
+ },
+ "AIO_ABILITY_YONE_SPIRIT_FORM": {
+  "Description": "灵体出窍数回合，期间记录造成的伤害，回归本体时以真实伤害结算。",
+  "Name": "灵体出窍"
+ },
+ "AIO_ABILITY_YONE_STEEL": {
+  "Description": "双刀混伤，剑势叠满两层后可释放旋风突进开战；剑势与旋风均可暴击。",
+  "Name": "剑势"
+ },
+ "AIO_ABILITY_ZED_DEATH_MARK": {
+  "Description": "给目标打上印记，记录窗口内造成的伤害，印记引爆时按记录伤害追加结算。",
+  "Name": "死亡印记"
+ },
+ "AIO_ABILITY_ZED_SHADOWS": {
+  "Description": "布置影分身（上限2个），影分身会重复他的攻击造成额外伤害。",
+  "Name": "影分身"
+ },
+ "AIO_ABILITY_ZED_SHADOW_SWAP": {
+  "Description": "与影分身互换位置，突进收割或脱离险境。",
+  "Name": "影位互换"
+ },
+ "AIO_HERO_AHRI": {
+  "Description": "宝珠消耗、魅惑开战，灵魄充能支持连续追击。",
+  "Name": "阿狸"
+ },
+ "AIO_HERO_ANIVIA": {
+  "Description": "冰墙分割战场、风暴消耗，化蛋后等待涅槃重生。",
+  "Name": "艾尼维亚"
+ },
+ "AIO_HERO_APHELIOS": {
+  "Description": "五种武器轮转，刀组共享弹药，白刀积累飞轮。",
+  "Name": "厄斐琉斯"
+ },
+ "AIO_HERO_CAMILLE": {
+  "Description": "物理一踢与真实二踢，锁定孤立核心持续追击。",
+  "Name": "卡蜜尔"
+ },
+ "AIO_HERO_ESSA": {
+  "Description": "剑锋积累罪业，叠满后释放大赦并延长交战。",
+  "Name": "厄萨"
+ },
+ "AIO_HERO_EVELYNN": {
+  "Description": "仅打野，地图隐身引诱后现身处理残血；侦查灯为反制手段。",
+  "Name": "伊芙琳"
+ },
+ "AIO_HERO_JANNA": {
+  "Description": "顺风绑定一名队友并立即降低其技能牌费用，风系技能保护友军。",
+  "Name": "迦娜"
+ },
+ "AIO_HERO_JHIN": {
+  "Description": "暴击属性转化为攻击力，手雷弹跳，第四发完成收割。",
+  "Name": "烬"
+ },
+ "AIO_HERO_KAISA": {
+  "Description": "电浆叠层、虚空索敌，猎手本能突进收割。",
+  "Name": "卡莎"
+ },
+ "AIO_HERO_KAYN": {
+  "Description": "常规、暗裔、影流三形态，通过交战积累进度并以变身卡选择续航或爆发。",
+  "Name": "凯隐"
+ },
+ "AIO_HERO_KINDRED": {
+  "Description": "标记猎物与入侵野区积累印记，羊灵生息争取反击时间。",
+  "Name": "千珏"
+ },
+ "AIO_HERO_PYKE": {
+  "Description": "钩取后排、追击眩晕，以穿甲抬高斩杀线。",
+  "Name": "派克"
+ },
+ "AIO_HERO_QIYANA": {
+  "Description": "元素连招与地形切换，大招封锁地形区域。",
+  "Name": "奇亚娜"
+ },
+ "AIO_HERO_SHUANGJIN": {
+  "Description": "坦克守护与刺客爆发之间切换，护甲成长提高变身收益。",
+  "Name": "霜烬"
+ },
+ "AIO_HERO_THRESH": {
+  "Description": "钩中开战并拉入队友，收集灵魂成长，引魂救援队友。",
+  "Name": "锤石"
+ },
+ "AIO_HERO_VIEGO": {
+  "Description": "拾取灵魂切换七把剑，并刷新核心斩击。",
+  "Name": "佛耶戈"
+ },
+ "AIO_HERO_YONE": {
+  "Description": "先蓄剑势再突进开战，双刀混伤，回归时结算真实伤害。",
+  "Name": "永恩"
+ },
+ "AIO_HERO_ZED": {
+  "Description": "布置影分身，记录伤害并引爆印记。",
+  "Name": "劫"
+ }
+}

@@ -1,0 +1,518 @@
+{
+  "CARD_AIO_DEATHFIRE": {
+    "Description": "对生命比例最低的敌方英雄造成150+70%攻击力的魔法伤害并使其易伤。",
+    "Name": "冥火爆发"
+  },
+  "CARD_AIO_EVERFROST": {
+    "Description": "对所有敌方英雄造成80+40%攻击力的魔法伤害并减速，持续2回合。",
+    "Name": "永霜"
+  },
+  "CARD_AIO_GALEFORCE": {
+    "Description": "向前移动1格，并对最近的敌方英雄造成100+50%攻击力伤害。",
+    "Name": "狂风突进"
+  },
+  "CARD_AIO_GARGOYLE": {
+    "Description": "获得150点护盾，附近每名敌方英雄再提供75点护盾，并获得护甲与抗性层数。",
+    "Name": "石像鬼壁垒"
+  },
+  "CARD_AIO_HERO_AHRI_E": {
+    "CardName": "妖异狐火",
+    "Description": "对所有敌方英雄造成90+45%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_Q": {
+    "CardName": "欺诈宝珠",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_R": {
+    "CardName": "灵魄突袭",
+    "Description": "向前移动1格，对生命比例最低的敌方英雄造成160+70%攻击力的魔法伤害，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_AHRI_W": {
+    "CardName": "魅惑",
+    "Description": "对攻击力最高的敌方英雄造成80+40%攻击力的魔法伤害，并使其易伤（+5%承伤/层，2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_E": {
+    "CardName": "霜寒刺骨",
+    "Description": "对生命比例最低的敌方英雄造成140+70%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_Q": {
+    "CardName": "寒冰闪耀",
+    "Description": "对所有敌方英雄造成80+40%攻击力的魔法伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_R": {
+    "CardName": "冰川风暴",
+    "Description": "对所有敌方英雄造成130+55%攻击力的魔法伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ANIVIA_W": {
+    "CardName": "冰墙",
+    "Description": "为所有友方英雄提供140+30%攻击力的护盾。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_E": {
+    "CardName": "武器精通",
+    "Description": "对所有敌方英雄造成90+45%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_Q": {
+    "CardName": "武器轮转",
+    "Description": "对生命比例最低的敌方英雄造成110+55%攻击力的物理伤害，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_R": {
+    "CardName": "清辉夜凝",
+    "Description": "对所有敌方英雄造成150+65%攻击力的物理伤害，并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_APHELIOS_W": {
+    "CardName": "武器切换",
+    "Description": "获得100+25%攻击力的护盾与5层移速充能，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_E": {
+    "CardName": "钩索",
+    "Description": "向前移动1格，对攻击力最高的敌方英雄造成110+55%攻击力的物理伤害，并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_Q": {
+    "CardName": "精准礼仪",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_R": {
+    "CardName": "海克斯最后通牒",
+    "Description": "对攻击力最高的敌方英雄造成180+80%攻击力的物理伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_CAMILLE_W": {
+    "CardName": "战术横扫",
+    "Description": "对所有敌方英雄造成80+40%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_E": {
+    "CardName": "罪业汲取",
+    "Description": "回复150+40%攻击力的生命，并获得5层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_Q": {
+    "CardName": "罪业之锋",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_R": {
+    "CardName": "大赦",
+    "Description": "对生命比例最低的敌方英雄造成195+85%攻击力的物理伤害；若其生命不高于15%，直接斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ESSA_W": {
+    "CardName": "厄刃连斩",
+    "Description": "对所有敌方英雄造成85+40%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_E": {
+    "CardName": "鞭笞",
+    "Description": "向前移动1格，对生命比例最低的敌方英雄造成120+60%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_Q": {
+    "CardName": "憎恨之刺",
+    "Description": "对生命比例最低的敌方英雄造成110+55%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_R": {
+    "CardName": "最终抚慰",
+    "Description": "对所有敌方英雄造成150+65%攻击力的魔法伤害；生命不高于20%的敌方英雄将被斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_EVELYNN_W": {
+    "CardName": "引诱",
+    "Description": "对攻击力最高的敌方英雄造成80+40%攻击力的魔法伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_E": {
+    "CardName": "风暴之眼",
+    "Description": "为所有友方英雄提供180+35%攻击力的护盾。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_Q": {
+    "CardName": "顺风护佑",
+    "Description": "为生命比例最低的友方英雄提供160+40%攻击力的护盾，并使其获得5层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_R": {
+    "CardName": "复苏季风",
+    "Description": "为所有友方英雄回复260+50%攻击力的生命，并减速所有敌方英雄，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JANNA_W": {
+    "CardName": "呼啸飓风",
+    "Description": "对所有敌方英雄造成70+30%攻击力的魔法伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_E": {
+    "CardName": "万众倾倒",
+    "Description": "对所有敌方英雄造成80+40%攻击力的魔法伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_Q": {
+    "CardName": "曼舞手雷",
+    "Description": "对所有敌方英雄造成85+45%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_R": {
+    "CardName": "完美谢幕",
+    "Description": "对生命比例最低的敌方英雄造成220+100%攻击力的物理伤害；若其生命不高于15%，直接斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_JHIN_W": {
+    "CardName": "致命华彩",
+    "Description": "对攻击力最高的敌方英雄造成120+60%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_E": {
+    "CardName": "极限超载",
+    "Description": "向前移动1格，获得130+30%攻击力的护盾与10层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_Q": {
+    "CardName": "艾卡西亚暴雨",
+    "Description": "对所有敌方英雄造成85+45%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_R": {
+    "CardName": "猎手本能",
+    "Description": "向前移动1格，对生命比例最低的敌方英雄造成170+75%攻击力的物理伤害，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAISA_W": {
+    "CardName": "虚空索敌",
+    "Description": "对攻击力最高的敌方英雄造成120+60%攻击力的魔法伤害，并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_E": {
+    "CardName": "掠影步",
+    "Description": "向前移动1格，获得140+30%攻击力的护盾与10层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_Q": {
+    "CardName": "巨镰横扫",
+    "Description": "对所有敌方英雄造成90+45%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_R": {
+    "CardName": "裂舍影",
+    "Description": "对生命比例最低的敌方英雄造成190+85%攻击力的物理伤害；若其生命不高于15%，直接斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KAYN_W": {
+    "CardName": "利刃纵贯",
+    "Description": "对攻击力最高的敌方英雄造成110+55%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_E": {
+    "CardName": "横生惧意",
+    "Description": "对攻击力最高的敌方英雄造成110+50%攻击力的物理伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_Q": {
+    "CardName": "乱箭之舞",
+    "Description": "向前移动1格，对生命比例最低的敌方英雄造成100+50%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_R": {
+    "CardName": "羊灵生息",
+    "Description": "为所有友方英雄回复200+40%攻击力的生命并提供200+40%攻击力的护盾。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_KINDRED_W": {
+    "CardName": "狼灵狂热",
+    "Description": "对所有敌方英雄造成80+40%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_E": {
+    "CardName": "魅影浪洄",
+    "Description": "对所有敌方英雄造成90+45%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_Q": {
+    "CardName": "透骨尖钉",
+    "Description": "对攻击力最高的敌方英雄造成110+55%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_R": {
+    "CardName": "涌泉之恨",
+    "Description": "对生命比例最低的敌方英雄造成180+80%攻击力的物理伤害；若其生命不高于20%，直接斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_PYKE_W": {
+    "CardName": "幽潭潜行",
+    "Description": "向前移动1格，获得140+30%攻击力的护盾与10层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_E": {
+    "CardName": "天纵之勇",
+    "Description": "向前移动1格，对攻击力最高的敌方英雄造成110+55%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_Q": {
+    "CardName": "元素之怒",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_R": {
+    "CardName": "惊才绝景",
+    "Description": "对所有敌方英雄造成150+65%攻击力的物理伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_QIYANA_W": {
+    "CardName": "方圆塑令",
+    "Description": "向前移动1格，获得10层移速充能，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_E": {
+    "CardName": "烬火横扫",
+    "Description": "对所有敌方英雄造成55+25%攻击力的物理伤害与35+20%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_Q": {
+    "CardName": "霜刃斩",
+    "Description": "对生命比例最低的敌方英雄造成115+55%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_R": {
+    "CardName": "霜烬变身",
+    "Description": "化身烬形态，对攻击力最高的敌方英雄造成120+50%攻击力的物理伤害与70+35%攻击力的魔法伤害，并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_SHUANGJIN_W": {
+    "CardName": "守烬之盾",
+    "Description": "为生命比例最低的友方英雄提供170+40%攻击力的护盾，并使其获得5层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_E": {
+    "CardName": "厄运钟摆",
+    "Description": "对所有敌方英雄造成70+35%攻击力的魔法伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_Q": {
+    "CardName": "死亡判决",
+    "Description": "对攻击力最高的敌方英雄造成90+45%攻击力的魔法伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_R": {
+    "CardName": "幽冥监牢",
+    "Description": "对所有敌方英雄造成140+60%攻击力的魔法伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_THRESH_W": {
+    "CardName": "魂引之灯",
+    "Description": "为生命比例最低的友方英雄提供180+40%攻击力的护盾，并使其获得5层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_E": {
+    "CardName": "茫茫焦土",
+    "Description": "向前移动1格，获得120+30%攻击力的护盾与10层移速充能。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_Q": {
+    "CardName": "破败王剑",
+    "Description": "对生命比例最低的敌方英雄造成115+55%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_R": {
+    "CardName": "痛贯天灵",
+    "Description": "对生命比例最低的敌方英雄造成190+85%攻击力的物理伤害；若其生命不高于15%，直接斩杀。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_VIEGO_W": {
+    "CardName": "千载幽咽",
+    "Description": "对攻击力最高的敌方英雄造成100+50%攻击力的魔法伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_E": {
+    "CardName": "破障之锋",
+    "Description": "向前移动1格，对攻击力最高的敌方英雄造成110+55%攻击力的魔法伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_Q": {
+    "CardName": "错玉切",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_R": {
+    "CardName": "封尘绝念",
+    "Description": "对所有敌方英雄造成160+70%攻击力的物理伤害，减速并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_YONE_W": {
+    "CardName": "凛神斩",
+    "Description": "对所有敌方英雄造成85+40%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_E": {
+    "CardName": "影奥义·鬼斩",
+    "Description": "对所有敌方英雄造成90+45%攻击力的物理伤害并减速，持续2回合。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_Q": {
+    "CardName": "影奥义·诸刃",
+    "Description": "对生命比例最低的敌方英雄造成120+60%攻击力的物理伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_R": {
+    "CardName": "禁奥义·瞬狱影杀阵",
+    "Description": "对攻击力最高的敌方英雄造成200+90%攻击力的物理伤害，并使其易伤（2层）。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HERO_ZED_W": {
+    "CardName": "影奥义·分身",
+    "Description": "向前移动1格，获得10层移速充能，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_HEXTECH_SWEEPER": {
+    "Description": "驱散所有敌方英雄的正面状态，对其造成60+30%攻击力的魔法伤害并减速。",
+    "Name": "海克斯清扫"
+  },
+  "CARD_AIO_KNIGHTS_VOW": {
+    "CardName": "骑士守护",
+    "Description": "为生命比例最低的友方英雄提供300+20×英雄等级的护盾，并回复其一半数值的生命。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_LOCKET": {
+    "CardName": "烈阳护盾",
+    "Description": "为所有友方英雄提供200+15×英雄等级的护盾。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_MIKAELS": {
+    "Description": "净化生命比例最低的友方英雄的负面状态，并治疗其250+20×英雄等级点生命。",
+    "Name": "米凯尔净化"
+  },
+  "CARD_AIO_PROWLERS": {
+    "Description": "向前移动1格，对最近的敌方英雄造成120+60%攻击力伤害并减速。",
+    "Name": "暗行突袭"
+  },
+  "CARD_AIO_RECON_LAMP": {
+    "Description": "费用1。伊芙琳在场时每15个地图回合发放给对方队伍；使用后使伊芙琳显形8回合（易伤10%、战斗速度-5）并迟缓。",
+    "Name": "破魅明灯"
+  },
+  "CARD_AIO_REDEMPTION": {
+    "CardName": "救赎之光",
+    "Description": "为所有友方英雄回复250+20×英雄等级的生命，并对所有敌方英雄造成其10%最大生命值的伤害。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_SHURELYAS": {
+    "CardName": "战歌疾行",
+    "Description": "所有友方英雄获得10层移速充能，并抽1张牌。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_SPEED_BONUS": {
+    "CardName": "疾行",
+    "Description": "向前移动1格。",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_STRIDEBREAKER": {
+    "Description": "对2格内敌方英雄造成80+40%攻击力伤害并减速，获得10层移速充能。",
+    "Name": "挺进横扫"
+  },
+  "CARD_AIO_ZHONYAS": {
+    "Description": "净化自身负面状态，获得300+20%最大生命值的护盾与护甲层数。",
+    "Name": "凝滞"
+  },
+  "CARD_AIO_KAYN_RHAAST": {
+    "CardName": "暗裔",
+    "Description": "变身为暗裔形态：造成伤害回复生命，并立即回复20%最大生命。仅在暗裔解锁后可打出。",
+    "Name": "暗裔",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  },
+  "CARD_AIO_KAYN_SHADOW": {
+    "CardName": "影流",
+    "Description": "变身为影流形态：现身首击附带爆发增伤，并获得攻击增益。仅在影流解锁后可打出。",
+    "Name": "影流",
+    "SpecialDes": "",
+    "TimeDescription": ""
+  }
+}

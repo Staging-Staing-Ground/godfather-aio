@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: imperial_mandate (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#122c22"/><stop offset="1" stop-color="#266e4e"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#ceffe7" stop-opacity="0.30"/><stop offset="1" stop-color="#ceffe7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="24" cy="24" r="3" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="76" cy="19" r="2" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="38" cy="82" r="3" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="19" cy="42" r="2" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="73" cy="69" r="1" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="36" cy="104" r="2" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="82" cy="38" r="3" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="41" cy="36" r="2" fill="#b4ffcd" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#b4ffcd" stroke-width="2" opacity="0.43"/>
+<polygon points="21.61,95.33 21.61,47.41 45.57,69.53 64,25.29 82.43,69.53 106.39,47.41 106.39,95.33" fill="#f5c846" stroke="#b4ffcd" stroke-width="2.76" stroke-linejoin="round"/>
+<rect x="21.61" y="95.33" width="84.79" height="11.06" fill="#b4ffcd"/>
+<circle cx="38.2" cy="80.59" r="5.53" fill="#f5f5fa"/>
+<circle cx="64" cy="80.59" r="5.53" fill="#f5f5fa"/>
+<circle cx="89.8" cy="80.59" r="5.53" fill="#f5f5fa"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#b4ffcd" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#5a7f66" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#b4ffcd"/>
+<circle cx="117" cy="10" r="4" fill="#b4ffcd"/>
+<circle cx="10" cy="117" r="4" fill="#b4ffcd"/>
+<circle cx="117" cy="117" r="4" fill="#b4ffcd"/>
+</svg>

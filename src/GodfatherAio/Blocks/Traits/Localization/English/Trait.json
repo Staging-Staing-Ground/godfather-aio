@@ -1,0 +1,182 @@
+{
+  "TRAIT_AIO_ADC_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "+1% critical chance per level. Attack damage grants Speed layers.",
+    "Name": "Kiting Mastery",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: every 3rd attack deals 30 bonus damage per level; with an ally nearby also heal 20 per level.",
+    "Name": "Damage Engine",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: kills heal 8% of max HP and grant Battle Fury. Cost: -40 max HP per level.",
+    "Name": "Cleanup Closer",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "Gain 6 gold per level at phase start.",
+    "Name": "Farm Tempo",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: at phase start below 40% HP, gain 50 shield per level (+25 per level with an ally nearby).",
+    "Name": "Survival Footwork",
+    "Status": ""
+  },
+  "TRAIT_AIO_ADC_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: gaining equipment grants 50 gold per level; phase start grants 3 experience per level. Cost: -2 Attack per level.",
+    "Name": "Item Insight",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "+3 Attack per level. Entering the jungle grants Battle Fury layers.",
+    "Name": "Jungle Hunter",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: kills/assists grant Speed layers; assists also refund 1 tactical point (once per phase).",
+    "Name": "Tempo Engine",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: kills grant 15 gold per level. Cost: -2 Attack per level.",
+    "Name": "Resource Control",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "Gain 5 experience per level at phase start.",
+    "Name": "Pathing Plan",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: at phase start, if an enemy hero is nearby, shield the lowest-HP ally for 30 per level.",
+    "Name": "Counter-Gank Sense",
+    "Status": ""
+  },
+  "TRAIT_AIO_JUG_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: every 4 phases your team draws 1 extra card. Cost: -30 max HP per level.",
+    "Name": "Objective Caller",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "+5 Attack per level. Every 3rd damaging hit makes the target Vulnerable.",
+    "Name": "Lane Priority",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: moving grants Speed layers and shields the lowest-HP ally for 20 per level.",
+    "Name": "Roam Support",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: damaging hits deal 8% bonus magic damage. Cost: -4 Armor per level.",
+    "Name": "Burst Core",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "Gain 6 gold per level at phase start.",
+    "Name": "Last-Hit Craft",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: every 4 phases, if an ally is nearby, your team draws 1 extra card.",
+    "Name": "Vision Control",
+    "Status": ""
+  },
+  "TRAIT_AIO_MID_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: +5 Fight Speed per level; when damaged gain 25 shield per level. Cost: -3 Attack per level.",
+    "Name": "Teamfight Positioning",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "+4 Armor per level. At phase start, slow nearby enemy heroes.",
+    "Name": "First Engage",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "Synergy: +5% healing per level. Healing/shielding an ally grants them 30 bonus shield per level (once per phase).",
+    "Name": "Core Guardian",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: every 3 phases draw 1 extra card and make nearby enemies Vulnerable. Cost: -3 Attack per level.",
+    "Name": "Vision Master",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "Synergy: moving shields the lowest-HP ally for 25 per level.",
+    "Name": "Roam Link",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "Damaging a target slows it and heals the lowest-HP ally for 20 per level.",
+    "Name": "Poke and Pull",
+    "Status": ""
+  },
+  "TRAIT_AIO_SUP_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: every 4 phases your team gains 1 tactical point. Cost: -20 max HP per level.",
+    "Name": "Shot Calling",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_1": {
+    "CoolDown": "",
+    "Effect": "+4 Attack per level. At phase start, gain 30 shield per level if an enemy hero is nearby.",
+    "Name": "Line Pressure",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_2": {
+    "CoolDown": "",
+    "Effect": "+6 Armor and +40 max HP per level. When damaged, gain a shield for 15% of it (cap 20 per level).",
+    "Name": "Island Watch",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_COMBAT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: damaging a target slows it and deals 10 bonus damage per level. Cost: -3 Armor per level.",
+    "Name": "Flank Entry",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_1": {
+    "CoolDown": "",
+    "Effect": "+2% experience gain per level. Gain 5 gold per level at phase start.",
+    "Name": "Pressure Farming",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_2": {
+    "CoolDown": "",
+    "Effect": "Gain 4 gold per level at phase start; if no ally is nearby, gain Battle Fury layers.",
+    "Name": "Split Threat",
+    "Status": ""
+  },
+  "TRAIT_AIO_TOP_DEVELOPMENT_3": {
+    "CoolDown": "",
+    "Effect": "Collection: every 3 phases, shield the lowest-HP ally for 40 per level. Cost: -20 max HP per level.",
+    "Name": "Teleport Support",
+    "Status": ""
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "PERSONALITY_AIO_CP01": {
+    "Description": "Career personality: settlement layers scale with career kills; +2 Attack per layer (cap 12), settled at match start.",
+    "Name": "Razor Edge"
+  },
+  "PERSONALITY_AIO_CP02": {
+    "Description": "Career personality: settlement layers scale with career kills; +0.5% critical chance per layer (cap 10), settled at match start.",
+    "Name": "Ruthless"
+  },
+  "PERSONALITY_AIO_CP03": {
+    "Description": "Career personality: settlement layers scale with career wins; +2 Armor and +15 max HP per layer (cap 12), settled at match start.",
+    "Name": "Dependable"
+  },
+  "PERSONALITY_AIO_CP04": {
+    "Description": "Career personality: settlement layers scale with career MVPs; +2 Attack per layer (cap 12), settled at match start.",
+    "Name": "Competitive"
+  },
+  "PERSONALITY_AIO_CP05": {
+    "Description": "Career personality: settlement layers scale with career deaths; +2 Armor and +15 max HP per layer (cap 10), settled at match start.",
+    "Name": "Resilient"
+  },
+  "PERSONALITY_AIO_CP06": {
+    "Description": "Career personality: settlement layers scale with career monster/dragon participation; +1 gold per phase per layer (cap 12), settled at match start.",
+    "Name": "Relentless"
+  },
+  "PERSONALITY_AIO_CP07": {
+    "Description": "Career personality: settlement layers scale with career jungle participation; +1 Fight Speed per layer (cap 10), settled at match start.",
+    "Name": "Keen Eye"
+  },
+  "PERSONALITY_AIO_CP08": {
+    "Description": "Career personality: settlement layers scale with career damage dealt; +2 Attack per layer (cap 12), settled at match start.",
+    "Name": "Bloodthirsty"
+  },
+  "PERSONALITY_AIO_CP09": {
+    "Description": "Career personality: settlement layers scale with career assists; +1 Fight Speed per layer (cap 12), settled at match start.",
+    "Name": "Enabler"
+  },
+  "PERSONALITY_AIO_CP10": {
+    "Description": "Career personality: settlement layers scale with career gold earned; +1 gold per phase per layer (cap 10), settled at match start.",
+    "Name": "Showboat"
+  }
+}

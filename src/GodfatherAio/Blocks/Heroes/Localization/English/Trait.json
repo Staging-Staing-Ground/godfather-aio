@@ -1,0 +1,182 @@
+{
+ "TRAIT_AIO_ADC_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Kiting Mastery",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Damage Engine",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Cleanup Closer",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Farm Tempo",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Survival Footwork",
+  "Status": ""
+ },
+ "TRAIT_AIO_ADC_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Item Insight",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Jungle Hunter",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Tempo Engine",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Resource Control",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Pathing Plan",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Counter-Gank Sense",
+  "Status": ""
+ },
+ "TRAIT_AIO_JUG_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Objective Caller",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Lane Priority",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Roam Support",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Burst Core",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Last-Hit Craft",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Vision Control",
+  "Status": ""
+ },
+ "TRAIT_AIO_MID_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Teamfight Positioning",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "First Engage",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Core Guardian",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Vision Master",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Roam Link",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Poke and Pull",
+  "Status": ""
+ },
+ "TRAIT_AIO_SUP_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Shot Calling",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_1": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Line Pressure",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_2": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Island Watch",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_COMBAT_3": {
+  "CoolDown": "",
+  "Effect": "Combat trait (4-level skill): raises this role's fight payoff per level; collection nodes carry a cost.",
+  "Name": "Flank Entry",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_1": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Pressure Farming",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_2": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Split Threat",
+  "Status": ""
+ },
+ "TRAIT_AIO_TOP_DEVELOPMENT_3": {
+  "CoolDown": "",
+  "Effect": "Development trait (4-level skill): raises this role's growth payoff per level; collection nodes carry a cost.",
+  "Name": "Teleport Support",
+  "Status": ""
+ }
+}

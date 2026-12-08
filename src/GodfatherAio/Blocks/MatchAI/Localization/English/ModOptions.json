@@ -1,0 +1,17 @@
+{
+  "Godfather AIO": {
+    "Content.Compat": "Compatibility fixes",
+    "Content.Compat.CardCostPipeline": "Card-cost pipeline",
+    "Content.Compat.DamageClassification": "Damage classification & crit exceptions",
+    "Content.Compat.DraftPoolFilter": "Disabled-hero pool filter",
+    "Content.Compat.Enabled": "Enable compatibility fixes",
+    "Content.MatchAI": "Match AI",
+    "Content.MatchAI.AgentSwapExperiment": "Experiment: AI agent swap (default OFF, observe-only log)",
+    "Content.MatchAI.Cards": "AI card play",
+    "Content.MatchAI.Draft": "AI draft (BP)",
+    "Content.MatchAI.Enabled": "Enable Match AI",
+    "Content.MatchAI.Items": "AI itemisation",
+    "Content.MatchAI.Map": "AI map decisions",
+    "Content.MatchAI.Trace": "AI decision log"
+  }
+}

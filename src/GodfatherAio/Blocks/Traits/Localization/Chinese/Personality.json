@@ -1,0 +1,42 @@
+{
+  "PERSONALITY_AIO_CP01": {
+    "Description": "生涯性格：随累计击杀提升结算层数，每层+2攻击（上限12），每场开始结算。",
+    "Name": "锋芒毕露"
+  },
+  "PERSONALITY_AIO_CP02": {
+    "Description": "生涯性格：随累计击杀提升结算层数，每层+0.5%暴击率（上限10），每场开始结算。",
+    "Name": "冷酷无情"
+  },
+  "PERSONALITY_AIO_CP03": {
+    "Description": "生涯性格：随累计胜场提升结算层数，每层+2护甲、+15生命上限（上限12），每场开始结算。",
+    "Name": "稳如磐石"
+  },
+  "PERSONALITY_AIO_CP04": {
+    "Description": "生涯性格：随累计MVP提升结算层数，每层+2攻击（上限12），每场开始结算。",
+    "Name": "好胜心切"
+  },
+  "PERSONALITY_AIO_CP05": {
+    "Description": "生涯性格：随累计阵亡提升结算层数，每层+2护甲、+15生命上限（上限10），每场开始结算。",
+    "Name": "百折不挠"
+  },
+  "PERSONALITY_AIO_CP06": {
+    "Description": "生涯性格：随累计野怪与龙团参与提升结算层数，每层每阶段+1金币（上限12），每场开始结算。",
+    "Name": "不知疲倦"
+  },
+  "PERSONALITY_AIO_CP07": {
+    "Description": "生涯性格：随累计野区参与提升结算层数，每层+1战斗速度（上限10），每场开始结算。",
+    "Name": "洞若观火"
+  },
+  "PERSONALITY_AIO_CP08": {
+    "Description": "生涯性格：随累计伤害提升结算层数，每层+2攻击（上限12），每场开始结算。",
+    "Name": "嗜血好战"
+  },
+  "PERSONALITY_AIO_CP09": {
+    "Description": "生涯性格：随累计助攻提升结算层数，每层+1战斗速度（上限12），每场开始结算。",
+    "Name": "成人之美"
+  },
+  "PERSONALITY_AIO_CP10": {
+    "Description": "生涯性格：随累计金币提升结算层数，每层每阶段+1金币（上限10），每场开始结算。",
+    "Name": "万众瞩目"
+  }
+}

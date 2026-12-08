@@ -1,0 +1,42 @@
+{
+ "PERSONALITY_AIO_CP01": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "锋芒毕露"
+ },
+ "PERSONALITY_AIO_CP02": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "冷酷无情"
+ },
+ "PERSONALITY_AIO_CP03": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "稳如磐石"
+ },
+ "PERSONALITY_AIO_CP04": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "好胜心切"
+ },
+ "PERSONALITY_AIO_CP05": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "百折不挠"
+ },
+ "PERSONALITY_AIO_CP06": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "不知疲倦"
+ },
+ "PERSONALITY_AIO_CP07": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "洞若观火"
+ },
+ "PERSONALITY_AIO_CP08": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "嗜血好战"
+ },
+ "PERSONALITY_AIO_CP09": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "成人之美"
+ },
+ "PERSONALITY_AIO_CP10": {
+  "Description": "生涯性格：随累计战绩提升对应能力，每场开始结算。",
+  "Name": "万众瞩目"
+ }
+}

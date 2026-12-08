@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "count": 18,
+  "notes": "Names/roles/mechanic summaries only, clean-room skeleton. Ability/card/mastery/AI details TBD per hero during implementation; roles for the two original heroes are inferred and flagged.",
+  "heroes": [
+    {
+      "id": "aio.hero.shuangjin",
+      "key": "SHUANGJIN",
+      "name_en": "Shuangjin",
+      "name_zh": "霜烬",
+      "roles": [
+        "TOP",
+        "JUG"
+      ],
+      "role_confidence": "inferred-original",
+      "mechanic_summary": "Tank protection / assassin burst; armor growth feeds transformation.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.shuangjin",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.shuangjin",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.essa",
+      "key": "ESSA",
+      "name_en": "Essa",
+      "name_zh": "厄萨",
+      "roles": [
+        "TOP",
+        "MID"
+      ],
+      "role_confidence": "inferred-original",
+      "mechanic_summary": "Blade strikes build Sin; 12 stacks unleash Absolution, extend fight.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.essa",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.essa",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.aphelios",
+      "key": "APHELIOS",
+      "name_en": "Aphelios",
+      "name_zh": "厄斐琉斯",
+      "roles": [
+        "ADC"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Five rotating weapons, shared ammo per pair, chakram stacking.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.aphelios",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.aphelios",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.yone",
+      "key": "YONE",
+      "name_en": "Yone",
+      "name_zh": "永恩",
+      "roles": [
+        "MID",
+        "TOP"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Build steel, engage, mixed damage, true-damage spirit return.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.yone",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.yone",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.ahri",
+      "key": "AHRI",
+      "name_en": "Ahri",
+      "name_zh": "阿狸",
+      "roles": [
+        "MID"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Orb poke, Charm engage, spirit charges sustain pursuit.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.ahri",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.ahri",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.pyke",
+      "key": "PYKE",
+      "name_en": "Pyke",
+      "name_zh": "派克",
+      "roles": [
+        "SUP"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Hook backliners, stun chase, penetration raises execute threshold.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.pyke",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.pyke",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.kindred",
+      "key": "KINDRED",
+      "name_en": "Kindred",
+      "name_zh": "千珏",
+      "roles": [
+        "JUG"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Marks/invasions stack; Lamb's Respite turns fights.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.kindred",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.kindred",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.jhin",
+      "key": "JHIN",
+      "name_en": "Jhin",
+      "name_zh": "烬",
+      "roles": [
+        "ADC"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Crit converts to Attack, bouncing grenade, fourth-shot finisher.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.jhin",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.jhin",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.camille",
+      "key": "CAMILLE",
+      "name_en": "Camille",
+      "name_zh": "卡蜜尔",
+      "roles": [
+        "TOP"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Physical Q1 / true-damage Q2, lockdown pursuit of isolated target.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.camille",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.camille",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.kayn",
+      "key": "KAYN",
+      "name_en": "Kayn",
+      "name_zh": "凯隐",
+      "roles": [
+        "JUG"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Base/Rhaast/Shadow Assassin forms via combat growth.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.kayn",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.kayn",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.thresh",
+      "key": "THRESH",
+      "name_en": "Thresh",
+      "name_zh": "锤石",
+      "roles": [
+        "SUP"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Hook engage, pull ally in, souls growth, rescue.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.thresh",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.thresh",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.zed",
+      "key": "ZED",
+      "name_en": "Zed",
+      "name_zh": "劫",
+      "roles": [
+        "MID"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Shadows record damage, detonate mark.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.zed",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.zed",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.evelynn",
+      "key": "EVELYNN",
+      "name_en": "Evelynn",
+      "name_zh": "伊芙琳",
+      "roles": [
+        "JUG"
+      ],
+      "role_confidence": "spec-jungle-only",
+      "mechanic_summary": "Jungle only, map stealth, Allure; recon lamp counterplay.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.evelynn",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.evelynn",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.anivia",
+      "key": "ANIVIA",
+      "name_en": "Anivia",
+      "name_zh": "艾尼维亚",
+      "roles": [
+        "TOP",
+        "MID",
+        "ADC",
+        "SUP"
+      ],
+      "role_confidence": "spec",
+      "mechanic_summary": "Ice wall divides field, storm poke, egg rebirth.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.anivia",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.anivia",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.qiyana",
+      "key": "QIYANA",
+      "name_en": "Qiyana",
+      "name_zh": "奇亚娜",
+      "roles": [
+        "MID",
+        "JUG"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Elemental combos, terrain swaps, terrain-locking ultimate.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.qiyana",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.qiyana",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.viego",
+      "key": "VIEGO",
+      "name_en": "Viego",
+      "name_zh": "佛耶戈",
+      "roles": [
+        "JUG"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Claim souls, switch seven swords, refresh Heartbreaker.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.viego",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.viego",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.kaisa",
+      "key": "KAISA",
+      "name_en": "Kai'Sa",
+      "name_zh": "卡莎",
+      "roles": [
+        "ADC"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Plasma stacks, Void Seeker, Killer Instinct dash.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.kaisa",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.kaisa",
+      "default_on": true
+    },
+    {
+      "id": "aio.hero.janna",
+      "key": "JANNA",
+      "name_en": "Janna",
+      "name_zh": "迦娜",
+      "roles": [
+        "SUP"
+      ],
+      "role_confidence": "standard",
+      "mechanic_summary": "Tailwind discounts bound ally; wind protection.",
+      "abilities": [],
+      "cards": [],
+      "mastery": {
+        "tiers": [
+          3,
+          5,
+          7
+        ],
+        "unlocks": "TBD"
+      },
+      "exclusive_item": "aio.exclusive.janna",
+      "ai_profile": "TBD",
+      "presentation": {
+        "portrait": "TBD",
+        "pedestal": "placeholder-static",
+        "icons": "TBD"
+      },
+      "toggle": "Content.Heroes.janna",
+      "default_on": true
+    }
+  ]
+}

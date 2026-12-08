@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Godfather AIO generated art: deathfire_grasp (icon). Source: tools/generate_svg_art.py; rasterize: tools/rasterize_svg.py. Original geometric design, no text. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1440"/><stop offset="1" stop-color="#4a3496"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.72"><stop offset="0" stop-color="#c4d8ff" stop-opacity="0.30"/><stop offset="1" stop-color="#c4d8ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="128" height="128" fill="url(#bg)"/>
+<rect x="0" y="0" width="128" height="128" fill="url(#glow)"/>
+<circle cx="77" cy="77" r="2" fill="#aabeff" opacity="0.27"/>
+<circle cx="102" cy="121" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="115" cy="111" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="121" cy="109" r="2" fill="#aabeff" opacity="0.27"/>
+<circle cx="60" cy="77" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="94" cy="57" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="111" cy="115" r="1" fill="#aabeff" opacity="0.27"/>
+<circle cx="55" cy="94" r="2" fill="#aabeff" opacity="0.27"/>
+<circle cx="64" cy="64" r="53.45" fill="none" stroke="#aabeff" stroke-width="2" opacity="0.43"/>
+<polygon points="64,16.08 91.65,59.39 99.02,89.8 77.82,108.24 50.18,108.24 28.98,89.8 38.2,62.16" fill="#ff8c28" stroke="#aabeff" stroke-width="2.76" stroke-linejoin="round"/>
+<polygon points="64,52.94 80.59,82.43 71.37,104.55 56.63,104.55 47.41,82.43" fill="#ffd76e"/>
+<rect x="2" y="2" width="124" height="124" fill="none" stroke="#aabeff" stroke-width="2"/>
+<rect x="7" y="7" width="114" height="114" fill="none" stroke="#555f7f" stroke-width="1"/>
+<circle cx="10" cy="10" r="4" fill="#aabeff"/>
+<circle cx="117" cy="10" r="4" fill="#aabeff"/>
+<circle cx="10" cy="117" r="4" fill="#aabeff"/>
+<circle cx="117" cy="117" r="4" fill="#aabeff"/>
+</svg>

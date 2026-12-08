@@ -1,0 +1,34 @@
+{
+ "AIO_BARON_POWER": {
+  "Description": "Granted for defeating Baron; lasts 15 map rounds.",
+  "Name": "Baron Power"
+ },
+ "AIO_CARD_RECON_LAMP": {
+  "Description": "Scout one jungle hex; a hit reveals Evelynn for 8 rounds.",
+  "Name": "Recon Lamp"
+ },
+ "AIO_DRAGON_SOUL_CHEMTECH": {
+  "Description": "Extra tenacity and recovery at low health.",
+  "Name": "Chemtech Soul"
+ },
+ "AIO_DRAGON_SOUL_EARTH": {
+  "Description": "A persistent shield that refreshes out of combat.",
+  "Name": "Earth Soul"
+ },
+ "AIO_DRAGON_SOUL_FIRE": {
+  "Description": "Periodic attacks burst in an area.",
+  "Name": "Fire Soul"
+ },
+ "AIO_DRAGON_SOUL_ICE": {
+  "Description": "Attacks slow; full stacks briefly freeze.",
+  "Name": "Ice Soul"
+ },
+ "AIO_DRAGON_SOUL_WATER": {
+  "Description": "Steady health and resource regeneration.",
+  "Name": "Water Soul"
+ },
+ "AIO_DRAGON_SOUL_WIND": {
+  "Description": "Faster movement and ability tempo.",
+  "Name": "Wind Soul"
+ }
+}
