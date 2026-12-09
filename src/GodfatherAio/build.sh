@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Godfather AIO build (Phase 1-8: small blocks + Equipment/Exclusives
-# + Heroes/HeroAbilities/HeroCards + Traits + Live + MatchAI).
+# Godfather AIO build (Phase 1-9: small blocks + Equipment/Exclusives
+# + Heroes/HeroAbilities/HeroCards + Traits + Live + MatchAI
+# + Compat/Harmony, Li approved 2026-12-10).
 # Compiles the plugin with Roslyn csc against the game's Managed assemblies
 # and assembles a mod folder under dist/GodfatherAIO/.
 set -euo pipefail
@@ -37,6 +38,7 @@ mkdir -p "$OUT/Dll/GodfatherAio"
   /reference:"$MANAGED/System.dll" \
   /reference:"$MANAGED/UnityEngine.UnityWebRequestModule.dll" \
   /reference:"$MANAGED/UnityEngine.UnityWebRequestAudioModule.dll" \
+  /reference:"$ROOT/third-party/harmony/0Harmony.dll" \
   "$SRC/GodfatherAioScript.cs" \
   "$SRC/AioOptions.cs" \
   "$SRC/Blocks/MedalLimitBlock.cs" \
@@ -116,9 +118,18 @@ mkdir -p "$OUT/Dll/GodfatherAio"
   "$SRC/Blocks/HeroAbilities/HeroAbilityEffects.cs" \
   "$SRC/Blocks/HeroAbilities/HeroAbilityEffectsB.cs" \
   "$SRC/Blocks/HeroAbilities/HeroAbilitiesBlock.cs" \
-  "$SRC/Blocks/MatchAI/MatchAiBlock.cs"
+  "$SRC/Blocks/MatchAI/MatchAiBlock.cs" \
+  "$SRC/Blocks/MatchAI/MatchAiHarmonyPatches.cs" \
+  "$SRC/Blocks/Compat/ProofPatch.cs" \
+  "$SRC/Blocks/Compat/HeroHooks/HeroHooks.cs" \
+  "$SRC/Blocks/Compat/CompatBlock.cs"
 
 cp "$SRC/mod.json" "$OUT/mod.json"
+# Harmony (Phase 9): official pardeike/Harmony v2.4.3 net472 fat
+# build, MIT; provenance third-party/harmony/PROVENANCE.md. Ships
+# beside GodfatherAio.dll and loads first via mod.json dllPaths.
+cp "$ROOT/third-party/harmony/0Harmony.dll" "$OUT/Dll/GodfatherAio/0Harmony.dll"
+cp "$ROOT/third-party/harmony/LICENSE-Harmony.txt" "$OUT/Dll/GodfatherAio/LICENSE-Harmony.txt"
 # SVG-source art pipeline (Phase 8, docs/svg-pipeline.md): regenerate
 # SVG sources for our generated art and rasterize to PNG at build time.
 # Manifest-only writes; user-supplied art is never overwritten.

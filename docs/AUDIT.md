@@ -27,19 +27,24 @@ are unchanged from the Phase 6 build.
   the official mod surface (`Mod.ModScrptBase` callbacks,
   `ModInitContext` options, `SettingObjectLoadedContext`
   Add/Get/RemoveObject, effector `AddBehaviourMission`).
-- **No other author's DLL is bundled.** The only DLL shipped is
+- **One third-party DLL is bundled (Phase 9): Harmony.** Besides
   `GodfatherAio.dll`, compiled from the visible source in `src/` with
   Roslyn csc (`build.sh`, C# 8, `/nostdlib+`, references: game
   `mscorlib`/`System.Core`/`netstandard`/`Assembly-CSharp`/`Utility`/
   `Utility.GameSystem`, `UnityEngine.CoreModule`/`AudioModule`/
   `ImageConversionModule`, `FairyGUI`, `Newtonsoft.Json` — all from the
   game's own Managed folder, none redistributed).
-- **No Harmony, no native code.** No `0Harmony`, no P/Invoke, no bundled
-  codec (the original Hero Battleground's native `sixfold-webp.dll` and
-  pedestal/blob pipeline were deliberately not replicated; presentation
-  is simplified static portraits/PNG). MatchAI choice substitution stays
-  inert rather than patching — the Harmony-hybrid question is Li's veto
-  item, not a fait accompli.
+- **Harmony included since Phase 9 (Li approved 2026-12-10); no
+  native code.** Official pardeike/Harmony v2.4.3 net472 fat build
+  (`0Harmony.dll`, MIT, `LICENSE-Harmony.txt` shipped alongside;
+  provenance + hashes in `third-party/harmony/PROVENANCE.md`). The
+  Harmony DLL bundled in any reference mod was not used. Patching is
+  quarantined to `Blocks/Compat/` (+ `MatchAiHarmonyPatches.cs` bodies
+  registered through it): prefix/postfix only, no transpilers, every
+  patch toggleable/default ON/fail-soft, documented in
+  `Blocks/Compat/PATCHES.md`. No P/Invoke, no bundled codec (the
+  original Hero Battleground's native `sixfold-webp.dll` and
+  pedestal/blob pipeline were deliberately not replicated).
 - **All text is original wording**, Chinese first + English, including
   Live Reactions lines (266 JSON records + 493 embedded expansion
   records), item/hero/trait/personality/objective descriptions, and
@@ -160,10 +165,10 @@ and **designed by us** — Li can veto/tune any of it. Detail lives in the
 block READMEs; this is the checklist.
 
 ### Architecture / presentation
-1. **Harmony hybrid** — currently Harmony-free; MatchAI choice
-   substitution + draft-pool filter + card-cost pipeline inert pending
-   Li's call (documented patch targets in
-   `docs/matchai-traits-objectives.md`, or risky official agent-swap).
+1. **Harmony hybrid (resolved Phase 9, Li approved 2026-12-10)** —
+   MatchAI choice substitution + hero hooks applied via quarantined,
+   toggleable, fail-soft patches. Draft-pool filter patch still not
+   implemented (`heroKeys` exclusion stands).
 2. **Simplified presentation** — static portraits/PNG, no pedestals,
    motion data, blob pipeline, or native WebP. Hero presentation
    textures still placeholder paths.
@@ -291,10 +296,28 @@ block READMEs; this is the checklist.
 1. (Done Phase 6: Shuangjin/Essa + cards/mastery. Done Phase 7: hero
    ability effectors, exclusive equipment, MatchAI adapters +
    default-OFF agent-swap experiment, Live toolbar/history. Done
-   Phase 8: Kayn form unlock, SVG art pipeline, OGG music;
-   `mod.json` `0.8.0-phase8`.)
+   Phase 8: Kayn form unlock, SVG art pipeline, OGG music.
+   Phase 9: Harmony Compat layer; `mod.json` `0.9.0-phase9`.)
 2. Li's in-game test pass (`docs/TESTING.md`) and veto decisions above,
-   especially Harmony vs agent-swap vs staying inert.
+   Harmony approved Phase 9; agent-swap experiment now optional.
 3. Replace personal-use assets before any sharing (portraits, Live
    FX/music, 31 item icons + status/card textures) or keep strictly
    personal.
+- Compile (Phase 9, 2026-12-10): `build.sh` exit 0, **zero warnings**,
+  DLL 605,696 bytes, SHA-256
+  `84de5380ffc4f916c8cae9f749f40d859bae3e90f59e59b17dc035bb7a530f9f`,
+  deterministic (two builds byte-identical), `mod.json`
+  `0.9.0-phase9`, dist 787 files / 116,618,207 bytes. Harmony
+  v2.4.3 `0Harmony.dll` (2,485,248 B, SHA-256
+  `8ac54fdf0fab257148d68bc744d67609b74554ee72a4f3452e32030eaad009c6`)
+  + MIT license packaged in `Dll/GodfatherAio/`, first in
+  `dllPaths`. Registry merge: proof + 5 MatchAI + HeroHooks group =
+  7 registry entries; MatchAI/HeroHooks toggles not re-registered.
+  Packages held; no Phase 9 zips.
+- Safety audit (Phase 9): Harmony/`AccessTools` grep hits only in
+  `Blocks/Compat/` and `Blocks/MatchAI/MatchAiHarmonyPatches.cs`;
+  no HttpClient/sockets/process/registry/P-Invoke in `src/` (own
+  `*Registry` classes excepted); exactly one `UnityWebRequest` call
+  site (allowlisted `file://` OGG, invariants above); file IO only
+  via `SafeModFile`; localization ZH/EN parity every file
+  (ModOptions 107/language).

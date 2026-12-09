@@ -99,6 +99,13 @@
     "Content.TraitsEffectors.ReconLamp": "Recon lamp (Evelynn counterplay)",
     "Content.TraitsEffectors.RoleTraits": "Role trait effects & learnable",
     "Content.TraitsEffectors.Trace": "Effector trace log",
-    "Content.MatchAI.AgentSwapExperiment": "Experiment: AI agent swap (default OFF, observe-only log)"
+    "Content.MatchAI.AgentSwapExperiment": "Experiment: AI agent swap (default OFF, observe-only log)",
+    "Content.Compat.ProofPatchLogging": "Harmony proof-patch logging",
+    "Content.Compat.HeroHooks.Enabled": "Enable exact hero hooks (Harmony)",
+    "Content.Compat.HeroHooks.CardCost": "Hero hooks: card-cost pipeline",
+    "Content.Compat.HeroHooks.Damage": "Hero hooks: damage floor / stasis",
+    "Content.Compat.HeroHooks.Geometry": "Hero hooks: movement observer",
+    "Content.Compat.HeroHooks.Exclusive": "Hero hooks: exclusive owner enforcement",
+    "Content.Compat.HeroHooks.ActiveCast": "Hero hooks: active-cast observer"
   }
 }

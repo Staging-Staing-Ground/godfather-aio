@@ -5,6 +5,26 @@ save only**. Saves made with vanilla or the original Workshop mods are not
 supported and may fail to load or behave oddly — do not test on a save you
 care about. Back up anything important first.
 
+> **Phase 9 state (2026-12-10):** Harmony integrated (Li approved
+> 2026-12-10). `dist/GodfatherAIO` is `mod.json` `0.9.0-phase9`, DLL
+> 605,696 bytes, SHA-256
+> `84de5380ffc4f916c8cae9f749f40d859bae3e90f59e59b17dc035bb7a530f9f`,
+> zero compile warnings, deterministic (two builds byte-identical).
+> `0Harmony.dll` (official pardeike/Harmony v2.4.3 net472 fat build,
+> 2,485,248 bytes, SHA-256
+> `8ac54fdf0fab257148d68bc744d67609b74554ee72a4f3452e32030eaad009c6`)
+> + `LICENSE-Harmony.txt` ship in `Dll/GodfatherAio/` and load first
+> via `mod.json` `dllPaths`. Patches: proof logging, MatchAI
+> draft/item/card/map substitution, five HeroHooks groups — all
+> toggleable, fail-soft, documented in `Blocks/Compat/PATCHES.md` +
+> `HeroHooks/PATCHES-hero.md`. **First-test check:** Player.log
+> should show `[GodfatherAIO][Compat] Harmony li.godfather-aio.compat:
+> 7 applied, 0 skipped, 0 failed.` (proof + 5 MatchAI + hero-hooks
+> group) and `[Compat][Proof] AgentAI.Co_Action entered` during a
+> draft. If Harmony fails to load, patches disable themselves and
+> official-API behaviour remains. Dist is 787 files / 116,618,207
+> bytes. Packages still held — no Phase 9 zips.
+>
 > **Phase 8 state (2026-12-09):** Phase 8 is integrated and built in
 > `dist/GodfatherAIO` (`mod.json` `0.8.0-phase8`, DLL 581,120 bytes,
 > SHA-256
@@ -234,9 +254,13 @@ pure-logic self-tests, and static API inspection only. Specifically:
    possible; bounty baseline can inflate if first poll is late;
    settings/history persistence TODO; commentary renders in our panel,
    not injected into vanilla UI.
-8. **MatchAI** — no official AI decision callback; only draft retune
-   applies. Choice substitution needs the Compat/Harmony decision or the
-   risky agent-swap experiment.
+8. **MatchAI / Compat (Phase 9)** — choice substitution now applies
+   via Harmony (draft/item/card/map), all fail-soft to vanilla, but
+   in-game untested: verify the `[Compat]` applied-count log line,
+   proof-patch draft logging, and that AI bans/picks/purchases/card
+   plays still complete (no soft-lock) with substitution on. Map patch
+   is bias-only. HeroHooks active-cast is an observer seam, not a
+   verified cast hook.
 9. **Balance** — all designed numbers (62 Hero-only items, hero kits,
    cards/mastery, traits, objectives, support cadence) are defaults for
    veto/tuning; phase-start auras may be strong. See `docs/AUDIT.md`.

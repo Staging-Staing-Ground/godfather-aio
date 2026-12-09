@@ -1,6 +1,7 @@
 using GameMain;
 using GameMain.BattleSystem;
 using GodfatherAio.Blocks;
+using GodfatherAio.Blocks.Compat;
 using GodfatherAio.Blocks.Equipment;
 using GodfatherAio.Blocks.HeroAbilities;
 using GodfatherAio.Blocks.HeroCards;
@@ -19,9 +20,12 @@ namespace GodfatherAio
     /// One plugin, one toggleable block per replaced mod. All toggles
     /// default ON; toggle changes take effect on a new run (medal config
     /// also applies on the next battle entered).
-    /// No network or process APIs are used anywhere in this plugin. The
-    /// Live block reads only its own content JSON from the mod folder via
-    /// SafeModFile. Diagnostics are Unity Debug logs.
+    /// No network or process APIs are used anywhere in this plugin,
+    /// except the single allowlisted file:// OGG loader in LiveAudio.
+    /// Harmony patching (Li approved 2026-12-10) is quarantined to
+    /// Blocks/Compat; every patch is toggleable, documented in
+    /// Blocks/Compat/PATCHES.md, and fail-soft. Diagnostics are
+    /// Unity Debug logs.
     /// </summary>
     public class GodfatherAioScript : ModScrptBase
     {
@@ -39,7 +43,10 @@ namespace GodfatherAio
             HeroAbilitiesBlock.OnModInit(context);
             TraitsBlock.OnModInit(context);
             MatchAiBlock.OnModInit(context);
-            Debug.Log("[GodfatherAIO] Phase 1-7 loaded (MedalLimit, HellCustomTeam, TeamForever, AntiAiCheat, Equipment+Exclusives, Heroes, HeroAbilities, HeroCards, Traits, LiveReactions, MatchAI).");
+            // Compat last: registers Harmony patches into the
+            // Content.Compat group MatchAI created; fail-soft.
+            CompatBlock.OnModInit(context);
+            Debug.Log("[GodfatherAIO] Phase 1-9 loaded (MedalLimit, HellCustomTeam, TeamForever, AntiAiCheat, Equipment+Exclusives, Heroes, HeroAbilities, HeroCards, Traits, LiveReactions, MatchAI, Compat/Harmony).");
         }
 
         public override void OnSettingObjectLoaded(SettingObjectLoadedContext context)

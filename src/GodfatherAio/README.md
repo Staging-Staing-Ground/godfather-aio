@@ -329,3 +329,44 @@ comments); file IO only via `SafeModFile`. Dist: 785 files,
 Music OGG 27,691,263 / Audio 6,340,607; Portrait 22,318,180;
 Texture 3,594,235). Everything remains in-game untested; designed
 numbers await Li's veto.
+
+## Phase 9 status (Harmony integration)
+
+Li approved including Harmony (2026-12-10). Full build compiles with
+**zero warnings**, `mod.json` `0.9.0-phase9`, DLL 605,696 bytes,
+SHA-256
+`84de5380ffc4f916c8cae9f749f40d859bae3e90f59e59b17dc035bb7a530f9f`,
+deterministic (two consecutive builds byte-identical). Packages held
+— no Phase 9 zips.
+
+- **Harmony binary**: official pardeike/Harmony v2.4.3 net472 fat
+  build, `0Harmony.dll` 2,485,248 bytes, SHA-256
+  `8ac54fdf0fab257148d68bc744d67609b74554ee72a4f3452e32030eaad009c6`,
+  MIT (`LICENSE-Harmony.txt` shipped beside it in
+  `Dll/GodfatherAio/`; loads first via `mod.json` `dllPaths`).
+  Provenance: `third-party/harmony/PROVENANCE.md`. The Harmony DLL
+  from any reference mod is never used.
+- **Registry merge**: `CompatBlock` is the single patch registry.
+  Proof patch (own toggle) + `MatchAiPatchRegistration.All` (5
+  MatchAI substitution patches reusing existing `Content.MatchAI.*`
+  toggles, not re-registered) + HeroHooks group (master toggle;
+  five sub-toggles registered by `HeroHooksBlock.OnModInit`).
+  `CompatBlock.OnModInit` runs after `MatchAiBlock.OnModInit`.
+- **Patches**: proof logging; MatchAI draft/item-loadout/
+  item-purchase/card/map-bias substitution; HeroHooks card-cost,
+  damage-floor/stasis, geometry observer, exclusive-owner,
+  active-cast observer. Prefix/postfix only, no transpilers, all
+  toggleable (default ON), fail-soft to official-API behaviour.
+  Documented in `Blocks/Compat/PATCHES.md` +
+  `Blocks/Compat/HeroHooks/PATCHES-hero.md`.
+- **Toggles**: 88 booleans (87 ON, AgentSwapExperiment OFF) + 4
+  sliders; ModOptions 107 keys/language, ZH/EN parity.
+
+Safety audit (Phase 9): Harmony usage quarantined to
+`Blocks/Compat/` + `Blocks/MatchAI/MatchAiHarmonyPatches.cs` (grep
+clean elsewhere); reflection only via Harmony `AccessTools` in those
+files; no HttpClient/sockets/process/registry/P-Invoke; the only
+`UnityWebRequest` call site remains the allowlisted `file://` OGG
+loader in `LiveAudio`; file IO only via `SafeModFile`. Dist: 787
+files, 116,618,207 bytes. Everything remains in-game untested —
+first check is the `[GodfatherAIO][Compat]` applied-count log line.

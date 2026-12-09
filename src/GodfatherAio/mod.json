@@ -2,6 +2,7 @@
   "author": "Li (personal build)",
   "dependency": [],
   "dllPaths": [
+    "GodfatherAio\\0Harmony.dll",
     "GodfatherAio\\GodfatherAio.dll"
   ],
   "name": "Godfather AIO",
@@ -9,5 +10,5 @@
     "Chinese": "Godfather AIO",
     "English": "Godfather AIO"
   },
-  "version": "0.8.0-phase8"
+  "version": "0.9.0-phase9"
 }

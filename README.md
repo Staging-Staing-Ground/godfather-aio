@@ -26,7 +26,7 @@ Generated PNG textures are rasterized at build time from `tools/svg/`
 
 - No network access except one allowlisted `file://` OGG loader inside the
   mod folder (see `docs/AUDIT.md`).
-- No process launching, registry access, reflection, P/Invoke, or Harmony.
+- No process launching, registry access, or P/Invoke. Harmony (official v2.4.3, MIT) is quarantined to Blocks/Compat — see PATCHES.md and third-party/harmony/PROVENANCE.md.
 - File IO only through a mod-folder-contained helper.
 
 ## Docs

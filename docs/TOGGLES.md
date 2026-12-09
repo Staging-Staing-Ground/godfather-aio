@@ -3,9 +3,11 @@
 Every option registered by the mod, its default, and when a change takes
 effect. Source of truth: `src/GodfatherAio/AioOptions.cs`,
 `Blocks/Heroes/HeroesOptions.cs`, `Blocks/MatchAI/MatchAiOptions.cs`,
-`Blocks/Traits/TraitsOptions.cs`. Labels below are the in-game
-Chinese/English strings from `Localization/{Chinese,English}/ModOptions.json`
-(100 keys per language, ZH/EN parity verified: 85 options + 15 group labels).
+`Blocks/Traits/TraitsOptions.cs`, `Blocks/Compat/CompatBlock.cs`
+(proof patch), `Blocks/Compat/HeroHooks/HeroHooks.cs`. Labels below are
+the in-game Chinese/English strings from
+`Localization/{Chinese,English}/ModOptions.json` (107 keys per language,
+ZH/EN parity verified: 92 options + 15 group labels).
 
 **Defaults: every boolean defaults ON** (including Rival Fans and
 Anti-AI), per the AIO decision — **except**
@@ -210,14 +212,14 @@ effector toggle. Turning either layer off disables the content.
 
 ## Content.MatchAI — 比赛AI / Match AI
 
-Applies: **new run** (draft profile retune applied at setting-load).
-Honest scope: only the draft-weight retune of
-`BanPickAISettingObject` applies in game today. Draft/item/card/map
-decision models exist and are self-tested and now fed by real-state
-adapters (Phase 7B), but the official API has no AI decision callback,
-so choice substitution is **inert** in the default configuration. The
-Phase 7B agent-swap experiment (default OFF, observe-only logging) is the
-test path for whether substitution is possible without Harmony.
+Applies: **new run** (draft profile retune at setting-load; Harmony
+patches applied at mod init). Phase 9 (Li approved Harmony
+2026-12-10): draft/item/card/map choice substitution is now applied
+via Harmony prefixes/postfixes registered in `CompatBlock`
+(`Blocks/Compat/PATCHES.md` #2-6), gated by these toggles plus the
+`Content.Compat.Enabled` master switch; every patch body is fail-soft
+to vanilla. The Phase 7B agent-swap experiment remains default OFF,
+observe-only, and is no longer needed for substitution.
 
 | Key | Default | Label (ZH / EN) |
 |---|---|---|
@@ -238,8 +240,15 @@ turning Match AI off must never turn compatibility fixes off.
 |---|---|---|---|
 | `Content.Compat.Enabled` | ON | 启用兼容修复 / Enable compatibility fixes | Master switch |
 | `Content.Compat.DamageClassification` | ON | 伤害分类与暴击例外 / Damage classification & crit exceptions | Implemented as data (damage classification used by equipment procs) |
-| `Content.Compat.DraftPoolFilter` | ON | 禁用英雄池过滤 / Disabled-hero pool filter | `NeedsCompatHook` — inert until a Compat module exists; pool exclusion currently via `heroKeys` |
-| `Content.Compat.CardCostPipeline` | ON | 卡牌费用管线 / Card-cost pipeline | `NeedsCompatHook` — inert; cost effects currently use per-card overrides where available |
+| `Content.Compat.DraftPoolFilter` | ON | 禁用英雄池过滤 / Disabled-hero pool filter | Still `NeedsCompatHook` — no patch yet; pool exclusion currently via `heroKeys` |
+| `Content.Compat.CardCostPipeline` | ON | 卡牌费用管线 / Card-cost pipeline | Composition gate; exact pipeline is the HeroHooks card-cost patch below |
+| `Content.Compat.ProofPatchLogging` | ON | Harmony 验证补丁日志 / Harmony proof-patch logging | Logging-only postfix on `AgentAI.Co_Action`; validates Harmony loads/patches/fires |
+| `Content.Compat.HeroHooks.Enabled` | ON | 启用英雄精确钩子（Harmony） / Enable exact hero hooks (Harmony) | Master switch for the five hero-hook groups below |
+| `Content.Compat.HeroHooks.CardCost` | ON | 英雄钩子：卡牌费用管线 / Hero hooks: card-cost pipeline | `BattleCard.GetCost` postfix |
+| `Content.Compat.HeroHooks.Damage` | ON | 英雄钩子：伤害下限/金身 / Hero hooks: damage floor / stasis | `SetHpTakeDamage` prefixes (Zhonya stasis, Kindred floor) |
+| `Content.Compat.HeroHooks.Geometry` | ON | 英雄钩子：位移观察 / Hero hooks: movement observer | `SetCoord` prefix/postfix observer |
+| `Content.Compat.HeroHooks.Exclusive` | ON | 英雄钩子：专属装备归属 / Hero hooks: exclusive owner enforcement | `Co_EnableEquipment` prefix |
+| `Content.Compat.HeroHooks.ActiveCast` | ON | 英雄钩子：主动释放观察 / Hero hooks: active-cast observer | `SetUsingCost` postfix observer seam (experimental) |
 
 ## Portraits — 立绘 (no runtime toggle)
 
@@ -259,7 +268,7 @@ See `docs/portraits.md` for layout/validation details.
 
 ## Counts
 
-- 81 boolean toggles: 80 default ON, 1 default OFF
+- 88 boolean toggles: 87 default ON, 1 default OFF
   (`Content.MatchAI.AgentSwapExperiment`); 4 range sliders
   (Density 4, Opacity 100, CrowdVolume 100, MusicVolume 100).
 - 15 option groups. No other options are registered anywhere in `src/`

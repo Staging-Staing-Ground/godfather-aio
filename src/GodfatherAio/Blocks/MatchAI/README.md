@@ -96,3 +96,32 @@ unimplemented, needs an in-game experiment behind a default-OFF toggle.
   `MatchAiBlock.OnBattleEntered/OnBattleExited` from the script, and
   merge the new `Content.MatchAI.AgentSwapExperiment` localization key
   (ZH+EN, in `Blocks/MatchAI/Localization/`) into the main tree.
+
+## Harmony substitution (Li approved Harmony 2026-12-10)
+
+`MatchAiHarmonyPatches.cs` implements choice substitution on top of
+the existing models/adapters; registration entries are exposed as
+`MatchAiPatchRegistration.All` in `CompatBlock.PatchDef` shape for
+the parent merge (Compat owns the registry; toggles are the existing
+`Content.MatchAI.*` keys, default ON, not re-registered). All patch
+bodies fail soft to vanilla; trace behind `Content.MatchAI.Trace`.
+See `Blocks/Compat/PATCHES.md` §2–6.
+
+- **Draft** — `AgentAI.Co_Action` prefix: DraftAi argmax over legal
+  targets, driven via `DataAction.Done` in a replacement coroutine.
+- **Items** — `Unit.GetAIEquipments` postfix reorders loadout by
+  ItemAi score; `Unit.SelectEquipment` prefix substitutes the
+  setting for AI heroes only (vanilla grants).
+- **Cards** — `AIHelper.UseCard` prefix substitutes the card
+  argument at the execution seam; vanilla phase/targeting/end-turn
+  machinery intact.
+- **Map** — `Co_OnTeamPhaseAction` prefix computes MapAi decision
+  as bias for card substitution (no direct movement seam exists;
+  movement executes through cards). Never skips vanilla phase.
+
+Compile: all build.sh sources + Compat + this file against
+`third-party/harmony/0Harmony.dll` → clean, zero warnings.
+Parent wiring: add this file + Compat files to build.sh with the
+Harmony reference, merge registration entries into
+`CompatBlock.Patches`, call `CompatBlock.OnModInit` after
+`MatchAiBlock.OnModInit`.

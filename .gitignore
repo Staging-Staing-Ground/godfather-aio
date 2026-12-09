@@ -2,5 +2,6 @@ dist/
 reference-mods/
 reference-game/
 tools/.pylibs/
+third-party/harmony/src/
 *.zip
 *.dll

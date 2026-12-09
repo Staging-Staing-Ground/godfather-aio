@@ -99,6 +99,13 @@
     "Content.TraitsEffectors.ReconLamp": "破魅明灯（伊芙琳对策）",
     "Content.TraitsEffectors.RoleTraits": "五路特性效果与可学习",
     "Content.TraitsEffectors.Trace": "效果日志",
-    "Content.MatchAI.AgentSwapExperiment": "实验：AI代理替换（默认关，仅观察日志）"
+    "Content.MatchAI.AgentSwapExperiment": "实验：AI代理替换（默认关，仅观察日志）",
+    "Content.Compat.ProofPatchLogging": "Harmony 验证补丁日志",
+    "Content.Compat.HeroHooks.Enabled": "启用英雄精确钩子（Harmony）",
+    "Content.Compat.HeroHooks.CardCost": "英雄钩子：卡牌费用管线",
+    "Content.Compat.HeroHooks.Damage": "英雄钩子：伤害下限/金身",
+    "Content.Compat.HeroHooks.Geometry": "英雄钩子：位移观察",
+    "Content.Compat.HeroHooks.Exclusive": "英雄钩子：专属装备归属",
+    "Content.Compat.HeroHooks.ActiveCast": "英雄钩子：主动释放观察"
   }
 }
